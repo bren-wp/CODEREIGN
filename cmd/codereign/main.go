@@ -14,7 +14,7 @@ import(
  "os"
  "time"
 )
-const version="0.2.2-dev"
+const version="0.2.3-dev"
 func openRegular(path string)(*os.File,error){
  info,e:=os.Lstat(path);if e!=nil{return nil,e};if !info.Mode().IsRegular(){return nil,fmt.Errorf("regular file required")}
  f,e:=os.Open(path);if e!=nil{return nil,e};actual,e:=f.Stat();if e!=nil||!actual.Mode().IsRegular()||!os.SameFile(info,actual){f.Close();return nil,fmt.Errorf("file changed while opening")};return f,nil
@@ -22,15 +22,17 @@ func openRegular(path string)(*os.File,error){
 func readBounded(path string)([]byte,error){f,e:=openRegular(path);if e!=nil{return nil,e};defer f.Close();b,e:=io.ReadAll(io.LimitReader(f,policy.MaxBytes+1));if e==nil&&len(b)>policy.MaxBytes{return nil,fmt.Errorf("document exceeds 64 KiB")};return b,e}
 func output(out io.Writer,v any)error{enc:=json.NewEncoder(out);enc.SetIndent("","  ");return enc.Encode(v)}
 func run(args []string,out io.Writer)error{
- if len(args)==0{return fmt.Errorf("usage: codereign version|license|profiles|template|validate|inspect|digest|manifest|verify-manifest|verify-consent|evaluate|evaluate-signed|compatibility")}
+ if len(args)==0{return fmt.Errorf("usage: codereign version|license|profiles|template|check-policy|validate|inspect|digest|manifest|verify-manifest|verify-consent|evaluate|evaluate-signed|compatibility")}
  switch args[0]{
  case "version":if len(args)!=1{return fmt.Errorf("usage: version")};_,e:=fmt.Fprintln(out,version);return e
  case "license":if len(args)!=1{return fmt.Errorf("usage: license")};_,e:=fmt.Fprint(out,versions.Draft());return e
  case "profiles":if len(args)!=1{return fmt.Errorf("usage: profiles")};return output(out,framework.Profiles())
  case "template":
   if len(args)!=4{return fmt.Errorf("usage: template PROFILE PROJECT HOLDER")};p,e:=framework.Template(args[1],args[2],args[3]);if e!=nil{return e};b,e:=json.Marshal(p);if e!=nil{return e};if _,e=policy.Read(bytes.NewReader(b));e!=nil{return e};return output(out,p)
+ case "check-policy":
+  if len(args)!=3{return fmt.Errorf("usage: check-policy PROFILE POLICY")};b,e:=readBounded(args[2]);if e!=nil{return e};p,e:=policy.Read(bytes.NewReader(b));if e!=nil{return e};if e=framework.CheckPolicy(args[1],p);e!=nil{return e};return output(out,map[string]any{"profile":args[1],"policyMatchesProfile":true,"legalAuthorityVerified":false})
  case "manifest":
-  if len(args)!=4{return fmt.Errorf("usage: manifest PROFILE POLICY WORK")};if !framework.Known(args[1]){return fmt.Errorf("unknown draft profile")};b,e:=readBounded(args[2]);if e!=nil{return e};p,e:=policy.Read(bytes.NewReader(b));if e!=nil{return e};t,e:=framework.Template(args[1],p.Project,p.RightsHolder);if e!=nil{return e};for k,v:=range p.Permissions{if v=="allowed"&&t.Permissions[k]!="allowed"{return fmt.Errorf("policy broadens draft profile: %s",k)}};f,e:=openRegular(args[3]);if e!=nil{return e};defer f.Close();h:=sha256.New();if _,e=io.Copy(h,f);e!=nil{return e};return output(out,rights.Manifest{SchemaVersion:"0.2.0",Status:"draft",Profile:args[1],WorkSHA256:fmt.Sprintf("%x",h.Sum(nil)),PolicySHA256:rights.Digest(b)})
+  if len(args)!=4{return fmt.Errorf("usage: manifest PROFILE POLICY WORK")};if !framework.Known(args[1]){return fmt.Errorf("unknown draft profile")};b,e:=readBounded(args[2]);if e!=nil{return e};p,e:=policy.Read(bytes.NewReader(b));if e!=nil{return e};if e=framework.CheckPolicy(args[1],p);e!=nil{return e};f,e:=openRegular(args[3]);if e!=nil{return e};defer f.Close();h:=sha256.New();if _,e=io.Copy(h,f);e!=nil{return e};return output(out,rights.Manifest{SchemaVersion:"0.2.0",Status:"draft",Profile:args[1],WorkSHA256:fmt.Sprintf("%x",h.Sum(nil)),PolicySHA256:rights.Digest(b)})
  case "verify-manifest":
   if len(args)!=4{return fmt.Errorf("usage: verify-manifest MANIFEST POLICY WORK")};m,e:=readBounded(args[1]);if e!=nil{return e};p,e:=readBounded(args[2]);if e!=nil{return e};w,e:=openRegular(args[3]);if e!=nil{return e};defer w.Close()
   manifest,_,e:=rights.VerifyManifest(m,p,w);if e!=nil{return e};return output(out,map[string]any{"integrityVerified":true,"manifest":manifest,"legalAuthorityVerified":false})

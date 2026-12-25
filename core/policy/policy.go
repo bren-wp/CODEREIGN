@@ -36,6 +36,8 @@ func ReadStrict(r io.Reader, dst any, required []string) ([]byte,error) {
  return b,nil
 }
 var additional = []string{"aiRetrieval","aiEvaluation","aiDistillation"}
+// AIPurposes lists all independently evaluated AI purposes in version 0.2.0.
+func AIPurposes() []string {result:=append([]string(nil),keys[4:]...);return append(result,additional...)}
 func Purposes(version string) []string {
  result:=append([]string(nil),keys...)
  if version=="0.2.0"{result=append(result,additional...)}
@@ -44,12 +46,16 @@ func Purposes(version string) []string {
 func Read(r io.Reader) (Policy,error) {
  var p Policy
  _,e:=ReadStrict(r,&p,[]string{"schemaVersion","status","project","rightsHolder","permissions"});if e!=nil{return p,e}
- if (p.SchemaVersion!="0.1.0"&&p.SchemaVersion!="0.2.0")||p.Status!="draft"{return p,errors.New("expected schemaVersion 0.1.0 or 0.2.0 and draft status")}
- for _,s:=range []string{p.Project,p.RightsHolder}{if strings.TrimSpace(s)==""||utf8.RuneCountInString(s)>200{return p,errors.New("project and rightsHolder must contain 1–200 characters")}}
+ return p,Validate(p)
+}
+// Validate also protects callers constructing Policy directly, not just JSON readers.
+func Validate(p Policy) error {
+ if (p.SchemaVersion!="0.1.0"&&p.SchemaVersion!="0.2.0")||p.Status!="draft"{return errors.New("expected schemaVersion 0.1.0 or 0.2.0 and draft status")}
+ for _,s:=range []string{p.Project,p.RightsHolder}{if strings.TrimSpace(s)==""||utf8.RuneCountInString(s)>200{return errors.New("project and rightsHolder must contain 1–200 characters")}}
  purposes:=Purposes(p.SchemaVersion)
- if len(p.Permissions)!=len(purposes){return p,errors.New("incorrect permission fields for schema version")}
- for _,k:=range purposes{switch p.Permissions[k]{case "allowed","restricted","consent-required","unspecified":default:return p,fmt.Errorf("invalid or missing permission: %s",k)}}
- return p,nil
+ if len(p.Permissions)!=len(purposes){return errors.New("incorrect permission fields for schema version")}
+ for _,k:=range purposes{switch p.Permissions[k]{case "allowed","restricted","consent-required","unspecified":default:return fmt.Errorf("invalid or missing permission: %s",k)}}
+ return nil
 }
 func unique(d *json.Decoder,depth int)error{
  if depth>16{return errors.New("JSON nesting exceeds 16")}

@@ -23,3 +23,8 @@ Initial draft foundation and detailed strategy: policy schema, validator, inspec
 ## 0.2.2-dev — development candidate
 - Owner-selected Brendigo LTD publisher designation, explicitly distinguished from verified legal entity information.
 - Consultation draft 3; archived draft 2 without changing its bytes.
+
+## 0.2.3-dev — development candidate
+- MITCRL consultation draft 4: express, purpose-specific AI restrictions including all-AI prohibition.
+- Strict NoAI and configurable profiles, shared manifest policy checks, regression tests for signed-consent bypass and legacy-schema downgrade.
+- Repository draft AI declaration, exact SHA-256 rights notice, and default-deny-all AI website builder.

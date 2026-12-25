@@ -64,8 +64,7 @@ func VerifyManifest(mbytes,pbytes []byte,work io.Reader)(Manifest,policy.Policy,
  if Digest(pbytes)!=m.PolicySHA256{return m,p,fmt.Errorf("policy digest mismatch")}
  h:=sha256.New();if _,e=io.Copy(h,work);e!=nil{return m,p,e}
  if hex.EncodeToString(h.Sum(nil))!=m.WorkSHA256{return m,p,fmt.Errorf("work digest mismatch")}
- template,e:=framework.Template(m.Profile,p.Project,p.RightsHolder);if e!=nil{return m,p,e}
- for k,v:=range p.Permissions{if v=="allowed"&&template.Permissions[k]!="allowed"{return m,p,fmt.Errorf("policy broadens draft profile permission: %s",k)}}
+ if e=framework.CheckPolicy(m.Profile,p);e!=nil{return m,p,e}
  return m,p,nil
 }
 func Evaluate(mbytes,pbytes []byte,work io.Reader,purpose,subject string,at time.Time,c *Consent)(Finding,error){
@@ -73,11 +72,9 @@ func Evaluate(mbytes,pbytes []byte,work io.Reader,purpose,subject string,at time
  template,e:=framework.Template(m.Profile,p.Project,p.RightsHolder);if e!=nil{return Finding{},e}
  if !nonempty(subject)||at.IsZero(){return Finding{},fmt.Errorf("subject and evaluation time required")}
  declared,ok:=p.Permissions[purpose];if !ok{declared="unspecified"}
- base,known:=template.Permissions[purpose]
+ _,known:=template.Permissions[purpose]
  if !known{return Finding{},fmt.Errorf("unknown purpose")}
- if declared=="allowed"&&base!="allowed"{return Finding{},fmt.Errorf("policy broadens draft profile permission: %s",purpose)}
- // Evaluate every supplied permission for profile consistency, not only the requested purpose.
- for k,v:=range p.Permissions{if v=="allowed"&&template.Permissions[k]!="allowed"{return Finding{},fmt.Errorf("policy broadens draft profile permission: %s",k)}}
+ // VerifyManifest already enforces complete profile consistency.
  f:=Finding{Purpose:purpose,Declared:declared,LegalAuthorityVerified:false}
  switch declared{
  case "allowed":f.State="declared-allowed";f.Reason="Draft policy declares permission; no operative grant or authority verified."

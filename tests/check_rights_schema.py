@@ -17,3 +17,11 @@ consent=read('examples/consent-0.2.0.json')
 for subject,file in [(manifest['workSha256'],'examples/example-work.txt'),(manifest['policySha256'],'examples/community-0.2.0.json'),(consent['manifestSha256'],'examples/manifest-0.2.0.json')]:
  assert hashlib.sha256((root/file).read_bytes()).hexdigest()==subject
 print('PASS three exact byte digest bindings')
+
+noai_policy=read('examples/noai-0.2.0.json')
+noai_manifest=read('examples/noai-manifest-0.2.0.json')
+Draft202012Validator(read('schemas/policy-0.2.0.schema.json')).validate(noai_policy)
+Draft202012Validator(read('schemas/manifest-0.2.0.schema.json')).validate(noai_manifest)
+assert noai_manifest['policySha256']==hashlib.sha256((root/'examples/noai-0.2.0.json').read_bytes()).hexdigest()
+assert noai_manifest['workSha256']==hashlib.sha256((root/'examples/example-work.txt').read_bytes()).hexdigest()
+print('PASS NoAI sample schema and exact manifest bindings')

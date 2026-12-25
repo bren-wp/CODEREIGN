@@ -7,7 +7,7 @@ MITCRL is an independent, vendor-neutral proposed source-available license, publ
 > **Consultation draft — not an operative license.** Independent legal review and formal adoption remain necessary. The tools in this repository retain the standard MIT license in the root LICENSE file.
 
 ## Read the license
-- [MITCRL 1.0 consultation draft 3](versions/MITCRL-1.0-draft-3/LICENSE) — exact versioned text
+- [MITCRL 1.0 consultation draft 4](versions/MITCRL-1.0-draft-4/LICENSE) — exact versioned text
 - [MITCRL website source](website/index.html) — local license-first website and policy generator
 - [Adoption guide](docs/en/MITCRL-GUIDE.md) · [Repository licensing](LICENSING.md) · [Root MITCRL draft](LICENSE-MITCRL)
 - [Hrvatski](README.hr.md)
@@ -16,6 +16,9 @@ MITCRL is an independent, vendor-neutral proposed source-available license, publ
 The proposed license permits ordinary use, commercial development, modification and redistribution while asking for separate consent for defined AI activities. The rules address activities, not named AI companies. Session-directed coding assistance is distinct from training and reusable datasets. Existing third-party licenses and mandatory statutory exceptions remain unaffected.
 
 MITCRL uses its own terms and branding. Proposed permissions are not enforceable merely because they appear in this repository.
+
+## AI policy selection
+The repository includes an explicit [all-AI-restricted declaration](MITCRL-POLICY.json) and [rights notice](RIGHTS-NOTICE.md). The NoAI profile prohibits each AI purpose, including local and remote inference, and cannot be downgraded by a consent record. The configurable profile permits independent selection. These are draft declarations pending lawful adoption; earlier valid grants remain unaffected.
 
 ## Intended use and limitations
 - Review the draft; do not replace an existing LICENSE or make it operative yet.

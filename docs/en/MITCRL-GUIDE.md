@@ -8,3 +8,10 @@ Read the exact version, compare existing licenses and obtain all necessary permi
 
 ## Official website
 MITCRL, candidate domain mitcrl.org, alternatives mitcrl.com and mitcrl.dev. Search returned no authoritative availability or trademark clearance. Check registrar RDAP, price, EUIPO TMview, WIPO and relevant goods/services before any purchase or launch. No domains purchased. No MIT institution affiliation or certification. The website is standalone local HTML/CSS/JS and mirrors canonical draft bytes, no external scripts or tracking.
+
+## Project declaration workflow (draft 4)
+1. Review the versioned MITCRL text, ownership and existing rights.
+2. Select all-AI prohibition or configure each purpose in the offline website; export the declaration as MITCRL-POLICY.json. Do not overwrite an existing license or policy without reviewing it.
+3. Validate with `codereign check-policy LicenseRef-MITCRL-NoAI-1.0-draft-4 MITCRL-POLICY.json` or use the configurable profile identifier.
+4. Bind exact declared policy and work bytes with a manifest. A valid signature does not turn a restricted purpose into a permission.
+5. For future lawful adoption, explicitly identify the finalized license version, policy SHA-256, covered work and authorized rights holder. Preserve the declaration and existing grants. The present consultation text is not an operative replacement.

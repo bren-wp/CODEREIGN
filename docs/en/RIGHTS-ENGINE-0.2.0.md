@@ -20,7 +20,23 @@ Compatibility covers bare selected identifiers and three specific operation type
 JSON Schema checks structure; Go checks strict exact top-level fields, duplicate keys, bounds, date ordering, policy maximum and digest linkage. End-to-end examples deliberately use fictional holders and consent evidence.
 
 ## Development artifact gate
-The branch push workflow tests all three platform runners before packaging their binaries, SHA-256 checksums and publishing the one authorized v0.2.2-dev prerelease. It checks the current branch head and existing tag and does not overwrite versions. Pull-request runs remain read-only. Publication depends on GitHub Actions permissions and successful runs; neither a configured workflow nor a queued run proves publication.
+The branch push workflow tests all three platform runners before packaging their binaries, SHA-256 checksums and publishing the one authorized v0.2.3-dev prerelease. It checks the current branch head and existing tag and does not overwrite versions. Pull-request runs remain read-only. Publication depends on GitHub Actions permissions and successful runs; neither a configured workflow nor a queued run proves publication.
 
 ## MITCRL identity and cryptographic verification
 `codereign license` emits the canonical MITCRL 1.0 consultation draft. Legacy technical profile IDs are retained to preserve old manifests and schema versions. `verify-manifest MANIFEST POLICY WORK` verifies exact bytes and profile restrictions without evaluating consent. `verify-consent CONSENT TRUSTED_PUBLIC_KEY_HEX SIGNATURE_HEX` checks a detached Ed25519 signature over ASCII MITCRL-CONSENT-0.2.0 followed by a NUL octet and the exact consent JSON bytes. The caller must independently obtain the trusted public key (32 bytes hexadecimal); the detached signature is 64 bytes hexadecimal. Never trust a key simply because the assertion supplies it. No private key is requested, uploaded or stored. `evaluate-signed MANIFEST POLICY WORK PURPOSE SUBJECT RFC3339_TIME CONSENT TRUSTED_PUBLIC_KEY_HEX SIGNATURE_HEX` combines cryptographic verification with existing scope checks. No signature proves legal identity, capacity, revocation status or enforceability.
+
+## Draft 4: explicit AI prohibition and configurable policy
+```sh
+go run ./cmd/codereign template LicenseRef-MITCRL-NoAI-1.0-draft-4 MyProject MyName
+go run ./cmd/codereign template LicenseRef-MITCRL-Configurable-1.0-draft-4 MyProject MyName
+go run ./cmd/codereign verify-manifest examples/noai-manifest-0.2.0.json examples/noai-0.2.0.json examples/example-work.txt
+```
+NoAI requires the complete 0.2.0 schema and every AI purpose to be
+`restricted`. Even correctly signed routine consent cannot override a
+restricted purpose; configurable grants are evaluated independently.
+All unknown purposes fail closed. Collection, ingestion, retention and
+transfer inherit the AI purpose in the proposed legal text. The tool does not
+intercept network requests or prevent external access. Adopt only finalized
+terms with exact policy digest and owner authorization; EU Directive 2019/790
+Articles 3 and 4 distinguish statutory research and text/data mining exceptions
+(https://eur-lex.europa.eu/eli/dir/2019/790/oj).

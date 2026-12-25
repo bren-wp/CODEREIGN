@@ -7,7 +7,8 @@ Contact details are taken from the official website, specifically https://brendi
 | Material | Status |
 | --- | --- |
 | Repository tools and existing covered contributions | Original MIT grant in `LICENSE` remains in force. |
-| MITCRL 1.0 consultation draft 3 | Proposed text in `LICENSE-MITCRL`, identical to the versioned text and website download. No operative grant. |
+| MITCRL 1.0 consultation draft 4 | Proposed text in `LICENSE-MITCRL`, identical to the versioned text and website download. No operative grant. |
+| Consultation draft 3 | Archived unchanged at `versions/MITCRL-1.0-draft-3/LICENSE`. |
 | Consultation draft 2 | Archived unchanged at `versions/MITCRL-1.0-draft-2/LICENSE`. |
 | Legacy consultation draft | Previous exact bytes retained in Git history, commit 3e3b2196a111c08c15a2707191213625ac472925. |
 | Third-party materials | Their applicable original terms and notices remain unaffected. |
