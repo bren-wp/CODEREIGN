@@ -4,11 +4,11 @@ import hashlib
 from html.parser import HTMLParser
 
 root = Path(__file__).resolve().parents[1]
-canonical = (root / "versions/MITCRL-1.0-draft-2/LICENSE").read_bytes()
+canonical = (root / "versions/MITCRL-1.0-draft-3/LICENSE").read_bytes()
 for path in ("LICENSE-MITCRL", "website/mitcrl-license-draft.txt"):
     assert (root / path).read_bytes() == canonical, path
-assert b"CONSULTATION DRAFT 2" in canonical
-assert b"LicenseRef-MITCRL-1.0-draft-2" in canonical
+assert b"CONSULTATION DRAFT 3" in canonical
+assert b"LicenseRef-MITCRL-1.0-draft-3" in canonical
 assert b"https://brendigo.com" in canonical
 assert b"MIT License" in (root / "LICENSE").read_bytes()
 

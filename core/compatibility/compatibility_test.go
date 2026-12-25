@@ -6,6 +6,7 @@ func TestCompare(t *testing.T){
  {"GPL-3.0-only",versions.Identifier,"combine-distribute","potential-conflict"},
  {versions.Identifier,"MIT","separate-distribute","manual-review"},
  {versions.LegacyIdentifier,"MIT","separate-distribute","manual-review"},
+ {versions.PreviousIdentifier,"MIT","separate-distribute","manual-review"},
  {"GPL-3.0-only",framework.Community,"combine-distribute","potential-conflict"},
  {framework.Protected,"MIT","separate-distribute","manual-review"},
  {"MIT OR Apache-2.0","MIT","internal-use","unknown"},

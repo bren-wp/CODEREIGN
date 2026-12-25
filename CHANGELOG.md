@@ -19,3 +19,7 @@ Initial draft foundation and detailed strategy: policy schema, validator, inspec
 - Immutable consultation draft 2 mirrored at the repository root, version archive and website.
 - Retained legacy compatibility identifier and original operative tooling grant.
 - Added exact-byte publication checks and separate development release version.
+
+## 0.2.2-dev — development candidate
+- Owner-selected Brendigo LTD publisher designation, explicitly distinguished from verified legal entity information.
+- Consultation draft 3; archived draft 2 without changing its bytes.

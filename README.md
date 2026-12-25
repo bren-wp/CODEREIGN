@@ -2,12 +2,12 @@
 
 **Ordinary development freedom. Explicit consent for reserved AI uses.**
 
-MITCRL is an independent, vendor-neutral proposed source-available license, published by [Brendigo](https://brendigo.com). CODEREIGN is the project repository and optional tooling. No institutional affiliation or certification is implied.
+MITCRL is an independent, vendor-neutral proposed source-available license, published under the owner-selected designation [Brendigo LTD](https://brendigo.com). CODEREIGN is the project repository and optional tooling. Legal entity designation is pending verification; see [repository licensing](LICENSING.md). No institutional affiliation or certification is implied.
 
 > **Consultation draft — not an operative license.** Independent legal review and formal adoption remain necessary. The tools in this repository retain the standard MIT license in the root LICENSE file.
 
 ## Read the license
-- [MITCRL 1.0 consultation draft 2](versions/MITCRL-1.0-draft-2/LICENSE) — exact versioned text
+- [MITCRL 1.0 consultation draft 3](versions/MITCRL-1.0-draft-3/LICENSE) — exact versioned text
 - [MITCRL website source](website/index.html) — local license-first website and policy generator
 - [Adoption guide](docs/en/MITCRL-GUIDE.md) · [Repository licensing](LICENSING.md) · [Root MITCRL draft](LICENSE-MITCRL)
 - [Hrvatski](README.hr.md)
