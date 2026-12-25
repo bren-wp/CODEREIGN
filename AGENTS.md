@@ -1,0 +1,15 @@
+# Permanent development rules
+- Original CODEREIGN branding; independent vendor-neutral identity; English primary with Croatian localization.
+- Single pull request policy after initial repository bootstrap; no automated merge or extra PR without authorization.
+- Strictly increasing versions. Publish a new verified release when accepted; never label unverified builds stable.
+- Zero fake functionality; permanent prevention of user data loss; offline-first; no mandatory accounts, cloud AI, advertisements, telemetry or Dependabot/Renovate.
+- Immutable versioned license text; preserve third-party notices and previous valid grants. Never silently relicense repositories.
+- Explicit consent for reserved AI training activities; distinguish inference, retrieval, evaluation, fine-tuning, distillation and dataset creation. Respect mandatory statutory exceptions.
+- Legal review gate before stable CRL text; distinguish MIT tooling from source-available CRL drafts. Never claim legal enforcement guarantees or trademark clearance.
+- Strict schema validation, bounded untrusted file parsing, no network by default; do not upload private code, store secrets or follow symlinks in scanners without explicit consent.
+- Least privilege CI, pinned reviewed actions before stable release, SBOM, checksums, signed artifacts, regression test coverage and deterministic output.
+- Verify Windows, Linux, macOS, accessibility, mobile, localization, security, license interoperability and measured performance before stable release.
+- Every module must have tests and real acceptance evidence. Clearly mark unimplemented capabilities.
+- Feature freeze at v0.9.0; prioritize completing existing functions, security and stability; no new feature scope before v1.0.0.
+- Keep branding/DOMAIN-STRATEGY.md and docs/en/MASTER-SPECIFICATION.md as permanent product criteria. Domain selection, ownership, trademark checks and actual acquisition are distinct; never advertise unowned domains.
+- Benchmark against MITNC by independently measurable product capabilities rather than claiming legal superiority. Do not copy its license or present draft CRL as enforceable.

@@ -1,0 +1,14 @@
+PASS valid example
+PASS schemaVersion
+PASS status
+PASS project
+PASS rightsHolder
+PASS unknown
+PASS missing permission
+PASS wrong permission
+PASS extra permission
+9/9 schema checks passed.
+PASS: JavaScript syntax check (node --check)
+NOT RUN: Go formatting, compile, vet and unit tests: Go compiler unavailable in this environment.
+NOT RUN: Browser interaction, cross-platform CI, legal/trademark review, full security audit.
+Status: development draft; not stable; GitHub CI evidence is separate.
