@@ -4,3 +4,4 @@ Current local: 9/9 legacy schema tests pass.
 Current local: new policy, manifest and consent schema fixture validations and 21 invalid cases pass; three exact digest bindings pass.
 Current local: JavaScript syntax passes; SVG assets checked for XML well-formedness.
 Current Go compiler unavailable locally; current CI must verify build, vet, tests and candidate artifacts. Browser, full legal / trademark / domain clearance, production release and authenticated grants remain unverified.
+Remote CI #4 at 793281c: Ubuntu success, Windows failed on exact policy digest (checkout CRLF conversion); .gitattributes marks byte-addressed sample artifacts -text. Latest-head CI is required to verify the fix.

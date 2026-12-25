@@ -58,6 +58,8 @@ jobs:
               binaries = [p for p in files if p.is_file()]
               expected = 'codereign.exe' if osname == 'windows-latest' else 'codereign'
               assert len(binaries) == 1 and binaries[0].name == expected, (osname, binaries)
+              if osname != 'windows-latest':
+                  binaries[0].chmod(0o755)
               with zipfile.ZipFile(Path('release-assets')/(name+'.zip'),'w',zipfile.ZIP_DEFLATED) as z:
                   z.write(binaries[0],expected)
           PY

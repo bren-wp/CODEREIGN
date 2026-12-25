@@ -1,0 +1,6 @@
+# Byte-addressed fixtures must never undergo platform line-ending conversion.
+# These exact committed bytes are part of the test protocol.
+/examples/community-0.2.0.json -text
+/examples/manifest-0.2.0.json -text
+/examples/consent-0.2.0.json -text
+/examples/example-work.txt -text
