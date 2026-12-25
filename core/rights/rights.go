@@ -57,21 +57,27 @@ func ReadConsent(r io.Reader)(Consent,error){
  if c.SchemaVersion!="0.2.0"||c.Status!="asserted"||!digestPattern.MatchString(c.ManifestSHA256)||!nonempty(c.Subject)||!nonempty(c.Evidence)||!known||e1!=nil||e2!=nil||!end.After(start){return c,fmt.Errorf("invalid asserted consent")}
  return c,nil
 }
+// VerifyManifest validates exact byte bindings and profile constraints without a consent decision.
+func VerifyManifest(mbytes,pbytes []byte,work io.Reader)(Manifest,policy.Policy,error){
+ m,_,e:=ReadManifest(bytes.NewReader(mbytes));if e!=nil{return m,policy.Policy{},e}
+ p,e:=policy.Read(bytes.NewReader(pbytes));if e!=nil{return m,p,e}
+ if Digest(pbytes)!=m.PolicySHA256{return m,p,fmt.Errorf("policy digest mismatch")}
+ h:=sha256.New();if _,e=io.Copy(h,work);e!=nil{return m,p,e}
+ if hex.EncodeToString(h.Sum(nil))!=m.WorkSHA256{return m,p,fmt.Errorf("work digest mismatch")}
+ if e=framework.CheckPolicy(m.Profile,p);e!=nil{return m,p,e}
+ return m,p,nil
+}
 func Evaluate(mbytes,pbytes []byte,work io.Reader,purpose,subject string,at time.Time,c *Consent)(Finding,error){
- m,_,e:=ReadManifest(bytes.NewReader(mbytes));if e!=nil{return Finding{},e}
- p,e:=policy.Read(bytes.NewReader(pbytes));if e!=nil{return Finding{},e}
- if Digest(pbytes)!=m.PolicySHA256{return Finding{},fmt.Errorf("policy digest mismatch")}
- h:=sha256.New();if _,e=io.Copy(h,work);e!=nil{return Finding{},e}
- if hex.EncodeToString(h.Sum(nil))!=m.WorkSHA256{return Finding{},fmt.Errorf("work digest mismatch")}
- // A profile may be made stricter by a policy, but cannot grant a purpose reserved by its template.
- template,e:=framework.Template(m.Profile,p.Project,p.RightsHolder);if e!=nil{return Finding{},e}
+ m,p,e:=VerifyManifest(mbytes,pbytes,work);if e!=nil{return Finding{},e}
+ return evaluateVerified(m.Profile,p,mbytes,purpose,subject,at,c)
+}
+func evaluateVerified(profile string,p policy.Policy,mbytes []byte,purpose,subject string,at time.Time,c *Consent)(Finding,error){
+ template,e:=framework.Template(profile,p.Project,p.RightsHolder);if e!=nil{return Finding{},e}
  if !nonempty(subject)||at.IsZero(){return Finding{},fmt.Errorf("subject and evaluation time required")}
  declared,ok:=p.Permissions[purpose];if !ok{declared="unspecified"}
- base,known:=template.Permissions[purpose]
+ _,known:=template.Permissions[purpose]
  if !known{return Finding{},fmt.Errorf("unknown purpose")}
- if declared=="allowed"&&base!="allowed"{return Finding{},fmt.Errorf("policy broadens draft profile permission: %s",purpose)}
- // Evaluate every supplied permission for profile consistency, not only the requested purpose.
- for k,v:=range p.Permissions{if v=="allowed"&&template.Permissions[k]!="allowed"{return Finding{},fmt.Errorf("policy broadens draft profile permission: %s",k)}}
+ // VerifyManifest already enforces complete profile consistency.
  f:=Finding{Purpose:purpose,Declared:declared,LegalAuthorityVerified:false}
  switch declared{
  case "allowed":f.State="declared-allowed";f.Reason="Draft policy declares permission; no operative grant or authority verified."

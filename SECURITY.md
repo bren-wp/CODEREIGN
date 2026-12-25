@@ -1,2 +1,8 @@
 # Security
 Report suspected vulnerabilities privately to the repository maintainer; do not publish secrets or exploitable details in public issues. No telemetry or network access in the initial CLI. Treat input as untrusted. Do not claim zero vulnerabilities or stable production readiness without evidence.
+
+Current controls: strict UTF-8 JSON up to 64 KiB, duplicate/unknown fields rejected, exact work/policy digest, strict NoAI profile checks and detached consent signature verification. Trust keys must be independently sourced. NoAI is a declared restriction, not a network firewall. Independent review, verified current dependencies, signed releases and all remaining security gates are pending.
+
+Manifest v0.3.0 now binds the exact embedded draft license, policy, work and independently pinned issuer public key using domain-separated Ed25519 signatures. Consent and manifest must share the same pinned issuer. Signature verification does not establish legal identity or revocation status. Bounded AND/OR compatibility analysis prevents unbounded alternative expansion.
+
+CI actions are pinned to resolved upstream commit SHAs (checkout v4, setup-go v5, upload/download-artifact v4); the matrix does not persist checkout credentials. Prerelease retains narrowly scoped contents-write permission only after a successful matrix. Pinning does not replace independent source and vulnerability review.

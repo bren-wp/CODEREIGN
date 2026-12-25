@@ -26,3 +26,10 @@ Use one primary domain only after registrar checkout availability, authoritative
 
 ## 0.2.0 follow-up (2026-12-25)
 Exact-name discovery searches for codereignlicense.org and codereignrights.org did not provide authoritative registration results. Search results do not prove availability. A trademark search query could not establish clearance. Status remains pending for all candidate domains and marks; no payment, purchase, ownership assertion or launch DNS change has been made. Owner must confirm registrar availability and select a domain, and professional clearance remains a release gate.
+
+## Superseding public identity, 2026-12-25
+The owner has selected MITCRL as both public license acronym and website name; CODEREIGN remains repository/tool name. Prior domain candidates are historical only. New first choice: mitcrl.org; alternatives mitcrl.com, mitcrl.dev. Searches did not establish authoritative availability or trademark clearance for the new candidates. Do not use any candidate as a live URL until ownership and clearance are confirmed. Explicitly avoid suggesting institutional affiliation or endorsement.
+
+## 2026-12-25 follow-up: clearance evidence
+ICANN registration lookup (https://lookup.icann.org/en) uses real-time registry/registrar registration data. Exact-name discovery queries for MITCRL and the candidate domains did not return an authoritative registration record; no availability, ownership or purchase is established. Use registrar checkout for availability and price, then verify registration and DNS under the owner's control.
+EUIPO guidance (https://www.euipo.europa.eu/en/trade-marks/before-applying/availability) requires comparing similar marks, territories and relevant goods/services; even no results cannot eliminate prior rights. WIPO Global Brand Database (https://www.wipo.int/en/web/global-brand-database) is an additional search source. A search-engine query is not an authoritative clearance report. Record exact and similar searches, relevant classes, territory, professional assessment and owner approval before adoption. Do not imply MIT institutional affiliation.

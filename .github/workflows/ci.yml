@@ -6,42 +6,55 @@ permissions:
   contents: read
 jobs:
   test:
+    timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, windows-latest, macos-latest]
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-go@v5
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5
         with:
           go-version-file: go.mod
           cache: false
+      - run: python tests/check_publication.py
+      - run: python tests/check_documentation.py
+      - run: node --check website/app.js
       - run: go vet ./...
       - run: go test -v ./...
+      - run: go run ./cmd/codereign license
+      - run: go run ./cmd/codereign verify-manifest examples/manifest-0.2.0.json examples/community-0.2.0.json examples/example-work.txt
+      - run: go run ./cmd/codereign verify-manifest examples/noai-manifest-0.2.0.json examples/noai-0.2.0.json examples/example-work.txt
+      - run: go run ./cmd/codereign verify-manifest-signed examples/noai-manifest-0.3.0.json examples/noai-0.2.0.json examples/example-work.txt examples/fixture-public-key.hex examples/noai-manifest-0.3.0.sig.hex
+      - run: go run ./cmd/codereign evaluate-authenticated examples/noai-manifest-0.3.0.json examples/noai-0.2.0.json examples/example-work.txt aiInference example-developer 2026-12-25T00:00:00Z examples/fixture-public-key.hex examples/noai-manifest-0.3.0.sig.hex examples/noai-consent-0.3.0.json examples/noai-consent-0.3.0.sig.hex
+      - run: go run ./cmd/codereign check-policy LicenseRef-MITCRL-NoAI-1.0-draft-4 MITCRL-POLICY.json
       - run: go run ./cmd/codereign validate examples/community.json
       - run: go run ./cmd/codereign validate examples/community-0.2.0.json
       - run: go run ./cmd/codereign evaluate examples/manifest-0.2.0.json examples/community-0.2.0.json examples/example-work.txt aiTraining example-developer 2026-12-25T00:00:00Z examples/consent-0.2.0.json
       - run: go run ./cmd/codereign compatibility GPL-3.0-only LicenseRef-Codereign-Community-1.0-draft combine-distribute
       - run: mkdir dist
       - run: go build -trimpath -o dist/ ./cmd/codereign
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
-          name: codereign-v0.2.0-dev-${{ matrix.os }}
+          name: codereign-v0.2.5-dev-${{ matrix.os }}
           path: dist/
           if-no-files-found: error
   prerelease:
     # Publish only this authorized development candidate, after the complete matrix.
-    if: github.event_name == 'push' && github.ref == 'refs/heads/development/codereign-foundation'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/development/mitcrl'
     needs: test
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with:
-          pattern: codereign-v0.2.0-dev-*
+          pattern: codereign-v0.2.5-dev-*
           path: candidate-artifacts
       - name: Package verified candidates
         shell: bash
@@ -53,7 +66,7 @@ jobs:
           import zipfile
           root = Path('candidate-artifacts')
           for osname in ('ubuntu-latest','windows-latest','macos-latest'):
-              name = 'codereign-v0.2.0-dev-' + osname
+              name = 'codereign-v0.2.5-dev-' + osname
               files = list((root/name).rglob('*'))
               binaries = [p for p in files if p.is_file()]
               expected = 'codereign.exe' if osname == 'windows-latest' else 'codereign'
@@ -72,9 +85,9 @@ jobs:
         run: |
           set -euo pipefail
           # Never publish a superseded head or overwrite an existing version/tag.
-          head="$(gh api "repos/$GH_REPO/git/ref/heads/development/codereign-foundation" --jq .object.sha)"
+          head="$(gh api "repos/$GH_REPO/git/ref/heads/development/mitcrl" --jq .object.sha)"
           if [ "$head" != "$GITHUB_SHA" ]; then echo "Superseded candidate: no release."; exit 0; fi
-          existing="$(git ls-remote --tags origin refs/tags/v0.2.0-dev)"
+          existing="$(git ls-remote --tags origin refs/tags/v0.2.5-dev)"
           if [ -n "$existing" ]; then echo "Development version already tagged; not overwritten."; exit 0; fi
           printf 'Development prerelease from validated matrix, commit %s. Draft policies and asserted consent findings are not legal grants. No stable license, trademark clearance or domain acquisition is claimed.\n' "$GITHUB_SHA" > release-notes.txt
-          gh release create v0.2.0-dev release-assets/* --target "$GITHUB_SHA" --prerelease --title "CODEREIGN v0.2.0-dev" --notes-file release-notes.txt
+          gh release create v0.2.5-dev release-assets/* --target "$GITHUB_SHA" --prerelease --title "CODEREIGN v0.2.5-dev" --notes-file release-notes.txt

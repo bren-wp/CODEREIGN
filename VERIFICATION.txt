@@ -5,3 +5,9 @@ Current local: new policy, manifest and consent schema fixture validations and 2
 Current local: JavaScript syntax passes; SVG assets checked for XML well-formedness.
 Current Go compiler unavailable locally; current CI must verify build, vet, tests and candidate artifacts. Browser, full legal / trademark / domain clearance, production release and authenticated grants remain unverified.
 Remote CI #4 at 793281c: Ubuntu success, Windows failed on exact policy digest (checkout CRLF conversion); .gitattributes marks byte-addressed sample artifacts -text. Latest-head CI is required to verify the fix.
+2026-12-25: PR #1 was merged by repository owner; former PR CI #8 and main CI #9 succeeded. Push CI #7 was cancelled on macOS and prerelease skipped.
+MITCRL candidate: legacy schema 9/9, current schema valid examples and 21 invalid cases, 3/3 digest bindings, JavaScript syntax, canonical license mirror compare and YAML parse passed locally. Ed25519 verification and new CLI Go tests require latest-head CI (compiler unavailable locally). Site browser interaction, legal approval, trademark/domain clearance and development prerelease publication unverified.
+
+Current documentation candidate: 26 localized explanatory guides and offline pages; automated link, language catalog and SVG checks. Latest-head Go and platform CI, native-language/legal translation review and full browser acceptance remain independent gates.
+
+2026-12-25: push CI #19 at 0eaa31c completed successfully on Linux, Windows and macOS; prerelease log confirmed https://github.com/bren-wp/CODEREIGN/releases/tag/v0.2.4-dev. PR CI #20 macOS hosted-runner waiting at time checked, not a code error. New 0.2.5 candidate requires its own CI. Local checks verified schema 0.3.0, four digest bindings and detached fixture signatures with an independent Python implementation.

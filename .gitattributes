@@ -4,3 +4,13 @@
 /examples/manifest-0.2.0.json -text
 /examples/consent-0.2.0.json -text
 /examples/example-work.txt -text
+/versions/MITCRL-1.0-draft-2/LICENSE -text
+/website/mitcrl-license-draft.txt -text
+/LICENSE-MITCRL -text
+/versions/MITCRL-1.0-draft-3/LICENSE -text
+/versions/MITCRL-1.0-draft-4/LICENSE -text
+/MITCRL-POLICY.json -text
+/examples/noai-0.2.0.json -text
+/examples/noai-manifest-0.2.0.json -text
+/examples/noai-manifest-0.3.0.json -text
+/examples/noai-consent-0.3.0.json -text

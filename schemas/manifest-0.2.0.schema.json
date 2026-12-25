@@ -21,7 +21,9 @@
       "enum": [
         "LicenseRef-Codereign-Community-1.0-draft",
         "LicenseRef-Codereign-Protected-1.0-draft",
-        "LicenseRef-Codereign-Commercial-1.0-draft"
+        "LicenseRef-Codereign-Commercial-1.0-draft",
+        "LicenseRef-MITCRL-NoAI-1.0-draft-4",
+        "LicenseRef-MITCRL-Configurable-1.0-draft-4"
       ]
     },
     "workSha256": {

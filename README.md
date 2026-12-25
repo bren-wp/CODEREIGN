@@ -1,42 +1,88 @@
-# CODEREIGN
+<p align="center">
+  <img src="branding/readme/mitcrl-hero.svg" alt="MITCRL — Your code. Your rights. Your rules." width="100%">
+</p>
 
-**Your code. Your rights. Your rules.**
+<h1 align="center">MITCRL — MIT + Creator Rights License</h1>
+<p align="center"><strong>Build freely. Choose how your work is used.</strong></p>
+<p align="center">
+  <a href="LICENSE-MITCRL">📜 License draft</a> ·
+  <a href="website/index.html">🌐 Website source</a> ·
+  <a href="docs/licenses/README.md">🌍 26 languages</a> ·
+  <a href="docs/en/MITCRL-GUIDE.md">⚙️ Adoption guide</a> ·
+  <a href="https://github.com/bren-wp/CODEREIGN/releases">📦 Development releases</a>
+</p>
 
-Independent developer rights and licensing tools. CODEREIGN is vendor-neutral and offline-first. This repository is a **v0.1.0 development foundation**, not a legally approved CRL license or a stable production release.
+> **Development and consultation status:** MITCRL 1.0 draft 4 is a non-operative, source-available license proposal. No legal approval, OSI approval, registered trademark, acquired domain or stable release is claimed. Existing CODEREIGN tooling remains under its operative MIT grant. The publisher designation **Brendigo LTD** is owner-selected; legal entity status remains pending verification. [Licensing and attribution](LICENSING.md).
 
-![CODEREIGN logo](branding/logo.svg)
+## ✨ A license built around creator choice
 
-## Implemented
-- Versioned policy specification and JSON Schema
-- Go policy validator, inspector and SHA-256 digest tool
-- Offline browser policy generator (JSON export)
-- Automated Go tests and cross-platform CI definition
-- Original visual identity and English/Croatian documentation
+MITCRL proposes a clear boundary between ordinary development and AI processing. Choose precisely what may be done with covered work, from commercial distribution to AI inference. Set every AI purpose to prohibited with one action, or allow only specifically selected purposes. The design is activity-based, not a blacklist of companies. The optional CODEREIGN tools work offline without registration or mandatory cloud services.
 
-## Start
+| Capability | What it provides |
+|---|---|
+| 🛡️ NoAI | Explicit prohibition of all seven recorded AI purposes, including local and remote assistance. |
+| 🎛️ Configurable rights | Independent allowed, restricted, consent-required and unspecified declarations. |
+| 🔏 Consent authentication | Detached Ed25519 manifest and consent verification plus subject, purpose, exact license and time checks. |
+| 🧾 Integrity | SHA-256 linkage of exact work and policy bytes; checksums are not ownership evidence. |
+| 🔍 Compatibility | Conservative bounded AND/OR and operation-specific findings; unknown and manual review when not established. |
+| 🌐 Multilingual guides | 26 offline language guides; English is the canonical consultation text. |
+| 💻 Local tooling | Go CLI and static HTML/CSS/JavaScript policy builder; no mandatory network. |
+
+## 🎯 Choose your AI policy
+
+| Purpose | NoAI | Configurable |
+|---|---|---|
+| AI inference, prompts, assistance and generation | Prohibited | Select individually |
+| Training | Prohibited | Select individually |
+| Fine-tuning | Prohibited | Select individually |
+| Dataset creation | Prohibited | Select individually |
+| Embeddings, indexing and retrieval | Prohibited | Select individually |
+| Evaluation and benchmarking | Prohibited | Select individually |
+| Distillation | Prohibited | Select individually |
+
+Collection, retention and transfer inherit the relevant AI purpose under the proposed terms. The default website draft restricts every AI purpose. Prohibited purposes cannot be made permitted by a routine consent record. Unknown purposes do not establish permission. A license cannot technically prevent access or override mandatory statutory exceptions.
+
+## 🚀 Quick start
+
+1. Read the [exact English license draft](LICENSE-MITCRL) and [repository rights notice](RIGHTS-NOTICE.md).
+2. Open `website/index.html` locally. Enter the project and rights holder, then choose the permissions and export `MITCRL-POLICY.json`.
+3. Check that the exported declaration matches the selected profile, before considering lawful adoption:
+
 ```sh
+go run ./cmd/codereign profiles
+go run ./cmd/codereign check-policy LicenseRef-MITCRL-NoAI-1.0-draft-4 MITCRL-POLICY.json
+go run ./cmd/codereign verify-manifest examples/noai-manifest-0.2.0.json examples/noai-0.2.0.json examples/example-work.txt
 go test ./...
-go run ./cmd/codereign validate examples/community.json
-go run ./cmd/codereign inspect examples/community.json
-go run ./cmd/codereign digest examples/community.json
 ```
 
-Open `website/index.html` in a browser to generate a draft policy locally. No registration or transmission required. Check exported policies with the CLI.
+For a policy allowing any AI purpose or requiring consent, use `LicenseRef-MITCRL-Configurable-1.0-draft-4`. Go 1.22 is the declared minimum for the current tool module. Do not copy a draft over existing licenses. See [step-by-step project adoption](docs/en/MITCRL-GUIDE.md) and [CLI reference](docs/en/CLI-REFERENCE.md).
 
-## Important
-The policy expresses intended permissions; it is not itself a license grant, legal verdict, or technical access control. CRL Community, Protected and Commercial are proposals requiring independent legal review. Existing author rights and license grants are not overridden. The tooling is proposed under MIT; the CRL concepts are not OSI-approved.
+<img src="branding/readme/rights-flow.svg" alt="Four stages: choose policy, bind bytes, verify evidence, review adoption" width="100%">
 
-[Roadmap](ROADMAP.md) · [Architecture](docs/en/architecture.md) · [Legal framework](docs/en/legal.md) · [Hrvatski](README.hr.md)
+## 🌍 License guides in 26 languages
 
-## Verification
-See [VERIFICATION.txt](VERIFICATION.txt) for actual local checks. Go source and CI are provided but compilation and Go tests remain unverified in the preparation environment.
+[English](docs/licenses/en.md) · [Hrvatski](docs/licenses/hr.md) · [Deutsch](docs/licenses/de.md) · [Français](docs/licenses/fr.md) · [Español](docs/licenses/es.md) · [Italiano](docs/licenses/it.md) · [Português](docs/licenses/pt.md) · [Nederlands](docs/licenses/nl.md) · [Polski](docs/licenses/pl.md) · [Čeština](docs/licenses/cs.md) · [Slovenčina](docs/licenses/sk.md) · [Slovenščina](docs/licenses/sl.md) · [Magyar](docs/licenses/hu.md) · [Română](docs/licenses/ro.md) · [Български](docs/licenses/bg.md) · [Ελληνικά](docs/licenses/el.md) · [Svenska](docs/licenses/sv.md) · [Dansk](docs/licenses/da.md) · [Suomi](docs/licenses/fi.md) · [Українська](docs/licenses/uk.md) · [Türkçe](docs/licenses/tr.md) · [العربية](docs/licenses/ar.md) · [日本語](docs/licenses/ja.md) · [한국어](docs/licenses/ko.md) · [简体中文](docs/licenses/zh-Hans.md) · [हिन्दी](docs/licenses/hi.md).
 
-## Project blueprint and launch
-- [Master specification](docs/en/MASTER-SPECIFICATION.md) — module acceptance, roadmap and comparison principles
-- [Brand and domain strategy](branding/DOMAIN-STRATEGY.md) — cleared ownership is a launch gate; no domain purchase yet
-- [CRL drafting specification](licenses/drafts/CRL-DESIGN-0.1.0.md) — non-operative and pending legal review
-- [Launch and adoption](docs/en/ADOPTION-AND-LAUNCH.md)
-- [Croatian master specification](docs/hr/GLAVNA-SPECIFIKACIJA.md)
+[Browse all language guides on the website](website/languages/index.html). These are localized explanatory summaries, not full legally reviewed translations or operative license versions. Full informational translations in [Croatian](docs/licenses/hr-full-draft.md), [German](docs/licenses/de-full-draft.md) and [Spanish](docs/licenses/es-full-draft.md) are also available, pending legal and native-language review. The existing generator UI is English/Croatian.
 
-## v0.2.0 development
-The [rights engine](docs/en/RIGHTS-ENGINE-0.2.0.md) now defines native draft profiles, 0.2.0 policy schema, hash-bound manifests, asserted consent scope evaluation and conservative compatibility findings. Cross-platform CI is the release acceptance gate. The website generator remains a legacy 0.1.0 draft-policy editor until its upgrade. No approved CRL legal text, trademark clearance or domain acquisition is claimed.
+## 📚 Documentation
+
+| Area | Resources |
+|---|---|
+| License and application | [Original draft](LICENSE-MITCRL) · [Adoption](docs/en/MITCRL-GUIDE.md) · [Licensing](LICENSING.md) · [Policy](MITCRL-POLICY.json) |
+| Technical reference | [CLI](docs/en/CLI-REFERENCE.md) · [Architecture](docs/en/architecture.md) · [Rights engine](docs/en/RIGHTS-ENGINE-0.2.0.md) · [Authenticated manifest](docs/en/AUTHENTICATED-MANIFEST.md) |
+| Legal and security | [Legal design](docs/en/legal.md) · [Security](SECURITY.md) · [Governance](GOVERNANCE.md) |
+| Delivery | [Roadmap](ROADMAP.md) · [30 chapters / 12 modules](docs/ACCEPTANCE.md) · [Changelog](CHANGELOG.md) · [Verification](VERIFICATION.txt) |
+| Brand and website | [Brand guidelines](branding/GUIDELINES.md) · [Domain strategy](branding/DOMAIN-STRATEGY.md) · [Website](website/index.html) |
+| Croatian documentation | [README.hr.md](README.hr.md) · [Upute](docs/hr/upute.md) · [Prava](docs/hr/PRAVA-0.2.0.md) |
+| All documentation | [Documentation directory](docs/README.md) |
+
+## 🧩 Development and contribution
+
+All 30 development chapters and 12 modules remain mandatory. Some modules are partial, others are planned; no fake endpoints or invented feature acceptance. Build and verify the latest head on Linux, Windows and macOS. Follow [AGENTS.md](AGENTS.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## 🏢 Publisher and contact
+
+Owner-selected designation: **Brendigo LTD** · [brendigo.com](https://brendigo.com) · [info@brendigo.com](mailto:info@brendigo.com). The publisher's legal entity status, name/trademark clearance and domain ownership remain release gates. The proposed public domain is mitcrl.org, not an asserted active or owned site.
+
+<p align="center"><strong>MITCRL · Original creator-rights project · CODEREIGN tooling</strong></p>

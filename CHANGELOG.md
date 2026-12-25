@@ -8,3 +8,35 @@ Initial draft foundation and detailed strategy: policy schema, validator, inspec
 - Conservative operation-specific license compatibility findings.
 - CLI templates, manifests, evaluation and compatibility; versioned schemas, fixtures and tests.
 - Cross-platform CI builds candidate binaries; legal, trademark/domain and production gates remain pending.
+
+### MITCRL identity and verification candidate
+- MITCRL public acronym, license-first website and independently drafted, non-operative 1.0 consultation text; CODEREIGN repository and existing technical IDs preserved.
+- Exact manifest verification, detached Ed25519 consent signature validation with separately supplied public key, and signed scope evaluation.
+- Website policy generator upgraded to all eleven 0.2.0 purposes.
+
+## 0.2.1-dev — development candidate
+- Independent MITCRL identity and Brendigo publisher attribution based on the official website.
+- Immutable consultation draft 2 mirrored at the repository root, version archive and website.
+- Retained legacy compatibility identifier and original operative tooling grant.
+- Added exact-byte publication checks and separate development release version.
+
+## 0.2.2-dev — development candidate
+- Owner-selected Brendigo LTD publisher designation, explicitly distinguished from verified legal entity information.
+- Consultation draft 3; archived draft 2 without changing its bytes.
+
+## 0.2.3-dev — development candidate
+- MITCRL consultation draft 4: express, purpose-specific AI restrictions including all-AI prohibition.
+- Strict NoAI and configurable profiles, shared manifest policy checks, regression tests for signed-consent bypass and legacy-schema downgrade.
+- Repository draft AI declaration, exact SHA-256 rights notice, and default-deny-all AI website builder.
+
+## 0.2.4-dev — documentation and localization candidate
+- Original README graphics and marketing presentation, English/Croatian documentation, full CLI and 30-chapter/12-module acceptance map.
+- 26 localized explanatory license guides and offline web pages, catalog and automated link checks. These are not reviewed legal translations.
+
+## 0.2.5-dev — native rights and compatibility candidate
+- Signed manifest schema 0.3.0 binds exact embedded license, work, policy and issuer key.
+- Domain-separated detached manifest/consent verification with the same pinned issuer; legacy manifests remain supported.
+- Bounded AND/OR compatibility alternatives; unsupported exception expressions remain unknown.
+- Cross-platform signed fixtures and negative regression tests.
+- Added full informational German and Spanish license translations, alongside Croatian.
+- Pinned CI actions to resolved upstream commit SHAs; disabled persisted checkout credentials in the read-only matrix and bounded execution time.
