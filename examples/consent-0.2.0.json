@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "0.2.0",
+  "status": "asserted",
+  "manifestSha256": "0c14053f969c7b8d8b1072f0d60106503e952c4f4d4f91ee1ccbe76e1bbd2ad4",
+  "subject": "example-developer",
+  "purpose": "aiTraining",
+  "notBefore": "2026-12-24T00:00:00Z",
+  "notAfter": "2026-12-26T00:00:00Z",
+  "evidence": "example-only-not-an-operative-grant"
+}

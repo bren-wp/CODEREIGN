@@ -11,3 +11,5 @@ CRL nije pravno verificirana licenca. JSON izražava namjeru autora, ne daje sam
 [Detaljne upute](docs/hr/upute.md) · [Roadmap](ROADMAP.md) · [English](README.md)
 
 [Glavna specifikacija](docs/hr/GLAVNA-SPECIFIKACIJA.md) · [Brending i domene](branding/DOMAIN-STRATEGY.md)
+
+[Prava i pristanak u v0.2.0](docs/hr/PRAVA-0.2.0.md).

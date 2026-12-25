@@ -1,0 +1,20 @@
+# 0.2.0 development rights engine
+The executable framework includes three non-operative draft profiles. A v0.2.0 policy explicitly distinguishes inference, retrieval, evaluation, training, fine-tuning, distillation and dataset creation; the 0.1.0 policy remains supported and omitted new activities evaluate as unspecified. The profile is a maximum declaration, not a license grant: a policy can narrow a template but cannot broadly mark reserved activities allowed. IDs are local LicenseRef placeholders and not SPDX-listed.
+
+```sh
+go run ./cmd/codereign profiles
+go run ./cmd/codereign validate examples/community-0.2.0.json
+go run ./cmd/codereign evaluate examples/manifest-0.2.0.json examples/community-0.2.0.json examples/example-work.txt aiTraining example-developer 2026-12-25T00:00:00Z examples/consent-0.2.0.json
+go run ./cmd/codereign compatibility GPL-3.0-only LicenseRef-Codereign-Community-1.0-draft combine-distribute
+```
+
+Generate your own manifest after separately reviewing profile and policy:
+```sh
+go run ./cmd/codereign template LicenseRef-Codereign-Community-1.0-draft MyProject MyName > policy.json
+go run ./cmd/codereign manifest LicenseRef-Codereign-Community-1.0-draft policy.json my-work.zip > manifest.json
+```
+Never redirect onto an existing file without intending to overwrite it. CLI itself never writes input files. Manifest addresses exact bytes of one regular work file and policy; any change invalidates binding. Asserted consent binds exact manifest digest, subject, purpose and half-open RFC3339 interval [start,end); evidence is a local reference only, unverified. Missing/nonmatching consent does not become an affirmative result; matching record is reported as asserted-consent-matches, never verified legal permission. Signatures, authority, legal license text binding and revocation enforcement remain future work.
+
+Compatibility covers bare selected identifiers and three specific operation types. CRL drafts require manual review; combined distribution with covered copyleft identifiers flags potential conflict, not a conclusive prohibition. Unknown SPDX expressions remain unknown. Identical standard identifiers are not proof of compatibility. No automated legal judgment or relicense operation.
+
+JSON Schema checks structure; Go checks strict exact top-level fields, duplicate keys, bounds, date ordering, policy maximum and digest linkage. End-to-end examples deliberately use fictional holders and consent evidence.

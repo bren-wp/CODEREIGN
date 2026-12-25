@@ -7,6 +7,7 @@ permissions:
 jobs:
   test:
     strategy:
+      fail-fast: false
       matrix:
         os: [ubuntu-latest, windows-latest, macos-latest]
     runs-on: ${{ matrix.os }}
@@ -17,5 +18,15 @@ jobs:
           go-version-file: go.mod
           cache: false
       - run: go vet ./...
-      - run: go test ./...
+      - run: go test -v ./...
       - run: go run ./cmd/codereign validate examples/community.json
+      - run: go run ./cmd/codereign validate examples/community-0.2.0.json
+      - run: go run ./cmd/codereign evaluate examples/manifest-0.2.0.json examples/community-0.2.0.json examples/example-work.txt aiTraining example-developer 2026-12-25T00:00:00Z examples/consent-0.2.0.json
+      - run: go run ./cmd/codereign compatibility GPL-3.0-only LicenseRef-Codereign-Community-1.0-draft combine-distribute
+      - run: mkdir dist
+      - run: go build -trimpath -o dist/ ./cmd/codereign
+      - uses: actions/upload-artifact@v4
+        with:
+          name: codereign-v0.2.0-dev-${{ matrix.os }}
+          path: dist/
+          if-no-files-found: error

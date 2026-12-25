@@ -37,3 +37,6 @@ See [VERIFICATION.txt](VERIFICATION.txt) for actual local checks. Go source and 
 - [CRL drafting specification](licenses/drafts/CRL-DESIGN-0.1.0.md) — non-operative and pending legal review
 - [Launch and adoption](docs/en/ADOPTION-AND-LAUNCH.md)
 - [Croatian master specification](docs/hr/GLAVNA-SPECIFIKACIJA.md)
+
+## v0.2.0 development
+The [rights engine](docs/en/RIGHTS-ENGINE-0.2.0.md) now defines native draft profiles, 0.2.0 policy schema, hash-bound manifests, asserted consent scope evaluation and conservative compatibility findings. Cross-platform CI is the release acceptance gate. The website generator remains a legacy 0.1.0 draft-policy editor until its upgrade. No approved CRL legal text, trademark clearance or domain acquisition is claimed.

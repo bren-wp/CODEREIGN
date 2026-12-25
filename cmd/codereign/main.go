@@ -1,13 +1,47 @@
 package main
-import("codereign/core/policy";"crypto/sha256";"encoding/json";"fmt";"io";"os")
+
+import(
+ "bytes"
+ "codereign/core/compatibility"
+ "codereign/core/framework"
+ "codereign/core/policy"
+ "codereign/core/rights"
+ "crypto/sha256"
+ "encoding/json"
+ "fmt"
+ "io"
+ "os"
+ "time"
+)
+const version="0.2.0-dev"
+func openRegular(path string)(*os.File,error){
+ info,e:=os.Lstat(path);if e!=nil{return nil,e};if !info.Mode().IsRegular(){return nil,fmt.Errorf("regular file required")}
+ f,e:=os.Open(path);if e!=nil{return nil,e};actual,e:=f.Stat();if e!=nil||!actual.Mode().IsRegular()||!os.SameFile(info,actual){f.Close();return nil,fmt.Errorf("file changed while opening")};return f,nil
+}
+func readBounded(path string)([]byte,error){f,e:=openRegular(path);if e!=nil{return nil,e};defer f.Close();b,e:=io.ReadAll(io.LimitReader(f,policy.MaxBytes+1));if e==nil&&len(b)>policy.MaxBytes{return nil,fmt.Errorf("document exceeds 64 KiB")};return b,e}
+func output(out io.Writer,v any)error{enc:=json.NewEncoder(out);enc.SetIndent("","  ");return enc.Encode(v)}
 func run(args []string,out io.Writer)error{
- if len(args)!=2{return fmt.Errorf("usage: codereign validate|inspect|digest POLICY.json")}
- if args[0]!="validate"&&args[0]!="inspect"&&args[0]!="digest"{return fmt.Errorf("unknown command: %s",args[0])}
- info,e:=os.Lstat(args[1]);if e!=nil{return e};if !info.Mode().IsRegular(){return fmt.Errorf("regular file required")}
- f,e:=os.Open(args[1]);if e!=nil{return e};defer f.Close()
- if args[0]=="digest"{h:=sha256.New();if _,e=io.Copy(h,f);e!=nil{return e};_,e=fmt.Fprintf(out,"%x\n",h.Sum(nil));return e}
- p,e:=policy.Read(f);if e!=nil{return e}
- if args[0]=="inspect"{enc:=json.NewEncoder(out);enc.SetIndent("","  ");return enc.Encode(p)}
- _,e=fmt.Fprintln(out,"Valid draft structure; no legal compliance finding.");return e
+ if len(args)==0{return fmt.Errorf("usage: codereign version|profiles|template|validate|inspect|digest|manifest|evaluate|compatibility")}
+ switch args[0]{
+ case "version":if len(args)!=1{return fmt.Errorf("usage: version")};_,e:=fmt.Fprintln(out,version);return e
+ case "profiles":if len(args)!=1{return fmt.Errorf("usage: profiles")};return output(out,framework.Profiles())
+ case "template":
+  if len(args)!=4{return fmt.Errorf("usage: template PROFILE PROJECT HOLDER")};p,e:=framework.Template(args[1],args[2],args[3]);if e!=nil{return e};b,e:=json.Marshal(p);if e!=nil{return e};if _,e=policy.Read(bytes.NewReader(b));e!=nil{return e};return output(out,p)
+ case "manifest":
+  if len(args)!=4{return fmt.Errorf("usage: manifest PROFILE POLICY WORK")};if !framework.Known(args[1]){return fmt.Errorf("unknown draft profile")};b,e:=readBounded(args[2]);if e!=nil{return e};p,e:=policy.Read(bytes.NewReader(b));if e!=nil{return e};t,e:=framework.Template(args[1],p.Project,p.RightsHolder);if e!=nil{return e};for k,v:=range p.Permissions{if v=="allowed"&&t.Permissions[k]!="allowed"{return fmt.Errorf("policy broadens draft profile: %s",k)}};f,e:=openRegular(args[3]);if e!=nil{return e};defer f.Close();h:=sha256.New();if _,e=io.Copy(h,f);e!=nil{return e};return output(out,rights.Manifest{SchemaVersion:"0.2.0",Status:"draft",Profile:args[1],WorkSHA256:fmt.Sprintf("%x",h.Sum(nil)),PolicySHA256:rights.Digest(b)})
+ case "evaluate":
+  if len(args)!=7&&len(args)!=8{return fmt.Errorf("usage: evaluate MANIFEST POLICY WORK PURPOSE SUBJECT RFC3339_TIME [CONSENT]")}
+  m,e:=readBounded(args[1]);if e!=nil{return e};p,e:=readBounded(args[2]);if e!=nil{return e};w,e:=openRegular(args[3]);if e!=nil{return e};defer w.Close()
+  at,e:=time.Parse(time.RFC3339,args[6]);if e!=nil{return e};var c *rights.Consent
+  if len(args)==8{b,e:=readBounded(args[7]);if e!=nil{return e};v,e:=rights.ReadConsent(bytes.NewReader(b));if e!=nil{return e};c=&v}
+  r,e:=rights.Evaluate(m,p,w,args[4],args[5],at,c);if e!=nil{return e};return output(out,r)
+ case "compatibility":
+  if len(args)!=4{return fmt.Errorf("usage: compatibility LEFT RIGHT OPERATION")};r,e:=compatibility.Compare(args[1],args[2],args[3]);if e!=nil{return e};return output(out,r)
+ case "validate","inspect","digest":
+  if len(args)!=2{return fmt.Errorf("usage: %s FILE",args[0])};f,e:=openRegular(args[1]);if e!=nil{return e};defer f.Close()
+  if args[0]=="digest"{h:=sha256.New();if _,e=io.Copy(h,f);e!=nil{return e};_,e=fmt.Fprintf(out,"%x\n",h.Sum(nil));return e}
+  p,e:=policy.Read(f);if e!=nil{return e};if args[0]=="inspect"{return output(out,p)};_,e=fmt.Fprintln(out,"Valid draft structure; no legal compliance finding.");return e
+ default:return fmt.Errorf("unknown command: %s",args[0])
+ }
 }
 func main(){if e:=run(os.Args[1:],os.Stdout);e!=nil{fmt.Fprintln(os.Stderr,e);os.Exit(1)}}
