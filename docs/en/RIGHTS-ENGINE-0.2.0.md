@@ -18,3 +18,6 @@ Never redirect onto an existing file without intending to overwrite it. CLI itse
 Compatibility covers bare selected identifiers and three specific operation types. CRL drafts require manual review; combined distribution with covered copyleft identifiers flags potential conflict, not a conclusive prohibition. Unknown SPDX expressions remain unknown. Identical standard identifiers are not proof of compatibility. No automated legal judgment or relicense operation.
 
 JSON Schema checks structure; Go checks strict exact top-level fields, duplicate keys, bounds, date ordering, policy maximum and digest linkage. End-to-end examples deliberately use fictional holders and consent evidence.
+
+## Development artifact gate
+The branch push workflow tests all three platform runners before packaging their binaries, SHA-256 checksums and publishing the one authorized v0.2.0-dev prerelease. It checks the current branch head and existing tag and does not overwrite versions. Pull-request runs remain read-only. Publication depends on GitHub Actions permissions and successful runs; neither a configured workflow nor a queued run proves publication.
