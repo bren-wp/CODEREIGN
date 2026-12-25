@@ -8,3 +8,8 @@ Initial draft foundation and detailed strategy: policy schema, validator, inspec
 - Conservative operation-specific license compatibility findings.
 - CLI templates, manifests, evaluation and compatibility; versioned schemas, fixtures and tests.
 - Cross-platform CI builds candidate binaries; legal, trademark/domain and production gates remain pending.
+
+### MITCRL identity and verification candidate
+- MITCRL public acronym, license-first website and independently drafted, non-operative 1.0 consultation text; CODEREIGN repository and existing technical IDs preserved.
+- Exact manifest verification, detached Ed25519 consent signature validation with separately supplied public key, and signed scope evaluation.
+- Website policy generator upgraded to all eleven 0.2.0 purposes.

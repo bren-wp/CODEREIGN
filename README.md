@@ -1,42 +1,35 @@
-# CODEREIGN
+# MITCRL — MIT + Creator Rights License
 
-**Your code. Your rights. Your rules.**
+**Ordinary development freedom. Explicit consent for reserved AI uses.**
 
-Independent developer rights and licensing tools. CODEREIGN is vendor-neutral and offline-first. This repository is a **v0.1.0 development foundation**, not a legally approved CRL license or a stable production release.
+MITCRL is an independent, vendor-neutral proposed source-available license. CODEREIGN is the project repository and optional tooling. No affiliation with MIT, MITNC, OSI or SPDX is implied.
 
-![CODEREIGN logo](branding/logo.svg)
+> **Consultation draft — not an operative license.** Independent legal review and formal adoption remain necessary. The tools in this repository retain the standard MIT license in the root LICENSE file.
 
-## Implemented
-- Versioned policy specification and JSON Schema
-- Go policy validator, inspector and SHA-256 digest tool
-- Offline browser policy generator (JSON export)
-- Automated Go tests and cross-platform CI definition
-- Original visual identity and English/Croatian documentation
+## Read the license
+- [MITCRL 1.0 consultation draft](versions/MITCRL-1.0-draft/LICENSE) — exact versioned text
+- [MITCRL website source](website/index.html) — local license-first website and policy generator
+- [Usage and reference analysis](docs/en/MITCRL-REFERENCE.md)
+- [Hrvatski](README.hr.md)
 
-## Start
+## Why MITCRL?
+The proposed license permits ordinary use, commercial development, modification and redistribution while asking for separate consent for defined AI activities. The rules address activities, not named AI companies. Session-directed coding assistance is distinct from training and reusable datasets. Existing third-party licenses and mandatory statutory exceptions remain unaffected.
+
+The reference project [MITNC](https://github.com/the-shop/mitnc) shows a compact license-first structure; MITCRL uses its own terms and branding. Proposed permissions are not enforceable merely because they appear in this repository.
+
+## Intended use and limitations
+- Review the draft; do not replace an existing LICENSE or make it operative yet.
+- Keep original copyright and third-party notices and obtain contributor authorization.
+- A custom license is not automatically OSI-approved. A JSON manifest does not prove a grant.
+- No company blacklist or mandatory external service.
+
+## Optional CODEREIGN tools
 ```sh
 go test ./...
-go run ./cmd/codereign validate examples/community.json
-go run ./cmd/codereign inspect examples/community.json
-go run ./cmd/codereign digest examples/community.json
+go run ./cmd/codereign license
+go run ./cmd/codereign profiles
+go run ./cmd/codereign validate examples/community-0.2.0.json
 ```
+[Rights engine and CLI](docs/en/RIGHTS-ENGINE-0.2.0.md) · [Master specification](docs/en/MASTER-SPECIFICATION.md) · [Roadmap](ROADMAP.md) · [Brand/domain](branding/DOMAIN-STRATEGY.md) · [Legal framework](docs/en/legal.md) · [Verification](VERIFICATION.txt).
 
-Open `website/index.html` in a browser to generate a draft policy locally. No registration or transmission required. Check exported policies with the CLI.
-
-## Important
-The policy expresses intended permissions; it is not itself a license grant, legal verdict, or technical access control. CRL Community, Protected and Commercial are proposals requiring independent legal review. Existing author rights and license grants are not overridden. The tooling is proposed under MIT; the CRL concepts are not OSI-approved.
-
-[Roadmap](ROADMAP.md) · [Architecture](docs/en/architecture.md) · [Legal framework](docs/en/legal.md) · [Hrvatski](README.hr.md)
-
-## Verification
-See [VERIFICATION.txt](VERIFICATION.txt) for actual local checks. Go source and CI are provided but compilation and Go tests remain unverified in the preparation environment.
-
-## Project blueprint and launch
-- [Master specification](docs/en/MASTER-SPECIFICATION.md) — module acceptance, roadmap and comparison principles
-- [Brand and domain strategy](branding/DOMAIN-STRATEGY.md) — cleared ownership is a launch gate; no domain purchase yet
-- [CRL drafting specification](licenses/drafts/CRL-DESIGN-0.1.0.md) — non-operative and pending legal review
-- [Launch and adoption](docs/en/ADOPTION-AND-LAUNCH.md)
-- [Croatian master specification](docs/hr/GLAVNA-SPECIFIKACIJA.md)
-
-## v0.2.0 development
-The [rights engine](docs/en/RIGHTS-ENGINE-0.2.0.md) now defines native draft profiles, 0.2.0 policy schema, hash-bound manifests, asserted consent scope evaluation and conservative compatibility findings. Cross-platform CI is the release acceptance gate. The website generator remains a legacy 0.1.0 draft-policy editor until its upgrade. No approved CRL legal text, trademark clearance or domain acquisition is claimed.
+All 30 development chapters and 12 modules remain in scope. Development release status depends on latest-head CI and actual release publication.

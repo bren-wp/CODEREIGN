@@ -3,3 +3,6 @@ Working name CODEREIGN, slogan “Your code. Your rights. Your rules.” Origina
 
 ## 0.2.0 assets
 Use logo.svg for dark background, logo-light.svg for light, logo-monochrome.svg for black-on-light printing and icon.svg for small marks. All retain the same geometry and name. SVG text uses system fonts; exact typography may vary across platforms. Name, domain and trademark clearance is still pending.
+
+## Current public identity
+MITCRL is the public license and website mark (MIT + Creator Rights License). The site uses the typographic MITCRL wordmark with Midnight/Mint, and a distinct favicon derived from CODEREIGN's original geometric icon. CODEREIGN remains the tools/project identity; historic graphics remain valid for tooling. No MIT affiliation or registered trademark is claimed.

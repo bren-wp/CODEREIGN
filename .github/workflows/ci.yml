@@ -19,6 +19,8 @@ jobs:
           cache: false
       - run: go vet ./...
       - run: go test -v ./...
+      - run: go run ./cmd/codereign license
+      - run: go run ./cmd/codereign verify-manifest examples/manifest-0.2.0.json examples/community-0.2.0.json examples/example-work.txt
       - run: go run ./cmd/codereign validate examples/community.json
       - run: go run ./cmd/codereign validate examples/community-0.2.0.json
       - run: go run ./cmd/codereign evaluate examples/manifest-0.2.0.json examples/community-0.2.0.json examples/example-work.txt aiTraining example-developer 2026-12-25T00:00:00Z examples/consent-0.2.0.json
@@ -32,7 +34,7 @@ jobs:
           if-no-files-found: error
   prerelease:
     # Publish only this authorized development candidate, after the complete matrix.
-    if: github.event_name == 'push' && github.ref == 'refs/heads/development/codereign-foundation'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/development/mitcrl'
     needs: test
     runs-on: ubuntu-latest
     permissions:
@@ -72,7 +74,7 @@ jobs:
         run: |
           set -euo pipefail
           # Never publish a superseded head or overwrite an existing version/tag.
-          head="$(gh api "repos/$GH_REPO/git/ref/heads/development/codereign-foundation" --jq .object.sha)"
+          head="$(gh api "repos/$GH_REPO/git/ref/heads/development/mitcrl" --jq .object.sha)"
           if [ "$head" != "$GITHUB_SHA" ]; then echo "Superseded candidate: no release."; exit 0; fi
           existing="$(git ls-remote --tags origin refs/tags/v0.2.0-dev)"
           if [ -n "$existing" ]; then echo "Development version already tagged; not overwritten."; exit 0; fi

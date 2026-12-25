@@ -1,0 +1,91 @@
+MIT + Creator Rights License (MITCRL)
+Version 1.0 — CONSULTATION DRAFT
+Proposed identifier: LicenseRef-MITCRL-1.0-draft
+
+IMPORTANT: This is a proposed license text for public discussion and legal
+review. It is not operative, does not grant any rights, and must not be used
+to relicense an existing work. The proposed terms below take effect only
+after approval and express adoption of a finalized text by a rights holder.
+
+1. Scope and definitions
+"Work" means material expressly identified by its rights holder as subject
+to the final license, excluding third-party material, independently created
+material, and material not within the holder's rights. "Recipient" means
+any person or entity receiving that material. "Rights holder" means a
+person or entity with authority to grant the relevant rights. "Reserved AI
+activity" means using protected material to build or alter model parameters,
+assemble or distribute training or evaluation corpora, conduct systematic
+model evaluation or retrieval indexing for reuse beyond a user's session,
+or transfer protected material for such purposes. It includes training,
+fine-tuning and distillation to the extent they exercise reserved rights.
+
+2. Ordinary use
+Subject to the conditions below, the proposed grant would permit a recipient
+to use, reproduce, modify, combine, publish, and redistribute covered
+material, including for commercial purposes, without a fee. Recipients
+may sell copies and derivative products under terms consistent with this
+license. This grant would not automatically cover reserved AI activities.
+The license would not distinguish among named companies, nations, or
+individuals; the nature and authorized scope of an activity are decisive.
+
+3. Notices and downstream use
+Distributions of covered material and substantial portions or adaptations
+would preserve applicable copyright and license notices and identify the
+exact license version. Recipients could not grant a broader right to
+protected material than they received. Independent works, unrelated
+software and existing third-party components would retain their own terms.
+No recipient would be required to publish unrelated proprietary source.
+
+4. User-directed AI assistance
+A recipient could use a tool for ordinary, session-directed assistance
+with the work, provided processing is limited to the requested task and
+does not convert the material into training, reusable evaluation or
+retrieval assets. Necessary temporary processing and legally required
+security records would be subject to applicable law and appropriate
+retention limits. Separate consent would be needed for reserved uses.
+Use of a tool would not, by itself, establish third-party authorization
+to retain or exploit the material beyond the task.
+
+5. Reservation and separate consent
+Rights controlled by the holder for reserved AI activities would remain
+ungranted without separate permission, where law permits. An affirmative
+permission should identify the grantor, grantee, work, purposes, version,
+effective interval and any conditions. Permission would not be inferred
+from silence, public accessibility, a machine-readable declaration alone,
+or access through an intermediary. A rights holder may expressly
+communicate a text-and-data-mining reservation by legally appropriate
+means, including machine-readable signals when required. Such signals do
+not override applicable law or independently prevent technical access.
+
+6. Exceptions and existing rights
+Nothing in the proposed license would restrict activity permitted under
+mandatory law or exclude a nonwaivable exception, including applicable
+scientific research exceptions. Previously valid grants and independent
+rights remain unaffected. The final license cannot alter another
+agreement merely by being published. The rights holder must review any
+hosting terms, contributor rights and dependency obligations before use.
+
+7. Good faith, breach and cure
+A recipient should have a reasonable opportunity to investigate and cure
+a material remediable breach following sufficiently specific notice.
+A final text would define the notice procedure, cure period, termination
+and prospective reinstatement, preserving lawful accrued rights and
+mandatory remedies. Neither a public allegation nor an automated finding
+would by itself establish infringement. Evidence should be retained and
+reviewed rather than assumed.
+
+8. No implied rights, warranty or endorsement
+No trademark, patent or other right beyond an expressly authorized grant
+would be implied. Subject to mandatory law, the work would be provided
+without promises of fitness, accuracy, uninterrupted availability or
+noninfringement. Any limitation of liability, governing law, competent
+forum, severability and jurisdiction-specific provisions must be reviewed
+before final adoption. No affiliation with MIT, OSI, SPDX or MITNC is
+implied.
+
+9. Versioning
+This consultation draft is immutable once published as a version. Any
+revision must be published under a new version and separately adopted.
+Informational summaries and translations do not supersede the finalized
+operative text. A machine-readable manifest can bind exact bytes but does
+not prove a person's legal authority or an agreement's validity.

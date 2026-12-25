@@ -1,0 +1,10 @@
+# MITCRL — license-first public project
+MITCRL is the working public license acronym and website identity, expanded as MIT + Creator Rights License. CODEREIGN is the repository/tooling identity. Earlier CRL/Codereign profile identifiers are preserved for existing policy manifests; they are legacy technical IDs, not the public license name. Do not silently rewrite exact-byte manifests or prior licenses.
+
+Reference reviewed 2026-12-25: https://github.com/the-shop/mitnc (current 1.1 README and LICENSE; 1.0 archived under versions). MITNC uses a small license-first repository, frozen historical versions, permissive ordinary use, conduct-based AI exclusions, bounded assistance, rights reservations, remediation and installation guidance. MITCRL adopts a similar *project organization* and independent license-first communication, not its text, branding, exclusions, or claims. MITCRL's proposed default is purpose-based consent irrespective of vendor; no blacklist. Existing twelve modules and thirty stages remain mandatory and optional to license adoption. The draft is non-operative; tools' root MIT license remains unchanged.
+
+## Before adoption
+Read the exact version, compare existing licenses and obtain all necessary permissions. Keep upstream notices. No automatic overwrite, relicensing or changes to previously granted rights. Once counsel approves a final version, provide a non-destructive copy workflow with clear source and checksum. Until then, download for review only. Custom draft IDs are not official SPDX identifiers.
+
+## Official website
+MITCRL, candidate domain mitcrl.org, alternatives mitcrl.com and mitcrl.dev. Search returned no authoritative availability or trademark clearance. Check registrar RDAP, price, EUIPO TMview, WIPO and relevant goods/services before any purchase or launch. No domains purchased. No MIT institution affiliation or certification. The website is standalone local HTML/CSS/JS and mirrors canonical draft bytes, no external scripts or tracking.

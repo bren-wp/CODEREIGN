@@ -4,3 +4,5 @@
 /examples/manifest-0.2.0.json -text
 /examples/consent-0.2.0.json -text
 /examples/example-work.txt -text
+/versions/MITCRL-1.0-draft/LICENSE -text
+/website/mitcrl-license-draft.txt -text
