@@ -9,7 +9,7 @@ Current scope: all 30 chapters and 12 modules, no substitutions. This matrix rec
 | 3 | Rights definitions | Draft 4 explicit seven AI purposes plus linked activity; verify legal scope. |
 | 4 | Schemas | 0.1.0 / 0.2.0 strict validation; schema/Go consistency and malformed fixtures. |
 | 5 | AI policy | NoAI and configurable implemented; pass signed-consent and downgrade regression tests. |
-| 6 | Compatibility | Conservative bare-ID findings; extend evidence and expressions without false positives. |
+| 6 | Compatibility | Conservative bare-ID and bounded AND/OR expression findings; WITH exceptions and broader evidence pending. |
 | 7 | Generator | Offline EN/HR generator; independent browser/accessibility verification. |
 | 8 | Studio | Partial generator only; complete persistent local editor before acceptance. |
 | 9 | CLI | Implemented current commands; latest-head native binaries and tests on three OSes. |
@@ -17,8 +17,8 @@ Current scope: all 30 chapters and 12 modules, no substitutions. This matrix rec
 | 11 | Dependencies | Pending; verified dependency graph and declared license provenance. |
 | 12 | SPDX/CycloneDX | Pending; interoperable outputs; custom identifiers never represented as listed SPDX IDs. |
 | 13 | CI | Three-platform workflow; require successful exact latest-head run. |
-| 14 | Signatures | Detached consent verification implemented; trust, revocation and release signing pending. |
-| 15 | Integrity | SHA-256 work/policy bindings and exact draft mirrors; add finalized license scope binding. |
+| 14 | Signatures | Detached manifest and consent verification with pinned issuer key implemented; identity, revocation and release signing pending. |
+| 15 | Integrity | SHA-256 work/policy bindings and exact draft mirrors; v0.3.0 binds exact draft license and issuer key; finalized license scope binding remains pending. |
 | 16 | Versions | Immutable draft archive and guarded prerelease; verify published artifacts. |
 | 17 | TDM reservations | Draft reservation clause; legal and hosting-specific machine-readable signal review. |
 | 18 | Registry | Pending; opt-in self-hosted registry and provenance. |

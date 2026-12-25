@@ -11,3 +11,5 @@ Permitido solo cubre el fin indicado; prohibido no otorga derechos; consentimien
 Antes de adoptar, verificar titularidad, licencias existentes y excepciones legales; vincular la política exacta y la versión de licencia. Se conservan derechos anteriores. La licencia no impide técnicamente el acceso.
 
 [MITCRL draft 4 — English source](../../versions/MITCRL-1.0-draft-4/LICENSE) · [MITCRL-POLICY.json](../../MITCRL-POLICY.json) · [Languages](README.md)
+
+[Traducción informativa completa](es-full-draft.md).

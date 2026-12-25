@@ -32,3 +32,11 @@ Initial draft foundation and detailed strategy: policy schema, validator, inspec
 ## 0.2.4-dev — documentation and localization candidate
 - Original README graphics and marketing presentation, English/Croatian documentation, full CLI and 30-chapter/12-module acceptance map.
 - 26 localized explanatory license guides and offline web pages, catalog and automated link checks. These are not reviewed legal translations.
+
+## 0.2.5-dev — native rights and compatibility candidate
+- Signed manifest schema 0.3.0 binds exact embedded license, work, policy and issuer key.
+- Domain-separated detached manifest/consent verification with the same pinned issuer; legacy manifests remain supported.
+- Bounded AND/OR compatibility alternatives; unsupported exception expressions remain unknown.
+- Cross-platform signed fixtures and negative regression tests.
+- Added full informational German and Spanish license translations, alongside Croatian.
+- Pinned CI actions to resolved upstream commit SHAs; disabled persisted checkout credentials in the read-only matrix and bounded execution time.

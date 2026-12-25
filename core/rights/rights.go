@@ -69,7 +69,10 @@ func VerifyManifest(mbytes,pbytes []byte,work io.Reader)(Manifest,policy.Policy,
 }
 func Evaluate(mbytes,pbytes []byte,work io.Reader,purpose,subject string,at time.Time,c *Consent)(Finding,error){
  m,p,e:=VerifyManifest(mbytes,pbytes,work);if e!=nil{return Finding{},e}
- template,e:=framework.Template(m.Profile,p.Project,p.RightsHolder);if e!=nil{return Finding{},e}
+ return evaluateVerified(m.Profile,p,mbytes,purpose,subject,at,c)
+}
+func evaluateVerified(profile string,p policy.Policy,mbytes []byte,purpose,subject string,at time.Time,c *Consent)(Finding,error){
+ template,e:=framework.Template(profile,p.Project,p.RightsHolder);if e!=nil{return Finding{},e}
  if !nonempty(subject)||at.IsZero(){return Finding{},fmt.Errorf("subject and evaluation time required")}
  declared,ok:=p.Permissions[purpose];if !ok{declared="unspecified"}
  _,known:=template.Permissions[purpose]

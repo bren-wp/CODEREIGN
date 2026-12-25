@@ -12,3 +12,5 @@ Pet radnih profila: Community, Protected, Commercial, NoAI i Configurable. Prva 
 Manifest povezuje točne bajtove politike i jednog rada SHA-256 sažecima. Pristanak može biti potpisan Ed25519 ključem; provjeravaju se točan manifest, subjekt, svrha i vremenski interval. Potpis ne potvrđuje pravni autoritet niti valjanost konačnog ugovora. Neispravan ili nepoznat ulaz nije dopuštenje. Pravne iznimke i prethodne dozvole ostaju izvan automatske odluke.
 
 Provjera kompatibilnosti daje mogući konflikt, istu oznaku, nepoznato ili obvezan ručni pregled; ne donosi pravne presude. [Naredbe](../en/CLI-REFERENCE.md) · [Nacrt](../../LICENSE-MITCRL) · [26 jezičnih vodiča](../licenses/README.md).
+
+Manifest 0.3.0 potpisom Ed25519 povezuje točnu licencu, rad, politiku i otisak neovisno pribavljenog javnog ključa izdavatelja. Pristanak mora koristiti isti ključ; pravni identitet, opoziv i autoritet nisu dokazani. [Tehnički protokol](../en/AUTHENTICATED-MANIFEST.md).

@@ -11,3 +11,5 @@ Erlaubt gilt nur für den bezeichneten Zweck; verboten gewährt kein Recht; zust
 Vor der Übernahme sind Rechteinhaberschaft, bestehende Lizenzen und gesetzliche Ausnahmen zu prüfen; die genaue Richtlinie und Lizenzversion sind zu verknüpfen. Frühere Rechte bleiben bestehen. Die Lizenz verhindert keinen technischen Zugriff.
 
 [MITCRL draft 4 — English source](../../versions/MITCRL-1.0-draft-4/LICENSE) · [MITCRL-POLICY.json](../../MITCRL-POLICY.json) · [Languages](README.md)
+
+[Vollständige informative Übersetzung](de-full-draft.md).

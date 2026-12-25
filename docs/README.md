@@ -4,7 +4,7 @@ Status: consultation draft 4, development candidate. The original English licens
 
 ## Readers
 - Project owners: [adoption guide](en/MITCRL-GUIDE.md), [licensing](../LICENSING.md), [rights notice](../RIGHTS-NOTICE.md), [declaration](../MITCRL-POLICY.json).
-- Developers: [CLI reference](en/CLI-REFERENCE.md), [architecture](en/architecture.md), [rights engine](en/RIGHTS-ENGINE-0.2.0.md), [schemas](../schemas/), [examples](../examples/).
+- Developers: [CLI reference](en/CLI-REFERENCE.md), [architecture](en/architecture.md), [rights engine](en/RIGHTS-ENGINE-0.2.0.md), [authenticated manifest](en/AUTHENTICATED-MANIFEST.md), [schemas](../schemas/), [examples](../examples/).
 - Legal reviewers: [legal design](en/legal.md), [governance](../GOVERNANCE.md), [version archive](../versions/).
 - Maintainers: [master specification](en/MASTER-SPECIFICATION.md), [acceptance matrix](ACCEPTANCE.md), [roadmap](../ROADMAP.md), [contribution rules](../CONTRIBUTING.md), [security](../SECURITY.md), [verification](../VERIFICATION.txt).
 - Publication: [launch plan](en/ADOPTION-AND-LAUNCH.md), [brand](../branding/GUIDELINES.md), [domain strategy](../branding/DOMAIN-STRATEGY.md), [website source](../website/index.html).

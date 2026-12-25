@@ -1,5 +1,5 @@
 # CODEREIGN master specification
-Product status: v0.2.4 development candidate. The objective is measurable usability, transparency, interoperability and operational tooling, not untested legal superiority.
+Product status: v0.2.5 development candidate. The objective is measurable usability, transparency, interoperability and operational tooling, not untested legal superiority.
 
 ## Product positioning
 Independent, vendor-neutral framework to communicate rights and permissions for software, technical documentation and other owned material. Distinguish machine-readable declarations, operative license text, actual authorization and evidence of integrity. Users should be able to work entirely offline and without accounts for core tools. Free basic tooling; optional self-hosted registry and organizational features. No advertising or mandatory AI providers. Target users: independent authors, libraries, maintainers, enterprises, legal reviewers and security teams.

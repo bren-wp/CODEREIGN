@@ -22,9 +22,9 @@ MITCRL proposes a clear boundary between ordinary development and AI processing.
 |---|---|
 | 🛡️ NoAI | Explicit prohibition of all seven recorded AI purposes, including local and remote assistance. |
 | 🎛️ Configurable rights | Independent allowed, restricted, consent-required and unspecified declarations. |
-| 🔏 Consent authentication | Detached Ed25519 verification plus subject, purpose, exact manifest and time checks. |
+| 🔏 Consent authentication | Detached Ed25519 manifest and consent verification plus subject, purpose, exact license and time checks. |
 | 🧾 Integrity | SHA-256 linkage of exact work and policy bytes; checksums are not ownership evidence. |
-| 🔍 Compatibility | Conservative, operation-specific findings; unknown and manual review when not established. |
+| 🔍 Compatibility | Conservative bounded AND/OR and operation-specific findings; unknown and manual review when not established. |
 | 🌐 Multilingual guides | 26 offline language guides; English is the canonical consultation text. |
 | 💻 Local tooling | Go CLI and static HTML/CSS/JavaScript policy builder; no mandatory network. |
 
@@ -63,14 +63,14 @@ For a policy allowing any AI purpose or requiring consent, use `LicenseRef-MITCR
 
 [English](docs/licenses/en.md) · [Hrvatski](docs/licenses/hr.md) · [Deutsch](docs/licenses/de.md) · [Français](docs/licenses/fr.md) · [Español](docs/licenses/es.md) · [Italiano](docs/licenses/it.md) · [Português](docs/licenses/pt.md) · [Nederlands](docs/licenses/nl.md) · [Polski](docs/licenses/pl.md) · [Čeština](docs/licenses/cs.md) · [Slovenčina](docs/licenses/sk.md) · [Slovenščina](docs/licenses/sl.md) · [Magyar](docs/licenses/hu.md) · [Română](docs/licenses/ro.md) · [Български](docs/licenses/bg.md) · [Ελληνικά](docs/licenses/el.md) · [Svenska](docs/licenses/sv.md) · [Dansk](docs/licenses/da.md) · [Suomi](docs/licenses/fi.md) · [Українська](docs/licenses/uk.md) · [Türkçe](docs/licenses/tr.md) · [العربية](docs/licenses/ar.md) · [日本語](docs/licenses/ja.md) · [한국어](docs/licenses/ko.md) · [简体中文](docs/licenses/zh-Hans.md) · [हिन्दी](docs/licenses/hi.md).
 
-[Browse all language guides on the website](website/languages/index.html). These are localized explanatory summaries, not full legally reviewed translations or operative license versions. A [full informational Croatian translation](docs/licenses/hr-full-draft.md) is also available, pending legal and native-language review. The existing generator UI is English/Croatian.
+[Browse all language guides on the website](website/languages/index.html). These are localized explanatory summaries, not full legally reviewed translations or operative license versions. Full informational translations in [Croatian](docs/licenses/hr-full-draft.md), [German](docs/licenses/de-full-draft.md) and [Spanish](docs/licenses/es-full-draft.md) are also available, pending legal and native-language review. The existing generator UI is English/Croatian.
 
 ## 📚 Documentation
 
 | Area | Resources |
 |---|---|
 | License and application | [Original draft](LICENSE-MITCRL) · [Adoption](docs/en/MITCRL-GUIDE.md) · [Licensing](LICENSING.md) · [Policy](MITCRL-POLICY.json) |
-| Technical reference | [CLI](docs/en/CLI-REFERENCE.md) · [Architecture](docs/en/architecture.md) · [Rights engine](docs/en/RIGHTS-ENGINE-0.2.0.md) |
+| Technical reference | [CLI](docs/en/CLI-REFERENCE.md) · [Architecture](docs/en/architecture.md) · [Rights engine](docs/en/RIGHTS-ENGINE-0.2.0.md) · [Authenticated manifest](docs/en/AUTHENTICATED-MANIFEST.md) |
 | Legal and security | [Legal design](docs/en/legal.md) · [Security](SECURITY.md) · [Governance](GOVERNANCE.md) |
 | Delivery | [Roadmap](ROADMAP.md) · [30 chapters / 12 modules](docs/ACCEPTANCE.md) · [Changelog](CHANGELOG.md) · [Verification](VERIFICATION.txt) |
 | Brand and website | [Brand guidelines](branding/GUIDELINES.md) · [Domain strategy](branding/DOMAIN-STRATEGY.md) · [Website](website/index.html) |

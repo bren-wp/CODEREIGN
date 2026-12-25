@@ -7,8 +7,8 @@ MITCRL is the public license and website identity; CODEREIGN is its optional tec
 - `website/`: static HTML/CSS/JavaScript, EN/HR policy generator, deny-all AI control, 26 separate offline language guides; no external scripts, fonts, telemetry, account or backend.
 - `core/policy/`: 64 KiB bounded UTF-8 JSON, exact fields, duplicate and trailing-data rejection, complete purpose validation.
 - `core/framework/`: five draft profiles, including strict NoAI and configurable; central profile validation shared by manifest creation and verification.
-- `core/rights/`: exact-byte SHA-256 work and policy binding, scoped consent and detached Ed25519 verification. Restricted purposes stay restricted even with a valid signature. Unknown purposes fail closed.
-- `core/compatibility/`: conservative bare identifier and operation-specific rules; cannot establish legal compatibility.
+- `core/rights/`: exact-byte SHA-256 work and policy binding, scoped consent, detached Ed25519 verification and v0.3.0 license/issuer-bound signed manifests. Restricted purposes stay restricted even with a valid signature. Unknown purposes fail closed.
+- `core/compatibility/`: conservative bare identifier, bounded AND/OR expression and operation-specific rules; cannot establish legal compatibility.
 - `versions/`: immutable English draft archive; the current bytes are embedded in CLI and mirrored at the root and website.
 - `cmd/codereign/`: read-only local CLI; no default network or file mutation.
 - `schemas/`, `examples/`, `tests/`: contract schemas, digest-bound fictional fixtures, regression checks.

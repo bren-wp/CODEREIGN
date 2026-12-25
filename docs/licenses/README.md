@@ -32,3 +32,7 @@
 [Canonical English consultation draft](../../versions/MITCRL-1.0-draft-4/LICENSE) · [Adoption workflow](../en/MITCRL-GUIDE.md).
 
 Hrvatski: [cjeloviti informativni prijevod nacrta 4](hr-full-draft.md), nije pravno pregledan.
+
+Deutsch: [Vollständige informative Übersetzung](de-full-draft.md) — informational full-text translation, not legally reviewed.
+
+Español: [Traducción informativa completa](es-full-draft.md) — informational full-text translation, not legally reviewed.

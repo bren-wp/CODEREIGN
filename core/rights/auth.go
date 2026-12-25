@@ -2,11 +2,7 @@ package rights
 
 import(
  "bytes"
- "crypto/ed25519"
- "encoding/hex"
- "fmt"
  "io"
- "strings"
  "time"
 )
 
@@ -20,11 +16,9 @@ type SignatureVerification struct{
 }
 func VerifyConsentSignature(data,keyHex,sigHex []byte)(Consent,SignatureVerification,error){
  c,e:=ReadConsent(bytes.NewReader(data));if e!=nil{return c,SignatureVerification{},e}
- key,e:=hex.DecodeString(strings.TrimSpace(string(keyHex)));if e!=nil||len(key)!=ed25519.PublicKeySize{return c,SignatureVerification{},fmt.Errorf("expected 32-byte Ed25519 public key in hex")}
- sig,e:=hex.DecodeString(strings.TrimSpace(string(sigHex)));if e!=nil||len(sig)!=ed25519.SignatureSize{return c,SignatureVerification{},fmt.Errorf("expected 64-byte detached signature in hex")}
- message:=append([]byte(ConsentSignatureDomain),data...)
- if !ed25519.Verify(ed25519.PublicKey(key),message,sig){return c,SignatureVerification{},fmt.Errorf("invalid consent signature")}
- return c,SignatureVerification{true,Digest(key),false},nil
+ v,e:=verifyDetached(ConsentSignatureDomain,data,keyHex,sigHex)
+ if e!=nil{return c,SignatureVerification{},e}
+ return c,v,nil
 }
 type AuthenticatedFinding struct{
  Finding Finding `json:"finding"`

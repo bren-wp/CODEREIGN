@@ -1,6 +1,6 @@
 # Launch and adoption plan
 Phase 0: establish authoritative repo, project scope, recognizable brand, clear status, verified domain candidates and legal review. Do not publish draft license as approved.
-Phase 1: publish functional local generator and CLI, examples, tested CI, real screenshots. Explain what policies can and cannot do. Offer 26 localized explanatory guides and an informational Croatian full-text translation; require native-language and legal review before approved translation status.
+Phase 1: publish functional local generator and CLI, examples, tested CI, real screenshots. Explain what policies can and cannot do. Offer 26 localized explanatory guides and informational Croatian, German and Spanish full-text translations; require native-language and legal review before approved translation status.
 Phase 2: publish approved versioned license family only after counsel; preserve older valid grants. Write FAQ, compatibility guide, example migrations, and reviewer instructions. 
 Phase 3: scanner, CI integration, signed manifests; independent technical evaluation; accept external issues/PRs with contributor provenance.
 Phase 4: optional registry and Pulse; consent and ownership checks, duplicate suppression, measured real adoption, transparent counting method and opt-out.
