@@ -18,6 +18,7 @@ jobs:
           go-version-file: go.mod
           cache: false
       - run: python tests/check_publication.py
+      - run: python tests/check_documentation.py
       - run: node --check website/app.js
       - run: go vet ./...
       - run: go test -v ./...
@@ -33,7 +34,7 @@ jobs:
       - run: go build -trimpath -o dist/ ./cmd/codereign
       - uses: actions/upload-artifact@v4
         with:
-          name: codereign-v0.2.3-dev-${{ matrix.os }}
+          name: codereign-v0.2.4-dev-${{ matrix.os }}
           path: dist/
           if-no-files-found: error
   prerelease:
@@ -47,7 +48,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with:
-          pattern: codereign-v0.2.3-dev-*
+          pattern: codereign-v0.2.4-dev-*
           path: candidate-artifacts
       - name: Package verified candidates
         shell: bash
@@ -59,7 +60,7 @@ jobs:
           import zipfile
           root = Path('candidate-artifacts')
           for osname in ('ubuntu-latest','windows-latest','macos-latest'):
-              name = 'codereign-v0.2.3-dev-' + osname
+              name = 'codereign-v0.2.4-dev-' + osname
               files = list((root/name).rglob('*'))
               binaries = [p for p in files if p.is_file()]
               expected = 'codereign.exe' if osname == 'windows-latest' else 'codereign'
@@ -80,7 +81,7 @@ jobs:
           # Never publish a superseded head or overwrite an existing version/tag.
           head="$(gh api "repos/$GH_REPO/git/ref/heads/development/mitcrl" --jq .object.sha)"
           if [ "$head" != "$GITHUB_SHA" ]; then echo "Superseded candidate: no release."; exit 0; fi
-          existing="$(git ls-remote --tags origin refs/tags/v0.2.3-dev)"
+          existing="$(git ls-remote --tags origin refs/tags/v0.2.4-dev)"
           if [ -n "$existing" ]; then echo "Development version already tagged; not overwritten."; exit 0; fi
           printf 'Development prerelease from validated matrix, commit %s. Draft policies and asserted consent findings are not legal grants. No stable license, trademark clearance or domain acquisition is claimed.\n' "$GITHUB_SHA" > release-notes.txt
-          gh release create v0.2.3-dev release-assets/* --target "$GITHUB_SHA" --prerelease --title "CODEREIGN v0.2.3-dev" --notes-file release-notes.txt
+          gh release create v0.2.4-dev release-assets/* --target "$GITHUB_SHA" --prerelease --title "CODEREIGN v0.2.4-dev" --notes-file release-notes.txt

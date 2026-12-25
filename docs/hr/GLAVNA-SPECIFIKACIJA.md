@@ -2,14 +2,16 @@
 CODEREIGN je neovisan sustav upravljanja pravima programera. Cilj je postići visoku mjerljivu uporabljivost, transparentnošću, neutralnošću prema pružateljima AI usluga, tehničkim alatima i preciznijom dokumentacijom. Nije tvrdnja o već postignutoj pravnoj ili tehničkoj nadmoći.
 
 ## Obuhvat
-Dvanaest modula: License, Studio, Generator, CLI, Scanner, Shield, Registry, Pulse, Verify, SDK, API i Docs. Svi osnovni alati rade offline i bez registracije; registar i poslovne funkcije su opcionalni. Tri predložene licencne varijante (Community, Protected, Commercial) nisu pravno potvrđene. MIT je zasebna licenca softverskih alata, a JSON politika je deklaracija namjere, ne licenca.
+Dvanaest modula: License, Studio, Generator, CLI, Scanner, Shield, Registry, Pulse, Verify, SDK, API i Docs. Svi osnovni alati rade offline i bez registracije; registar i poslovne funkcije su opcionalni. Pet predloženih licencnih varijanti (Community, Protected, Commercial, NoAI, Configurable) nisu pravno potvrđene. MIT je zasebna licenca softverskih alata, a JSON politika je deklaracija namjere, ne licenca.
 
 ## Pravila
 Dopuštenje za običnu uporabu, komercijalnu uporabu, izmjenu, distribuciju i AI asistenciju razlikovati od treniranja, fine-tuninga i izrade trening skupova. Osigurati precizno područje primjene, autorska prava, postojeće dozvole, obvezne zakonske iznimke, evidentirana posebna odobrenja, očuvanje obavijesti i nepromjenjive verzije. Nema automatskih optužbi, zabrana po imenu kompanije ili izmjena tuđih licenci.
 
 ## Ime i domene
-Brend CODEREIGN, slogan Your code. Your rights. Your rules. Radni vizualni identitet u branding/. Domena codereignlicense.org je prvi kandidat; alternativno codereignrights.org, codereignlicense.dev, getcodereign.com ili codereign-license.org. Dostupnost NIJE potvrđena. Kod kratkih .com/.org/.dev varijanti pronađeni su pokazatelji registracije; provjeriti RDAP i cijenu kod registrara. Ime i žigovi obvezno se provjeravaju prije predstavljanja. Ne kupovati bez odobrenja. 
+MITCRL je javni naziv licence i weba, CODEREIGN je tehnički naziv, slogan Your code. Your rights. Your rules. Radni vizualni identitet u branding/. Domena mitcrl.org je prvi kandidat; alternativno mitcrl.com ili mitcrl.dev. Dostupnost NIJE potvrđena. Kod kratkih .com/.org/.dev varijanti pronađeni su pokazatelji registracije; provjeriti RDAP i cijenu kod registrara. Ime i žigovi obvezno se provjeravaju prije predstavljanja. Ne kupovati bez odobrenja. 
 ## Kriteriji
 Univerzalni JSON Schema, deterministički validator, lokalni izvoz, prava i izvori izričito navedeni, nepoznati rezultati jasno označeni. CLI Windows/Linux/macOS. Scanner bez izmjena ili slanja sadržaja. GitHub CI s minimalnim pravima. Potpisivanje manifesta i provjera uz pouzdane ključeve. Registry dobrovoljan; Pulse prikazuje stvarne deduplicirane podatke. Web responzivan EN/HR bez nepotrebnih servisa, audit pristupačnosti, SEO tek nakon potvrđene domene. 
 ## Proces
 Jedan aktivni PR bez automatskog mergea. Strogo rastuće verzije, Feature Freeze prije stabilizacije, obvezno novo verificirano izdanje nakon prolaska kriterija. Bez fiktivnih funkcija, lažnih statistika, gubitka podataka ili neprovjerene pravne zaštite. Detaljni plan i 30 faza su u ROADMAP.md i docs/en/MASTER-SPECIFICATION.md.
+
+Aktualno: 26 lokaliziranih informativnih vodiča, engleski kanonski nacrt i EN/HR generator. [Matrica prihvaćanja](../ACCEPTANCE.md).

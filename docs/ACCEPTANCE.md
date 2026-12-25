@@ -1,0 +1,56 @@
+# Mandatory development acceptance
+
+Current scope: all 30 chapters and 12 modules, no substitutions. This matrix records implementation evidence and missing acceptance, not a claim of overall completion.
+
+| # | Chapter | Current status / required acceptance |
+|---:|---|---|
+| 1 | Original branding | Draft assets and 26 language guides; verify trademark and domain ownership. |
+| 2 | Native license framework | Five draft profiles; obtain final legal review and lawful adoption. |
+| 3 | Rights definitions | Draft 4 explicit seven AI purposes plus linked activity; verify legal scope. |
+| 4 | Schemas | 0.1.0 / 0.2.0 strict validation; schema/Go consistency and malformed fixtures. |
+| 5 | AI policy | NoAI and configurable implemented; pass signed-consent and downgrade regression tests. |
+| 6 | Compatibility | Conservative bare-ID findings; extend evidence and expressions without false positives. |
+| 7 | Generator | Offline EN/HR generator; independent browser/accessibility verification. |
+| 8 | Studio | Partial generator only; complete persistent local editor before acceptance. |
+| 9 | CLI | Implemented current commands; latest-head native binaries and tests on three OSes. |
+| 10 | Scanner | Pending; read-only bounded scanning and symlink protection. |
+| 11 | Dependencies | Pending; verified dependency graph and declared license provenance. |
+| 12 | SPDX/CycloneDX | Pending; interoperable outputs; custom identifiers never represented as listed SPDX IDs. |
+| 13 | CI | Three-platform workflow; require successful exact latest-head run. |
+| 14 | Signatures | Detached consent verification implemented; trust, revocation and release signing pending. |
+| 15 | Integrity | SHA-256 work/policy bindings and exact draft mirrors; add finalized license scope binding. |
+| 16 | Versions | Immutable draft archive and guarded prerelease; verify published artifacts. |
+| 17 | TDM reservations | Draft reservation clause; legal and hosting-specific machine-readable signal review. |
+| 18 | Registry | Pending; opt-in self-hosted registry and provenance. |
+| 19 | Pulse | Pending; only factual deduplicated analytics, no fabricated activity. |
+| 20 | Commercial permissions | Draft profile; executed agreement lifecycle and authority review pending. |
+| 21 | SDK / API | Pending; versioned interoperability and access-control tests. |
+| 22 | Web and languages | Static bilingual generator; 26 explanatory guides; reviewed full translations and publication pending. |
+| 23 | Documentation | CLI, guides, README, matrix and localized pages; independent accuracy and localization review pending. |
+| 24 | SEO | Semantic source; canonical domain, indexing and structured-data acceptance pending. |
+| 25 | Accessibility | Semantic HTML, focus and RTL guides; independently test WCAG-related requirements. |
+| 26 | Privacy and offline | Local core tools, static pages; verify network isolation and privacy review. |
+| 27 | Security | Bounded JSON, keys, hashes, strict profiles; independent threat review, dependency and supply-chain gates pending. |
+| 28 | Performance | Streaming work digest; measure CPU, RAM, disk and latency. |
+| 29 | Regression | Schema, hash, language/link, Go tests; verify actual CI results. |
+| 30 | Production acceptance | Pending: complete legal, technical, security, accessibility and platform gates, verified stable release. |
+
+## Twelve modules
+
+| Module | Current boundary |
+|---|---|
+| License | Draft license and profiles; not legally operative |
+| Studio | Partial offline editor |
+| Generator | Draft JSON export |
+| CLI | Native Go commands |
+| Scanner | Pending |
+| Shield | Partial CI and strict policy checks; no enforcement of external actors |
+| Registry | Pending |
+| Pulse | Pending |
+| Verify | Partial manifest/signature and rights scope checks |
+| SDK | Pending |
+| API | Pending |
+| Docs | Documentation and 26 explanatory guides; reviewed full translations pending |
+
+## Release gates
+Mandatory Strict Feature Freeze; Single Pull Request Policy; Zero Fake Functionality; Permanent Original MITCRL Branding; Strictly Increasing Release Versions; Verified License Adoption; Verified Stable Production Release. No automated merge. All claims must be supported by evidence; pending work remains open.

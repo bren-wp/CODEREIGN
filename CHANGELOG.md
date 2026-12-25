@@ -28,3 +28,7 @@ Initial draft foundation and detailed strategy: policy schema, validator, inspec
 - MITCRL consultation draft 4: express, purpose-specific AI restrictions including all-AI prohibition.
 - Strict NoAI and configurable profiles, shared manifest policy checks, regression tests for signed-consent bypass and legacy-schema downgrade.
 - Repository draft AI declaration, exact SHA-256 rights notice, and default-deny-all AI website builder.
+
+## 0.2.4-dev — documentation and localization candidate
+- Original README graphics and marketing presentation, English/Croatian documentation, full CLI and 30-chapter/12-module acceptance map.
+- 26 localized explanatory license guides and offline web pages, catalog and automated link checks. These are not reviewed legal translations.

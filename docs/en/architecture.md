@@ -1,9 +1,22 @@
 # Architecture and interfaces
 
-The schema is the canonical contract. CLI reads at most 64 KiB of UTF-8 JSON, rejects invalid input, unknown fields, duplicates and extra documents. Allowed permission statuses are allowed, restricted, consent-required and unspecified. Missing or unspecified data never implies permission. The initial validator checks structure, not enforceability.
+MITCRL is the public license and website identity; CODEREIGN is its optional technical tooling. The canonical English draft and the JSON schema are separate: a policy expresses intended permissions, not an operative grant.
 
-The browser generator has no backend, telemetry, account or remote fonts. It produces a JSON draft for user inspection. The CLI inspector renders normalized JSON; digest reports the hash of exact bytes (not a signature).
+## Current layers
 
-Future modules: scanner (read-only by default, dependency license provenance, no automatic edits), compatibility (rules with evidence and unknown result), Shield (CI checks), Verify (Ed25519 signatures with trusted key metadata, versioning and rotation), Registry (opt-in manifests), Pulse (deduplicated real data), Studio (local policy editor), SDK/OpenAPI (versioned interface), commercial permissions (separate executed grants). API/registry can use SQLite and optional self-hosted backend; static website can run on shared hosting. No placeholder endpoints or fake counters.
+- `website/`: static HTML/CSS/JavaScript, EN/HR policy generator, deny-all AI control, 26 separate offline language guides; no external scripts, fonts, telemetry, account or backend.
+- `core/policy/`: 64 KiB bounded UTF-8 JSON, exact fields, duplicate and trailing-data rejection, complete purpose validation.
+- `core/framework/`: five draft profiles, including strict NoAI and configurable; central profile validation shared by manifest creation and verification.
+- `core/rights/`: exact-byte SHA-256 work and policy binding, scoped consent and detached Ed25519 verification. Restricted purposes stay restricted even with a valid signature. Unknown purposes fail closed.
+- `core/compatibility/`: conservative bare identifier and operation-specific rules; cannot establish legal compatibility.
+- `versions/`: immutable English draft archive; the current bytes are embedded in CLI and mirrored at the root and website.
+- `cmd/codereign/`: read-only local CLI; no default network or file mutation.
+- `schemas/`, `examples/`, `tests/`: contract schemas, digest-bound fictional fixtures, regression checks.
 
-Threat model: malicious JSON, duplicate keys, path traversal, symlinks, oversized files, supply-chain dependencies, falsified signatures, untrusted public manifests and leakage of private code. Never represent a checksum as proof of authorship.
+## Trust boundaries
+The caller independently obtains trusted public keys. Hashes establish byte identity, not ownership. Policy/manifest records must not be interpreted as legal authorization. A project may choose to deny all AI, but external systems must cooperate; no technical download block is claimed.
+
+## Future layers
+Scanner, dependency analysis, full Shield, SDK/API, Registry, Pulse, complete Studio and commercial agreement lifecycle remain pending or partial. See [acceptance matrix](../ACCEPTANCE.md).
+
+Security risks include malicious JSON, paths, symlink substitution, compromised dependencies, trust-key substitution, fabricated manifests, private-code leakage and false legal adoption. No secret keys in Git. Future mutations require backups and recovery, and new network services require explicit authorization and threat review.

@@ -18,3 +18,6 @@ Contact details are taken from the official website, specifically https://brendi
 Before applying finalized MITCRL terms to future releases, verify the legal identity and authority of the rights holder, contributor permissions and third-party obligations; obtain independent legal review; approve an immutable final version and explicit scope; and record the decision in the release notes. Do not retroactively revoke previously valid grants. The proposed license is not an official SPDX-listed or OSI-approved license. No name, trademark or domain clearance is asserted.
 
 For now the root draft is available for review—not a replacement for the existing operative grant.
+
+## Languages
+[26 localized license guides](docs/licenses/README.md) are informational summaries. No translated guide amends the exact English draft or constitutes a legally approved translation.
