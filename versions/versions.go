@@ -3,10 +3,12 @@ package versions
 
 import _ "embed"
 
-//go:embed MITCRL-1.0-draft/LICENSE
+//go:embed MITCRL-1.0-draft-2/LICENSE
 var draft string
 
-const Identifier = "LicenseRef-MITCRL-1.0-draft"
+const LegacyIdentifier = "LicenseRef-MITCRL-1.0-draft"
+
+const Identifier = "LicenseRef-MITCRL-1.0-draft-2"
 
 // Draft returns the canonical non-operative license text.
 func Draft() string { return draft }

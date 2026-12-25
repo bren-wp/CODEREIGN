@@ -12,5 +12,5 @@
 - Every module must have tests and real acceptance evidence. Clearly mark unimplemented capabilities.
 - Feature freeze at v0.9.0; prioritize completing existing functions, security and stability; no new feature scope before v1.0.0.
 - Keep branding/DOMAIN-STRATEGY.md and docs/en/MASTER-SPECIFICATION.md as permanent product criteria. Domain selection, ownership, trademark checks and actual acquisition are distinct; never advertise unowned domains.
-- Benchmark against MITNC by independently measurable product capabilities rather than claiming legal superiority. Do not copy its license or present draft CRL as enforceable.
-- Permanent identity: MITCRL is the public license acronym and official website identity; CODEREIGN is the repository/tooling name. Preserve legacy CRL profile IDs and immutable issued materials. Use the license-first structure of MITNC as a reference without copying its wording or branding; keep original terms, purpose-based consent and the root MIT tooling grant intact.
+- Use independently measurable product capabilities rather than claiming legal superiority. Never present draft MITCRL as enforceable.
+- Permanent identity: MITCRL is the public license acronym and official website identity; CODEREIGN is the repository/tooling name. Preserve legacy CRL profile IDs and immutable issued materials. Keep original terms, purpose-based consent and the root MIT tooling grant intact.

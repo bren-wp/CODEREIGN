@@ -1,11 +1,11 @@
 # CODEREIGN master specification
-Product status: v0.1.0 development foundation. The objective is to exceed MITNC in usability, transparency, interoperability and operational tooling, not to assert an untested legal superiority.
+Product status: v0.1.0 development foundation. The objective is measurable usability, transparency, interoperability and operational tooling, not untested legal superiority.
 
 ## Product positioning
 Independent, vendor-neutral framework to communicate rights and permissions for software, technical documentation and other owned material. Distinguish machine-readable declarations, operative license text, actual authorization and evidence of integrity. Users should be able to work entirely offline and without accounts for core tools. Free basic tooling; optional self-hosted registry and organizational features. No advertising or mandatory AI providers. Target users: independent authors, libraries, maintainers, enterprises, legal reviewers and security teams.
 
 ## Product comparison and measurable goals
-MITNC 1.0 targeted Anthropic; 1.1 uses conduct-based exclusions and permits bounded inference for independent users. CODEREIGN should not misrepresent these features. See https://github.com/the-shop/mitnc (reference, not copied license). CODEREIGN's proposed differences: explicit purpose-specific permissions; no named vendor exclusions; explicit approved text/version binding; transparent legal exception handling; offline generator and CLI; evidence-based compatibility findings; signed manifests; optional registry with factual metrics. A capability is superior only where reproducibly demonstrated. 
+MITCRL proposes explicit purpose-specific permissions; no named vendor exclusions; explicit approved text/version binding; transparent legal exception handling; offline generator and CLI; evidence-based compatibility findings; signed manifests; optional registry with factual metrics. A capability is superior only where reproducibly demonstrated. 
 Acceptance: generate a valid policy without network; detect malformed/unknown inputs; emit deterministic normalized output; show unknown compatibility rather than a false positive; protect existing notices; verify exact byte integrity; demonstrate same fixture results on Windows/Linux/macOS; independent counsel review before license approval.
 
 ## License family

@@ -1,5 +1,5 @@
 # Glavna razvojna specifikacija 
-CODEREIGN je neovisan sustav upravljanja pravima programera. Cilj je nadmašiti MITNC mjerljivom uporabljivošću, transparentnošću, neutralnošću prema pružateljima AI usluga, tehničkim alatima i preciznijom dokumentacijom. Nije tvrdnja o već postignutoj pravnoj ili tehničkoj nadmoći.
+CODEREIGN je neovisan sustav upravljanja pravima programera. Cilj je postići visoku mjerljivu uporabljivost, transparentnošću, neutralnošću prema pružateljima AI usluga, tehničkim alatima i preciznijom dokumentacijom. Nije tvrdnja o već postignutoj pravnoj ili tehničkoj nadmoći.
 
 ## Obuhvat
 Dvanaest modula: License, Studio, Generator, CLI, Scanner, Shield, Registry, Pulse, Verify, SDK, API i Docs. Svi osnovni alati rade offline i bez registracije; registar i poslovne funkcije su opcionalni. Tri predložene licencne varijante (Community, Protected, Commercial) nisu pravno potvrđene. MIT je zasebna licenca softverskih alata, a JSON politika je deklaracija namjere, ne licenca.

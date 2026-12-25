@@ -13,3 +13,9 @@ Initial draft foundation and detailed strategy: policy schema, validator, inspec
 - MITCRL public acronym, license-first website and independently drafted, non-operative 1.0 consultation text; CODEREIGN repository and existing technical IDs preserved.
 - Exact manifest verification, detached Ed25519 consent signature validation with separately supplied public key, and signed scope evaluation.
 - Website policy generator upgraded to all eleven 0.2.0 purposes.
+
+## 0.2.1-dev — development candidate
+- Independent MITCRL identity and Brendigo publisher attribution based on the official website.
+- Immutable consultation draft 2 mirrored at the repository root, version archive and website.
+- Retained legacy compatibility identifier and original operative tooling grant.
+- Added exact-byte publication checks and separate development release version.

@@ -6,4 +6,4 @@ Phase 3: scanner, CI integration, signed manifests; independent technical evalua
 Phase 4: optional registry and Pulse; consent and ownership checks, duplicate suppression, measured real adoption, transparent counting method and opt-out.
 Phase 5: SDK/API and organizational tooling. Paid support or separately negotiated grants are optional; public local tooling remains free. No tracking, artificial star campaigns, fake endorsements, or defamatory claims.
  
-GitHub README must lead with real installation and live capabilities, link to license status and documentation, not marketing promises. Community posts should be factual and acknowledge MITNC as a reference rather than a copy. Domain purchase and trademark filing require explicit owner approval.
+GitHub README must lead with real installation and live capabilities, link to license status and documentation, not marketing promises. Community posts should be factual and describe only verified project capabilities. Domain purchase and trademark filing require explicit owner approval.

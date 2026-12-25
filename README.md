@@ -2,20 +2,20 @@
 
 **Ordinary development freedom. Explicit consent for reserved AI uses.**
 
-MITCRL is an independent, vendor-neutral proposed source-available license. CODEREIGN is the project repository and optional tooling. No affiliation with MIT, MITNC, OSI or SPDX is implied.
+MITCRL is an independent, vendor-neutral proposed source-available license, published by [Brendigo](https://brendigo.com). CODEREIGN is the project repository and optional tooling. No institutional affiliation or certification is implied.
 
 > **Consultation draft — not an operative license.** Independent legal review and formal adoption remain necessary. The tools in this repository retain the standard MIT license in the root LICENSE file.
 
 ## Read the license
-- [MITCRL 1.0 consultation draft](versions/MITCRL-1.0-draft/LICENSE) — exact versioned text
+- [MITCRL 1.0 consultation draft 2](versions/MITCRL-1.0-draft-2/LICENSE) — exact versioned text
 - [MITCRL website source](website/index.html) — local license-first website and policy generator
-- [Usage and reference analysis](docs/en/MITCRL-REFERENCE.md)
+- [Adoption guide](docs/en/MITCRL-GUIDE.md) · [Repository licensing](LICENSING.md) · [Root MITCRL draft](LICENSE-MITCRL)
 - [Hrvatski](README.hr.md)
 
 ## Why MITCRL?
 The proposed license permits ordinary use, commercial development, modification and redistribution while asking for separate consent for defined AI activities. The rules address activities, not named AI companies. Session-directed coding assistance is distinct from training and reusable datasets. Existing third-party licenses and mandatory statutory exceptions remain unaffected.
 
-The reference project [MITNC](https://github.com/the-shop/mitnc) shows a compact license-first structure; MITCRL uses its own terms and branding. Proposed permissions are not enforceable merely because they appear in this repository.
+MITCRL uses its own terms and branding. Proposed permissions are not enforceable merely because they appear in this repository.
 
 ## Intended use and limitations
 - Review the draft; do not replace an existing LICENSE or make it operative yet.
