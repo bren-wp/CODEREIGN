@@ -6,7 +6,8 @@ MITCRL is a proposed license for authors who want to permit ordinary use, copyin
 
 **The current version is a consultation draft, not an operative license.** Independent legal review and adoption by an authorized rights holder are still required.
 
-- [Read the English draft](licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-1.txt)
+- [Draft 2 for legal review (English)](licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-2.txt) — separate review candidate, not the current generator text
+- [Read the English draft 1](licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-1.txt)
 - [Choose from 26 language texts](docs/licenses/STANDALONE-TRANSLATIONS.md)
 - [Prepare one text file](website/index.html)
 - [How to adopt the final license](docs/en/STANDALONE-NOAI.md)
@@ -19,7 +20,7 @@ The proposed terms exclude AI training, fine-tuning, inference, AI assistance, d
 
 No application, account or additional policy file is required by the proposed terms. A license cannot force an external service to obey it. Mandatory legal exceptions, previous grants and rights belonging to third parties remain unaffected.
 
-The English text and 25 complete informational translations are available. The translations still need independent linguistic and legal review.
+Draft 1 remains available in 26 language texts. Draft 2 proposes concrete provisions for termination, cure and liability, and is currently available in English and Croatian for independent review. The other 24 draft-2 translations and all independent approvals are pending. The website generator continues to use draft 1 only.
 
 ## Project and release status
 

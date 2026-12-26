@@ -55,3 +55,7 @@ Stable release requires independent legal and native-language review, verified o
 ## v0.2.13-dev evidence requirements
 
 Browser acceptance is now a mandatory latest-head test of the actual website ZIP in Chromium, covering all 26 language downloads offline and via local HTTP. A temporary project containing only LICENSE demonstrates the proposed one-file workflow; it does not demonstrate adoption of an approved license. Independent legal and linguistic approval, real adoption, external hosting, domain/trademark clearance and stable release remain mandatory. No change to immutable license text.
+
+## v0.2.14-dev review candidate
+
+Draft 2 contains concrete proposed provisions for remedies, reinstatement, liability and applicable law. English and Croatian texts are available (2/26 for draft 2). The 26 immutable draft-1 texts continue to be available. Neither version is legally approved. Article 188(5) of the Croatian Copyright Act requires appropriate machine-readable reservation for publicly available works online; the generator remains one plain-text file, not an assurance of a legally effective TDM reservation. Independent review, genuine adoption, trademark/domain and security gates remain open.

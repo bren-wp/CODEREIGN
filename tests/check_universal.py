@@ -25,6 +25,10 @@ with tempfile.TemporaryDirectory() as d:
         for p in (root/"licenses/translations/standalone-1.0-draft-1").glob("*.txt"):
             assert z.read("translations/"+p.name)==p.read_bytes()
         assert "LEGAL-REVIEW-CHECKLIST.md" in z.namelist()
+        assert z.read("review-candidate/draft-2-en.txt")==(root/"licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-2.txt").read_bytes()
+        assert z.read("review-candidate/draft-2-hr.txt")==(root/"licenses/translations/standalone-1.0-draft-2/hr.txt").read_bytes()
+        for doc in ("README.md","LEGAL-REVIEW-CHECKLIST.md"):
+            assert b"review-candidate/draft-2-en.txt" in z.read(doc)
     try:m.package(first)
     except FileExistsError:pass
     else:raise AssertionError("overwrote archive")

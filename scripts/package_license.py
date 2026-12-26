@@ -13,9 +13,12 @@ def entries():
     fixed={"MITCRL-LICENSE-DRAFT.txt":"licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-1.txt",
            "README.md":"docs/en/STANDALONE-NOAI.md",
            "LEGAL-REVIEW-CHECKLIST.md":"docs/en/LEGAL-REVIEW-CHECKLIST.md",
-           "TRANSLATION-STATUS.md":"docs/licenses/STANDALONE-TRANSLATIONS.md"}
+           "TRANSLATION-STATUS.md":"docs/licenses/STANDALONE-TRANSLATIONS.md",
+           "review-candidate/draft-2-en.txt":"licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-2.txt",
+           "review-candidate/draft-2-hr.txt":"licenses/translations/standalone-1.0-draft-2/hr.txt"}
     result={name:read(ROOT/file) for name,file in fixed.items()}
-    result["README.md"]=result["README.md"].decode("utf-8").replace("../../licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-1.txt","MITCRL-LICENSE-DRAFT.txt").replace("../licenses/STANDALONE-TRANSLATIONS.md","TRANSLATION-STATUS.md").encode()
+    for name in ("README.md","LEGAL-REVIEW-CHECKLIST.md"):
+        result[name]=result[name].decode("utf-8").replace("../../licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-1.txt","MITCRL-LICENSE-DRAFT.txt").replace("../licenses/STANDALONE-TRANSLATIONS.md","TRANSLATION-STATUS.md").replace("../../licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-2.txt","review-candidate/draft-2-en.txt").replace("../../licenses/translations/standalone-1.0-draft-2/hr.txt","review-candidate/draft-2-hr.txt").encode()
     catalog=(ROOT/"docs/licenses/languages.tsv").read_text(encoding="utf-8").splitlines()
     codes=[line.split("\t")[0] for line in catalog if not line.startswith("en\t")]
     import re

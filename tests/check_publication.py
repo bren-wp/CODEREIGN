@@ -15,3 +15,18 @@ old={"MITCRL-1.0-draft-2":"b7560645dfea5b16a686f871d4257d8e894cd181373f61d743c97
 assert len(list((root/"versions").glob("*/LICENSE")))==3
 for folder,sha in old.items():assert hashlib.sha256((root/"versions"/folder/"LICENSE").read_bytes()).hexdigest()==sha
 print("PASS immutable original, seven AI exclusions, prior grants and separate MIT tooling license")
+
+# New review candidate is versioned independently from the published 26-language draft.
+for path,digest in {
+ "licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-2.txt":"8a1b0bc349f5f4b10f09103ea20cf870bf888937d67f363eb4b0abf2c2c625ea",
+ "licenses/translations/standalone-1.0-draft-2/hr.txt":"2a297d9e042e231ae49cb925a9d7cb5031dfc7f5bf0a0d85c64e8420bee7a925"
+}.items():
+    candidate=(root/path).read_bytes()
+    assert hashlib.sha256(candidate).hexdigest()==digest
+    assert b"CONSULTATION DRAFT 2" in candidate and b"1.0-draft-2" in candidate
+    assert len(re.findall(rb"^[1-8]\. ",candidate,re.M))==8
+    assert len(re.findall(rb"^\([a-g]\) ",candidate,re.M))==7
+    assert all(candidate.count(key)==1 for key in (b"[year]",b"[rights holder]",b"[project or precisely identified material]"))
+    assert candidate not in data and b"1.0-draft-2" not in data
+assert b"30 calendar days" in (root/"licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-2.txt").read_bytes()
+print("PASS separate draft 2 review texts, exact hashes, eight sections and seven AI exclusions; draft 1 unchanged")

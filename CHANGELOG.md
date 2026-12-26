@@ -93,3 +93,9 @@ Initial draft foundation and detailed strategy: policy schema, validator, inspec
 - Clarified evidence needed for independent legal, language, deployment and adoption review. No legal text was changed and no final approval is claimed.
 
 - CI #35 exposed a repeated-download failure after ten downloads in one browser document. Retest in independent visits and retain a visible user-activated download link while the preview is current; it is cleared when inputs change.
+
+## v0.2.14-dev
+
+- Separate English and Croatian draft-2 review texts propose fully written termination, reinstatement, warranty, liability, governing-law and severability clauses. Draft 1 and all 26 language versions remain unchanged and continue to be the website generator text.
+- Clarified Croatian online text/data-mining reservation requirements and applicable-law review. Draft 2 requires independent legal approval and 24 further revised translations.
+- Exact candidate hashes and review-only package checks. No authorized adoption, domain deployment, trademark clearance or stable license is asserted.
