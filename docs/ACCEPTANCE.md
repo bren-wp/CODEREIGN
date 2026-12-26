@@ -65,3 +65,8 @@ Mandatory Strict Feature Freeze; Single Pull Request Policy; Zero Fake Functiona
 
 ### Standalone text-first adoption
 - Separate English standalone NoAI consultation proposal, one-file browser generator, direct text download, no JSON or executable files in public packages. Earlier technical evidence remains internal; prior draft 4 and its 26 guides/six full informational translations are explicitly archival. Standalone translation and legal adoption gates remain open.
+
+### v0.2.10-dev — standalone multilingual review
+- English original + eleven full standalone translations, 12/26 current language texts; exact-byte downloads and one-file language selection. Structural checks are not legal or linguistic approval. 16 translations and all independent review gates remain pending.
+- Removed obsolete duplicate earlier browser generator and its legacy tests, with source preserved in historical commits/releases. Existing optional core evidence tooling remains separate. Current public license has no required technical files.
+- [Legal review checklist](en/LEGAL-REVIEW-CHECKLIST.md) distinguishes actual adoption, source security, legal approval, domain and production gates.

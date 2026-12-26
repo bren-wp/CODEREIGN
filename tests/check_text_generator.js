@@ -10,4 +10,10 @@ assert.throws(()=>generator.prepare(template,"bad\nname","Owner",2026));
 assert.throws(()=>generator.prepare(template,"Project","","2026"));
 assert.throws(()=>generator.prepare(template,"Project","Owner","bad"));
 assert.throws(()=>generator.prepare("wrong","Project","Owner",2026));
+for(const [code,text] of Object.entries(globalThis.MITCRL_TRANSLATIONS)){
+ const path=code==="en"?"website/mitcrl-noai-standalone-draft.txt":"website/standalone/"+code+".txt";
+ assert.deepEqual(Buffer.from(text),fs.readFileSync(path));
+ assert.equal(generator.prepare(text,"Projekt","Owner",2026),text.replace("[year]","2026").replace("[rights holder]","Owner").replace("[project or precisely identified material]","Projekt"));
+}
+assert.throws(()=>generator.prepare(template,"bad\u202ename","Owner",2026));
 console.log("PASS direct one-file generator, exact terms, safe substitutions and invalid input rejection");

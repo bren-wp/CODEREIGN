@@ -1,0 +1,45 @@
+MIT + Creator Rights License (MITCRL) — Licenza NoAI autonoma
+Version 1.0 — CONSULTATION DRAFT 1
+Identificatore proposto: LicenseRef-MITCRL-Standalone-NoAI-1.0-draft-1
+Progetto: MITCRL — https://mitcrl.com
+Denominazione dell'editore: Brendigo LTD (indicata dal proprietario; stato giuridico non verificato)
+
+IMPORTANTE: Questa è una proposta di consultazione non operativa e non una concessione di diritti. Non sostituire una licenza esistente con questa bozza. Le condizioni seguenti sono proposte per una versione definitiva dopo revisione giuridica e adozione espressa da parte di un titolare di diritti autorizzato. Non è previsto alcun file di criteri, software o servizio esterno come requisito della concessione autonoma. È una traduzione informativa della bozza inglese, non sottoposta a verifica linguistica e giuridica indipendente.
+
+Copyright (c) [year] [rights holder]
+Opera interessata: [project or precisely identified material]
+
+1. Ambito
+L'Opera è il materiale identificato sopra al quale il titolare autorizzato applica espressamente la licenza definitiva, esclusi il materiale di terzi, il materiale creato indipendentemente e i diritti non controllati dal titolare. Destinatario è una persona o un'entità che riceve l'Opera. La concessione seguente riguarda solo i diritti che il titolare può legalmente concedere in licenza.
+
+2. Diritti ordinari
+Alle condizioni della presente licenza, il titolare concede ai Destinatari un'autorizzazione mondiale, non esclusiva e senza canoni nell'ambito del proprio diritto d'autore per usare, riprodurre, modificare, combinare, pubblicare, distribuire e vendere copie dell'Opera e adattamenti per finalità ordinarie estranee all'IA. La concessione non autorizza attività di IA definite nella sezione 3. Nessun diritto di brevetto, marchio o altro diritto non correlato è concesso implicitamente.
+
+3. Esclusione espressa delle attività di IA
+Il Destinatario NON DEVE esercitare diritti sull'Opera ai sensi della presente licenza per alcuna attività di IA. Per attività di IA si intende l'uso dell'Opera in relazione a un sistema di intelligenza artificiale o apprendimento automatico per una delle seguenti finalità:
+(a) inferenza, acquisizione di istruzioni o contesto, assistenza mediante IA o generazione;
+(b) addestramento o ottimizzazione fine, incluso l'adattamento del modello;
+(c) costituzione, preparazione o arricchimento di insiemi di dati di addestramento o valutazione;
+(d) rappresentazioni vettoriali, indicizzazione o recupero per IA, compresa la generazione aumentata mediante recupero;
+(e) test, valutazione o confronto delle prestazioni di sistemi di IA;
+(f) distillazione dei modelli o altro trasferimento di capacità apprese;
+(g) raccolta, estrazione automatizzata, copia, preelaborazione, tokenizzazione, memorizzazione, conservazione, divulgazione o trasferimento dell'Opera per tali finalità.
+
+L'esclusione si applica all'uso di IA locale, remoto, diretto, indiretto, auto-ospitato, commerciale e non commerciale, indipendentemente dall'identità del fornitore del modello, dell'operatore o dell'intermediario. Il Destinatario non deve fornire l'Opera a terzi per una finalità di IA esclusa né eludere intenzionalmente la condizione rinominando o suddividendo un'attività. La compilazione, l'esecuzione, la formattazione e la ricerca ordinarie senza IA non sono escluse per il solo fatto di essere automatizzate.
+
+Tutti i diritti controllati dal titolare per le attività di IA escluse sono espressamente riservati, inclusa l'estrazione di testo e dati ove la riserva sia consentita dalla legge applicabile. La pubblica disponibilità, il silenzio, l'accesso a un repository, una direttiva per robot, una capacità tecnica o una dichiarazione leggibile da macchina non autorizzano da soli un'attività esclusa. Una separata autorizzazione espressa del titolare autorizzato o un'eccezione di legge applicabile può autorizzare indipendentemente un atto altrimenti riservato.
+
+4. Avvisi e distribuzione
+I Destinatari che distribuiscono l'Opera, parti sostanziali o adattamenti devono conservare l'avviso di diritto d'autore applicabile, il testo definitivo completo della licenza e la relativa versione, e indicare le modifiche quando necessario per non indurre in errore destinatari successivi. Non possono concedere diritti sul materiale protetto più ampi di quelli ricevuti. Le opere indipendenti e i componenti di terzi conservano le proprie condizioni; non è richiesta la divulgazione di codice sorgente privato non correlato. Un avviso facoltativo leggibile da macchina può rispecchiare la licenza, ma non indebolirne le condizioni.
+
+5. Diritti esistenti e legge
+Nulla nella licenza limita comportamenti consentiti da norme imperative o esclude eccezioni irrinunciabili, comprese le eccezioni applicabili alla ricerca scientifica. Le concessioni precedentemente valide e i diritti indipendenti restano invariati. La pubblicazione di una nuova licenza non modifica accordi anteriori, concessioni dei contributori o licenze di terzi. I titolari devono assicurarsi di controllare i diritti che propongono di concedere in licenza.
+
+6. Violazione e rimedi
+Una violazione sostanziale delle condizioni esula dalla concessione proposta nella misura determinata dalla legge applicabile. Il titolare dovrebbe fornire una comunicazione specifica e una ragionevole possibilità di esaminare e sanare una violazione sanabile. Le disposizioni applicabili riguardanti comunicazione, sanatoria, cessazione e ripristino richiedono revisione giuridica definitiva. Constatazioni automatizzate o allegazioni da sole non accertano una violazione. I rimedi inderogabili e i diritti legittimamente maturati restano invariati.
+
+7. Garanzia e responsabilità
+Fatte salve le norme imperative, l'Opera è fornita senza garanzie di idoneità, accuratezza, disponibilità o assenza di violazione di diritti. La limitazione definitiva di responsabilità, la legge applicabile, il foro competente e le disposizioni sulla separabilità richiedono revisione giuridica prima dell'adozione. Non è implicata alcuna affiliazione, approvazione o certificazione.
+
+8. Versione e interpretazione
+Questa versione autonoma di consultazione resta immutabile dopo la pubblicazione. Le revisioni richiedono una nuova versione e una distinta adozione da parte del titolare. Le traduzioni informative non prevalgono su un testo originale definitivo. Una firma o un manifesto facoltativo può fornire evidenza tecnica, ma non accerta l'autorità giuridica o la validità di una concessione.

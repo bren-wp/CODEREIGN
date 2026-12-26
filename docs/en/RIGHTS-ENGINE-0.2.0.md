@@ -1,4 +1,6 @@
 # 0.2.0 development rights engine
+
+> Historical/internal reference for the earlier configurable draft and development tooling. The current public license is the separate standalone NoAI consultation text; no application, JSON declaration or CLI is needed for its proposed adoption. See the [current documentation](../README.md).
 The executable framework includes three non-operative draft profiles. A v0.2.0 policy explicitly distinguishes inference, retrieval, evaluation, training, fine-tuning, distillation and dataset creation; the 0.1.0 policy remains supported and omitted new activities evaluate as unspecified. The profile is a maximum declaration, not a license grant: a policy can narrow a template but cannot broadly mark reserved activities allowed. IDs are local LicenseRef placeholders and not SPDX-listed.
 
 ```sh

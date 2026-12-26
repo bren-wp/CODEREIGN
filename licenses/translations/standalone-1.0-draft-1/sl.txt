@@ -1,0 +1,45 @@
+MIT + Creator Rights License (MITCRL) — Samostojna licenca NoAI
+Version 1.0 — CONSULTATION DRAFT 1
+Predlagani identifikator: LicenseRef-MITCRL-Standalone-NoAI-1.0-draft-1
+Projekt: MITCRL — https://mitcrl.com
+Naziv izdajatelja: Brendigo LTD (navedba lastnika; pravni status ni preverjen)
+
+POMEMBNO: To je neveljaven posvetovalni predlog in ne podelitev pravic. S tem osnutkom ne nadomestite obstoječe licence. Naslednji pogoji so predlagani za dokončno različico po pravnem pregledu in izrecnem sprejetju s strani pooblaščenega imetnika pravic. Dodatna datoteka s pravili, programska oprema ali zunanja storitev niso predlagani kot pogoj samostojne podelitve. Gre za informativni prevod angleškega osnutka brez neodvisnega jezikovnega in pravnega pregleda.
+
+Copyright (c) [year] [rights holder]
+Zajeto delo: [project or precisely identified material]
+
+1. Področje uporabe
+Delo je zgoraj opredeljeno gradivo, za katero pooblaščeni imetnik pravic izrecno uporablja dokončno licenco, razen gradiva tretjih oseb, neodvisno ustvarjenega gradiva in pravic, ki jih imetnik ne nadzoruje. Prejemnik je oseba ali subjekt, ki prejme Delo. Spodnja podelitev zadeva le pravice, ki jih sme imetnik zakonito licencirati.
+
+2. Običajne pravice
+Pod pogoji te licence imetnik Prejemnikom podeljuje svetovno, neizključno dovoljenje brez licenčnine v okviru svojih avtorskih pravic za uporabo, reproduciranje, spreminjanje, združevanje, objavljanje, distribuiranje in prodajo izvodov Dela ter prilagoditev za običajne namene brez umetne inteligence (UI). Podelitev ne dovoljuje dejavnosti UI, opredeljene v oddelku 3. Patentne pravice, pravice do znamke ali nepovezane pravice niso podeljene implicitno.
+
+3. Izrecna izključitev dejavnosti UI
+Prejemnik NE SME izvrševati pravic na Delu po tej licenci za katero koli dejavnost UI. Dejavnost UI pomeni uporabo Dela v povezavi s sistemom umetne inteligence ali strojnega učenja za katerega koli od naslednjih namenov:
+(a) sklepanje, vnos pozivov ali konteksta, pomoč z UI ali generiranje;
+(b) učenje ali fino prilagajanje, vključno s prilagoditvijo modela;
+(c) sestavljanje, priprava ali obogatitev naborov podatkov za učenje ali vrednotenje;
+(d) vektorske predstavitve, indeksiranje ali priklic za UI, vključno z generiranjem, podprtim s priklicem;
+(e) preizkušanje, vrednotenje ali primerjalno merjenje uspešnosti sistemov UI;
+(f) destilacija modelov ali drug prenos naučenih zmogljivosti;
+(g) zbiranje, avtomatizirano zajemanje, kopiranje, predobdelava, tokenizacija, shranjevanje, hranjenje, razkrivanje ali prenos Dela za kateri koli tak namen.
+
+Izključitev velja za lokalno, oddaljeno, neposredno, posredno, lastno gostovano, komercialno in nekomercialno uporabo UI ne glede na identiteto ponudnika modela, upravljavca ali posrednika. Prejemnik Dela ne sme posredovati drugi osebi za izključen namen UI ali namerno zaobiti pogoja s preimenovanjem ali razdelitvijo dejavnosti. Običajno prevajanje programske kode, izvajanje, oblikovanje in iskanje brez UI ni izključeno zgolj zaradi avtomatizacije.
+
+Vse pravice, ki jih imetnik nadzoruje za izključene dejavnosti UI, so izrecno pridržane, vključno z besedilnim in podatkovnim rudarjenjem, kadar pridržanje dovoljuje veljavno pravo. Javna dostopnost, molk, dostop do repozitorija, robotska direktiva, tehnična zmožnost ali strojno berljiva izjava sama ne dovoljuje izključene dejavnosti. Ločeno izrecno dovoljenje pooblaščenega imetnika ali veljavna zakonska izjema lahko neodvisno dovolita sicer pridržano dejanje.
+
+4. Obvestila in distribucija
+Prejemniki, ki distribuirajo Delo, bistvene dele ali prilagoditve, morajo ohraniti veljavno obvestilo o avtorskih pravicah, celotno dokončno besedilo licence in njegovo različico ter navesti spremembe, kadar je to potrebno za preprečitev zavajanja nadaljnjih prejemnikov. Na zaščitenem gradivu ne smejo podeliti širših pravic, kot so jih prejeli. Neodvisna dela in komponente tretjih oseb ohranijo svoje pogoje; razkritje nepovezane zasebne izvorne kode ni zahtevano. Neobvezno strojno berljivo obvestilo lahko odraža licenco, vendar ne sme oslabiti njenih pogojev.
+
+5. Obstoječe pravice in zakon
+Nič v licenci ne omejuje ravnanja, ki ga dovoljuje prisilno pravo, niti ne izključuje izjem, ki se jim ni mogoče odpovedati, vključno z veljavnimi izjemami za znanstveno raziskovanje. Prej veljavno podeljene in neodvisne pravice ostanejo nespremenjene. Objava nove licence ne spreminja prejšnjih sporazumov, podelitev sodelujočih ali licenc tretjih oseb. Imetniki morajo zagotoviti, da nadzorujejo pravice, ki jih nameravajo licencirati.
+
+6. Kršitev in pravno varstvo
+Bistvena kršitev pogojev je zunaj predlagane podelitve v obsegu, določenem z veljavnim pravom. Imetnik bi moral zagotoviti konkretno obvestilo in razumno možnost za preiskavo in odpravo odpravljive kršitve. Veljavne določbe o obvestilu, odpravi, prenehanju in ponovni vzpostavitvi zahtevajo dokončni pravni pregled. Samo avtomatizirane ugotovitve ali navedbe ne dokazujejo kršitve. Obvezna pravna sredstva in zakonito pridobljene pravice ostanejo nespremenjeni.
+
+7. Jamstvo in odgovornost
+Ob upoštevanju prisilnega prava je Delo zagotovljeno brez zagotovil glede primernosti, točnosti, dostopnosti ali nekršitve pravic. Dokončne omejitve odgovornosti, veljavno pravo, pristojni forum in določbe o ločljivosti zahtevajo pravni pregled pred sprejetjem. Povezava, podpora ali certificiranje niso implicitni.
+
+8. Različica in razlaga
+Ta samostojna posvetovalna različica je po objavi nespremenljiva. Spremembe zahtevajo novo različico in ločeno sprejetje s strani imetnika. Informativni prevodi ne prevladajo nad dokončnim izvirnim besedilom. Neobvezni podpis ali manifest lahko zagotovi tehnični dokaz, ne ugotavlja pa pravne pristojnosti ali veljavnosti podelitve.

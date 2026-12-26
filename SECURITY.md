@@ -10,3 +10,5 @@ CI actions are pinned to resolved upstream commit SHAs (checkout v4, setup-go v5
 Static website release packaging rejects source symlinks and hidden paths, uses exclusive archive creation and deterministic metadata, and verifies exact draft and policy mirrors. Do not deploy until the owner confirms the actual mitcrl.com DNS and host control.
 
 Signed issuer revocation snapshots now bind the exact authenticated manifest and consent digests, reject duplicate entries and expired/future/overlong validity intervals, and cannot override a prohibition. The offline verifier cannot establish snapshot latestness, signer authority or global revocation; those remain production gates.
+
+Current standalone website generator operates locally, uses bounded names/year, rejects control and bidirectional override characters, inserts three placeholders only, and never modifies terms. Translated and downloaded bytes are compared with source; legacy duplicate browser generator removed. No JSON or executable files in public packages. Historical source-tool security sections above do not describe requirements for public license adoption. Full independent review remains pending.

@@ -1,0 +1,45 @@
+MIT + Creator Rights License (MITCRL) — Samostalna NoAI licenca
+Version 1.0 — CONSULTATION DRAFT 1
+Predloženi identifikator: LicenseRef-MITCRL-Standalone-NoAI-1.0-draft-1
+Projekt: MITCRL — https://mitcrl.com
+Naziv izdavatelja: Brendigo LTD (navodi vlasnik; pravni status nije potvrđen)
+
+VAŽNO: Ovo je neobvezujući prijedlog za raspravu koji ne dodjeljuje prava. Nemojte zamijeniti postojeću LICENSE datoteku ovim nacrtom. Sljedeći uvjeti predloženi su za konačnu verziju nakon pravnog pregleda i izričitog usvajanja od strane ovlaštenog nositelja prava. Za samostalnu dozvolu ne predlaže se obveza dodatne datoteke s pravilima, softvera ili vanjske usluge. Ovo je informativni prijevod engleskog nacrta; nije pravno ni jezično neovisno potvrđen.
+
+Copyright (c) [year] [rights holder]
+Obuhvaćeno djelo: [project or precisely identified material]
+
+1. Opseg
+Djelo je gore navedeni materijal na koji ovlašteni nositelj prava izričito primjenjuje konačnu licencu, izuzimajući materijal trećih strana, neovisno nastali materijal i prava kojima nositelj ne raspolaže. Primatelj je osoba ili subjekt koji prima Djelo. Donja dozvola odnosi se samo na prava koja nositelj zakonski smije licencirati.
+
+2. Redovna prava
+Pod uvjetima ove licence nositelj dodjeljuje Primateljima svjetsku, neisključivu dozvolu bez naknade u okviru svojeg autorskog prava da koriste, umnažaju, mijenjaju, kombiniraju, objavljuju, distribuiraju i prodaju primjerke Djela i prilagodbe za redovne svrhe koje nisu AI. Dozvola ne obuhvaća AI aktivnosti definirane u odjeljku 3. Nikakvo patentno pravo, pravo na žig niti nepovezano pravo ne dodjeljuje se prešutno.
+
+3. Izričito isključenje AI aktivnosti
+Primatelj NE SMIJE ostvarivati prava na Djelu prema ovoj licenci za bilo koju AI aktivnost. AI aktivnost znači uporabu Djela u vezi sa sustavom umjetne inteligencije ili strojnog učenja u bilo koju od sljedećih svrha:
+(a) inferencija, unošenje upita ili konteksta, AI asistencija ili generiranje;
+(b) treniranje ili fino podešavanje, uključujući prilagodbu modela;
+(c) sastavljanje, priprema ili obogaćivanje skupova podataka za treniranje ili evaluaciju;
+(d) izrada vektorskih reprezentacija, indeksiranje ili dohvat za AI, uključujući generiranje potpomognuto dohvatom;
+(e) testiranje, evaluacija ili usporedno mjerenje performansi AI sustava;
+(f) destilacija modela ili drugi prijenos naučenih sposobnosti;
+(g) prikupljanje, automatizirano izdvajanje, kopiranje, pretprocesiranje, tokeniziranje, pohrana, zadržavanje, otkrivanje ili prijenos Djela za bilo koju takvu svrhu.
+
+Isključenje vrijedi za lokalnu, udaljenu, izravnu, neizravnu, samostalno hostanu, komercijalnu i nekomercijalnu uporabu AI-ja, bez obzira na identitet pružatelja modela, operatera ili posrednika. Primatelj ne smije dostaviti Djelo drugoj strani za isključenu AI svrhu niti namjerno zaobići uvjet preimenovanjem ili dijeljenjem aktivnosti. Redovno kompiliranje, izvršavanje, formatiranje i pretraživanje bez AI-ja nije isključeno samo zato što je automatizirano.
+
+Sva prava kojima nositelj raspolaže za isključene AI aktivnosti izričito su pridržana, uključujući rudarenje teksta i podataka kada pridržavanje dopušta primjenjivo pravo. Javna dostupnost, šutnja, pristup repozitoriju, robotska direktiva, tehnička mogućnost ili strojno čitljiva izjava sami po sebi ne daju dopuštenje za isključenu aktivnost. Zasebno izričito dopuštenje ovlaštenog nositelja ili primjenjiva zakonska iznimka može neovisno ovlastiti inače pridržanu radnju.
+
+4. Obavijesti i distribucija
+Primatelji koji distribuiraju Djelo, njegove bitne dijelove ili prilagodbe moraju očuvati primjenjivu obavijest o autorskom pravu, cjeloviti konačni tekst licence i njegovu verziju te navesti promjene kada je to potrebno kako ne bi doveli u zabludu daljnje primatelje. Ne smiju dodijeliti šira prava na zaštićenom materijalu nego što su primili. Neovisna djela i komponente trećih strana zadržavaju svoje uvjete; nepovezani privatni izvorni kod nije potrebno otkriti. Neobvezna strojno čitljiva obavijest može odražavati licencu, ali ne može ublažiti njezine uvjete.
+
+5. Postojeća prava i zakon
+Ništa u licenci ne ograničava postupanje dopušteno prisilnim propisima niti isključuje iznimku koje se ne može odreći, uključujući primjenjive iznimke za znanstveno istraživanje. Prethodno valjano dodijeljena i neovisna prava ostaju nepromijenjena. Objava nove licence ne mijenja ranije ugovore, prava koja su dodijelili doprinositelji ili licence trećih strana. Nositelji moraju osigurati da raspolažu pravima koja namjeravaju licencirati.
+
+6. Povreda i pravna zaštita
+Bitna povreda uvjeta izvan je predložene dozvole u mjeri utvrđenoj primjenjivim pravom. Nositelj bi trebao dati konkretnu obavijest i razumnu priliku za ispitivanje i otklanjanje otklonjive povrede. Odredbe o obavijesti, otklanjanju povrede, prestanku i ponovnoj uspostavi prava zahtijevaju konačni pravni pregled. Automatizirani nalazi ili tvrdnje sami ne utvrđuju povredu. Obvezna pravna sredstva i zakonito stečena prava ostaju nepromijenjeni.
+
+7. Jamstvo i odgovornost
+Uz primjenu prisilnih propisa, Djelo se daje bez jamstava o prikladnosti, točnosti, dostupnosti ili nepovredi prava. Konačno ograničenje odgovornosti, mjerodavno pravo, nadležni forum i odredbe o odvojivosti zahtijevaju pravni pregled prije usvajanja. Ne podrazumijeva se povezanost, odobrenje ili certifikacija.
+
+8. Verzija i tumačenje
+Ova samostalna verzija za raspravu ostaje nepromjenjiva nakon objave. Izmjene zahtijevaju novu verziju i zasebno usvajanje od strane nositelja. Informativni prijevodi ne nadjačavaju konačni izvorni tekst. Neobvezni potpis ili manifest može utvrditi tehnički dokaz, ali ne utvrđuje pravnu ovlast niti valjanost dozvole.

@@ -13,6 +13,6 @@ Decision: 2026-12-25. The project owner selected **mitcrl.com** as the sole offi
 2. Deploy the validated static website ZIP to the owner-approved hosting root. Use HTTPS, redirect HTTP and any www alias to the canonical origin, and test certificate renewal. Do not automatically modify DNS or publish a custom domain to a third-party host.
 3. Search exact and similar wordmarks and relevant goods/services in EUIPO TMview (https://www.euipo.europa.eu/en/trade-marks/before-applying/availability), WIPO Global Brand Database (https://www.wipo.int/en/web/global-brand-database) and appropriate national registers. Record scope, dates and result, and obtain independent legal review before claiming clearance.
 4. Keep original Midnight/Mint artwork and public identity, avoid affiliation or certification claims, and preserve the publisher distinction and legal entity review.
-5. The canonical website source includes the language pages, sitemap, original license draft, exact project draft policy and local generator. The source does not establish legal or trademark status through metadata alone.
+5. The canonical website source includes the language pages, sitemap, standalone license text, available translations and local plain-text generator. The source does not establish legal or trademark status through metadata alone.
 
 See [website deployment](../docs/en/WEBSITE-DEPLOYMENT.md).

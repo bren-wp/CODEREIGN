@@ -20,3 +20,5 @@
 - License-first universal distribution: plain text, portable policy and notices, universal ZIP and complete static website ZIP. No OS-specific executable release assets unless explicitly requested; keep CLI optional and test supporting code on the single universal CI runner without building platform-specific applications.
 
 - Public MITCRL adoption must use one plain-text license, without required machine-readable files or applications. Public website and license release contain no JSON files or executables. Preserve historical internal development fixtures outside the public website and identify earlier drafts/translations as archival.
+
+- Standalone translations must bind the exact immutable English source, retain all clauses and placeholders, be explicitly informational until independent native/legal review, and be selectable only when a complete text exists. Remove superseded duplicate public generator code; preserve prior commits and legally relevant records.

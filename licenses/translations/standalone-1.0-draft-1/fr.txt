@@ -1,0 +1,45 @@
+MIT + Creator Rights License (MITCRL) — Licence NoAI autonome
+Version 1.0 — CONSULTATION DRAFT 1
+Identifiant proposé : LicenseRef-MITCRL-Standalone-NoAI-1.0-draft-1
+Projet : MITCRL — https://mitcrl.com
+Désignation de l'éditeur : Brendigo LTD (indication du propriétaire ; statut juridique non vérifié)
+
+IMPORTANT : Ce document est une proposition de consultation sans effet juridique, et non une concession de droits. Ne remplacez pas une licence existante par ce projet. Les conditions suivantes sont proposées pour une version définitive après examen juridique et adoption expresse par un titulaire de droits habilité. Aucun fichier de politique, logiciel ou service externe n'est proposé comme préalable à la concession autonome. Ceci est une traduction informative du projet anglais, sans validation linguistique ou juridique indépendante.
+
+Copyright (c) [year] [rights holder]
+Œuvre couverte : [project or precisely identified material]
+
+1. Champ d'application
+L'Œuvre est le matériel identifié ci-dessus auquel le titulaire habilité applique expressément la licence définitive, à l'exclusion du matériel de tiers, du matériel créé indépendamment et des droits qu'il ne contrôle pas. Le Destinataire est une personne ou une entité qui reçoit l'Œuvre. La concession ci-dessous ne concerne que les droits que le titulaire est juridiquement autorisé à concéder.
+
+2. Droits ordinaires
+Sous réserve des conditions de la présente licence, le titulaire accorde aux Destinataires une autorisation mondiale, non exclusive et sans redevance au titre de son droit d'auteur pour utiliser, reproduire, modifier, combiner, publier, distribuer et vendre des copies de l'Œuvre et des adaptations à des fins ordinaires sans IA. La concession n'autorise aucune activité d'IA définie à la section 3. Aucun droit de brevet, de marque ou droit étranger à la concession n'est implicitement accordé.
+
+3. Exclusion expresse des activités d'IA
+Le Destinataire NE DOIT PAS exercer de droits sur l'Œuvre au titre de cette licence pour une activité d'IA. Une activité d'IA est l'utilisation de l'Œuvre en relation avec un système d'intelligence artificielle ou d'apprentissage automatique à l'une des fins suivantes :
+(a) inférence, ingestion d'instructions ou de contexte, assistance par IA ou génération ;
+(b) entraînement ou ajustement fin, y compris adaptation du modèle ;
+(c) constitution, préparation ou enrichissement de jeux de données d'entraînement ou d'évaluation ;
+(d) représentations vectorielles, indexation ou récupération pour l'IA, y compris génération augmentée par récupération ;
+(e) test, évaluation ou comparaison des performances de systèmes d'IA ;
+(f) distillation de modèles ou autre transfert de capacités acquises ;
+(g) collecte, extraction automatisée, copie, prétraitement, segmentation en jetons, stockage, conservation, divulgation ou transfert de l'Œuvre à l'une de ces fins.
+
+L'exclusion s'applique à l'usage de l'IA local, distant, direct, indirect, auto-hébergé, commercial et non commercial, quelle que soit l'identité du fournisseur du modèle, de l'opérateur ou de l'intermédiaire. Le Destinataire ne doit pas fournir l'Œuvre à une autre partie pour une finalité d'IA exclue ni contourner intentionnellement la condition en renommant ou en divisant une activité. La compilation, l'exécution, le formatage et la recherche ordinaires sans IA ne sont pas exclus du seul fait de leur automatisation.
+
+Tous les droits contrôlés par le titulaire pour les activités d'IA exclues sont expressément réservés, y compris la fouille de textes et de données lorsque la réserve est autorisée par le droit applicable. La disponibilité publique, le silence, l'accès à un dépôt, une directive de robot, une capacité technique ou une déclaration lisible par machine ne confèrent pas à eux seuls l'autorisation d'une activité exclue. Une autorisation expresse distincte émanant d'un titulaire habilité ou une exception légale applicable peut autoriser indépendamment un acte autrement réservé.
+
+4. Mentions et distribution
+Les Destinataires distribuant l'Œuvre, des parties substantielles ou des adaptations doivent conserver la mention applicable du droit d'auteur, le texte définitif complet de la licence et sa version, et signaler les modifications lorsque cela est nécessaire pour éviter d'induire les destinataires en aval en erreur. Ils ne peuvent concéder sur des éléments protégés des droits plus étendus que ceux reçus. Les œuvres indépendantes et les composants de tiers conservent leurs propres conditions ; la divulgation de code source privé sans rapport n'est pas exigée. Une mention facultative lisible par machine peut refléter la licence sans en affaiblir les conditions.
+
+5. Droits existants et loi
+Rien dans la licence ne limite un comportement autorisé par le droit impératif ni n'exclut une exception à laquelle il ne peut être renoncé, notamment les exceptions applicables à la recherche scientifique. Les concessions antérieurement valables et les droits indépendants demeurent inchangés. La publication d'une nouvelle licence ne modifie pas les accords antérieurs, les concessions de contributeurs ou les licences de tiers. Les titulaires doivent s'assurer qu'ils contrôlent les droits qu'ils proposent de concéder.
+
+6. Violation et recours
+Une violation substantielle des conditions sort du champ de la concession proposée dans la mesure déterminée par le droit applicable. Le titulaire devrait adresser une notification précise et donner une possibilité raisonnable d'examiner et de corriger une violation susceptible de correction. Les dispositions applicables relatives à la notification, à la correction, à la résiliation et au rétablissement exigent une révision juridique finale. Les constatations automatisées ou allégations seules n'établissent pas une violation. Les recours impératifs et les droits licitement acquis demeurent inchangés.
+
+7. Garantie et responsabilité
+Sous réserve du droit impératif, l'Œuvre est fournie sans assurance d'adéquation, d'exactitude, de disponibilité ou d'absence de violation de droits. La limitation définitive de responsabilité, le droit applicable, la juridiction compétente et les clauses de divisibilité nécessitent un examen juridique avant adoption. Aucune affiliation, approbation ou certification n'est implicite.
+
+8. Version et interprétation
+Cette version autonome de consultation reste immuable après publication. Toute révision nécessite une nouvelle version et une adoption distincte par le titulaire. Les traductions informatives ne priment pas sur un texte original définitif. Une signature ou un manifeste facultatif peut établir des éléments de preuve techniques, mais n'établit ni l'autorité juridique ni la validité d'une concession.

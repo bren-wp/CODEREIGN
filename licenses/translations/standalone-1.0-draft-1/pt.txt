@@ -1,0 +1,45 @@
+MIT + Creator Rights License (MITCRL) — Licença NoAI autónoma
+Version 1.0 — CONSULTATION DRAFT 1
+Identificador proposto: LicenseRef-MITCRL-Standalone-NoAI-1.0-draft-1
+Projeto: MITCRL — https://mitcrl.com
+Designação do editor: Brendigo LTD (fornecida pelo proprietário; estatuto jurídico não verificado)
+
+IMPORTANTE: Esta é uma proposta de consulta sem efeito jurídico, não uma concessão de direitos. Não substitua uma licença existente por este projeto. As condições seguintes são propostas para uma versão definitiva depois de revisão jurídica e adoção expressa por um titular de direitos autorizado. Não se propõe qualquer ficheiro de política, software ou serviço externo como requisito prévio da concessão autónoma. Esta tradução informativa do projeto inglês não foi objeto de revisão linguística ou jurídica independente.
+
+Copyright (c) [year] [rights holder]
+Obra abrangida: [project or precisely identified material]
+
+1. Âmbito
+A Obra é o material identificado acima ao qual o titular autorizado aplica expressamente a licença definitiva, excluindo materiais de terceiros, materiais criados de forma independente e direitos que o titular não controla. Destinatário significa uma pessoa ou entidade que recebe a Obra. A concessão abaixo diz respeito apenas aos direitos que o titular está legalmente autorizado a licenciar.
+
+2. Direitos ordinários
+Sob reserva das condições desta licença, o titular concede aos Destinatários uma autorização mundial, não exclusiva e isenta de royalties, ao abrigo dos seus direitos de autor, para utilizar, reproduzir, modificar, combinar, publicar, distribuir e vender cópias da Obra e adaptações para finalidades ordinárias sem IA. A concessão não autoriza atividades de IA definidas na secção 3. Não é implicitamente concedido qualquer direito de patente, marca ou outro direito não relacionado.
+
+3. Exclusão expressa de atividades de IA
+O Destinatário NÃO DEVE exercer direitos sobre a Obra ao abrigo desta licença para qualquer atividade de IA. Atividade de IA significa a utilização da Obra em ligação com um sistema de inteligência artificial ou aprendizagem automática para qualquer das seguintes finalidades:
+(a) inferência, ingestão de instruções ou contexto, assistência por IA ou geração;
+(b) treino ou ajuste fino, incluindo adaptação do modelo;
+(c) constituição, preparação ou enriquecimento de conjuntos de dados de treino ou avaliação;
+(d) representações vetoriais, indexação ou recuperação para IA, incluindo geração aumentada por recuperação;
+(e) testes, avaliação ou comparação de desempenho de sistemas de IA;
+(f) destilação de modelos ou outra transferência de capacidades aprendidas;
+(g) recolha, extração automatizada, cópia, pré-processamento, tokenização, armazenamento, conservação, divulgação ou transferência da Obra para qualquer dessas finalidades.
+
+A exclusão aplica-se ao uso de IA local, remoto, direto, indireto, autoalojado, comercial e não comercial, independentemente da identidade do fornecedor do modelo, operador ou intermediário. O Destinatário não deve fornecer a Obra a terceiros para uma finalidade de IA excluída nem contornar intencionalmente a condição, renomeando ou dividindo uma atividade. Compilação, execução, formatação e pesquisa ordinárias sem IA não são excluídas apenas por serem automatizadas.
+
+Todos os direitos controlados pelo titular para atividades de IA excluídas são expressamente reservados, incluindo a prospeção de textos e dados quando a reserva seja permitida pela lei aplicável. Disponibilidade pública, silêncio, acesso ao repositório, uma diretiva de robôs, capacidade técnica ou uma declaração legível por máquina não concedem, por si sós, autorização para uma atividade excluída. Permissão expressa separada de um titular autorizado ou uma exceção legal aplicável pode autorizar de forma independente um ato de outro modo reservado.
+
+4. Avisos e distribuição
+Os Destinatários que distribuam a Obra, partes substanciais ou adaptações devem preservar o aviso aplicável de direitos de autor, o texto definitivo completo da licença e a respetiva versão, e identificar alterações quando necessário para evitar induzir em erro os destinatários subsequentes. Não podem conceder direitos sobre material protegido mais amplos do que os recebidos. Obras independentes e componentes de terceiros mantêm os seus próprios termos; não é exigida a divulgação de código-fonte privado não relacionado. Um aviso opcional legível por máquina pode refletir a licença, mas não enfraquecer as suas condições.
+
+5. Direitos existentes e lei
+Nada na licença restringe condutas permitidas por normas imperativas ou exclui uma exceção irrenunciável, incluindo as exceções aplicáveis à investigação científica. Concessões anteriormente válidas e direitos independentes permanecem inalterados. A publicação de nova licença não modifica acordos anteriores, concessões de contribuidores ou licenças de terceiros. Os titulares devem assegurar que controlam os direitos que propõem licenciar.
+
+6. Incumprimento e sanação
+Um incumprimento material das condições fica fora da concessão proposta na medida determinada pela lei aplicável. O titular deveria proporcionar uma notificação específica e uma oportunidade razoável de investigar e sanar um incumprimento suscetível de sanação. As disposições aplicáveis sobre notificação, sanação, resolução e reposição exigem revisão jurídica definitiva. Constatações automatizadas ou alegações por si sós não estabelecem uma infração. Meios de tutela imperativos e direitos licitamente adquiridos permanecem inalterados.
+
+7. Garantia e responsabilidade
+Sob reserva de normas imperativas, a Obra é disponibilizada sem garantias de adequação, exatidão, disponibilidade ou não infração. A limitação definitiva de responsabilidade, lei aplicável, foro competente e disposições de separabilidade exigem revisão jurídica antes da adoção. Não se presume afiliação, apoio institucional ou certificação.
+
+8. Versão e interpretação
+Esta versão autónoma de consulta permanece imutável depois de publicada. Revisões exigem nova versão e adoção separada pelo titular. Traduções informativas não prevalecem sobre um texto original definitivo. Uma assinatura ou manifesto opcional pode estabelecer prova técnica, mas não estabelece autoridade jurídica nem validade de uma concessão.

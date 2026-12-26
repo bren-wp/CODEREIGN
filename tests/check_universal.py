@@ -20,6 +20,9 @@ with tempfile.TemporaryDirectory() as d:
         assert set(z.namelist())==set(m.entries())
         assert all(z.read(n)==v for n,v in m.entries().items())
         assert not any(n.lower().endswith((".json",".exe",".app",".apk",".dmg",".so",".dll")) for n in z.namelist())
+        for p in (root/"licenses/translations/standalone-1.0-draft-1").glob("*.txt"):
+            assert z.read("translations/"+p.name)==p.read_bytes()
+        assert "LEGAL-REVIEW-CHECKLIST.md" in z.namelist()
         assert len([n for n in z.namelist() if n.startswith("archive/languages/") and n.endswith(".md") and n not in ("archive/languages/README.md","archive/languages/TRANSLATION-REVIEW.md") and not n.endswith("-full-draft.md")])==26
     try:m.package(first)
     except FileExistsError:pass

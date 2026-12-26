@@ -1,5 +1,7 @@
 # MITCRL — razvojni sustav prava
 
+> Historical/internal reference for the earlier configurable draft and development tooling. The current public license is the separate standalone NoAI consultation text; no application, JSON declaration or CLI is needed for its proposed adoption. See the [current documentation](../README.md).
+
 Pet radnih profila: Community, Protected, Commercial, NoAI i Configurable. Prva tri čuvaju ranije tehničke identifikatore. NoAI zahtijeva potpunu 0.2.0 politiku i izričitu zabranu svih sedam AI svrha. Configurable omogućuje zaseban odabir za svaku svrhu; ne dopušta prijenos dozvole između svrha.
 
 | Stanje | Značenje nacrta |

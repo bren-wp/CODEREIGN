@@ -4,12 +4,12 @@ The official domain selected by the owner is **https://mitcrl.com**. The domain 
 
 ## Package
 
-The universal website ZIP includes a static license reader, one-file text generator, original standalone proposal, archival configurable drafts and language guides, original visual identity and SEO metadata. No extra policy documents, executables, account, database or backend are necessary. Extract the archive and open index.html or upload the extracted files to the approved document root.
+The universal website ZIP includes a static license reader, one-file text generator, original standalone proposal, standalone translations and separately archival configurable drafts and language guides, original visual identity and SEO metadata. No extra policy documents, executables, account, database or backend are necessary. Extract the archive and open index.html or upload the extracted files to the approved document root.
 
 ## Shared hosting
 1. Verify the SHA-256 checksum of the website ZIP against the matching release list.
 2. Back up the current document root. Extract to a staging directory; never overwrite existing files blindly.
-3. Preview `index.html`, language links and downloads. Confirm the single-text generator works locally and downloaded draft bytes match the source.
+3. Preview `index.html`, language links and downloads. Confirm the single-text multilingual generator works locally and downloaded draft bytes match the source.
 4. Configure the provider's domain mapping for mitcrl.com. Verify the DNS records supplied by the actual hosting provider; do not copy guessed IP addresses.
 5. Provision and verify HTTPS; configure HTTP and www redirects to https://mitcrl.com after DNS/control verification.
 6. Publish only after staging acceptance. Confirm sitemap URLs, HTML content, accessibility, certificate and expected redirects.

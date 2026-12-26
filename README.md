@@ -21,7 +21,7 @@ MITCRL proposes ordinary non-AI development rights with explicit exclusions for 
 ## Download and prepare
 
 - [Read the standalone NoAI proposal](licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-1.txt).
-- Open the [website](website/index.html), enter project, copyright holder and year, download one text document.
+- Open the [website](website/index.html), select an available language, enter project, copyright holder and year, download one text document.
 - Once finalized and approved, the intended adoption is a single root LICENSE file with proper notices. No application, extra declarations, account, registration or installation.
 - [Adoption and legal review](docs/en/STANDALONE-NOAI.md).
 
@@ -39,7 +39,7 @@ The proposed rights apply only to the material and rights the holder controls. E
 
 ## Languages and versions
 
-[26 languages](docs/licenses/README.md) refer to the earlier configurable draft 4 consultation archive, including six full informational translations. The standalone NoAI candidate is English only pending translations and legal/native-language review. [Earlier configurable text](LICENSE-MITCRL) and archived versions remain unchanged. The existing repository's operative tooling license remains [MIT](LICENSE).
+[26 languages](docs/licenses/README.md) refer to the earlier configurable draft 4 consultation archive, including six full informational translations. The standalone NoAI candidate now has the English original and eleven full informational translations; 14 languages remain pending. [Current translation status](docs/licenses/STANDALONE-TRANSLATIONS.md). Independent native-language and legal review is pending. [Earlier configurable text](LICENSE-MITCRL) and archived versions remain unchanged. The existing repository's operative tooling license remains [MIT](LICENSE).
 
 ## Distribution
 

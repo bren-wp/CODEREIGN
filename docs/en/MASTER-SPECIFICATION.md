@@ -1,4 +1,6 @@
 # CODEREIGN master specification
+
+> Historical/internal reference for the earlier configurable draft and development tooling. The current public license is the separate standalone NoAI consultation text; no application, JSON declaration or CLI is needed for its proposed adoption. See the [current documentation](../README.md).
 Product status: v0.2.6 development candidate. The objective is measurable usability, transparency, interoperability and operational tooling, not untested legal superiority.
 
 ## Product positioning

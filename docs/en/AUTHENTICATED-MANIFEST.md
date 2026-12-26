@@ -1,5 +1,7 @@
 # Authenticated MITCRL rights manifest — schema 0.3.0
 
+> Historical/internal reference for the earlier configurable draft and development tooling. The current public license is the separate standalone NoAI consultation text; no application, JSON declaration or CLI is needed for its proposed adoption. See the [current documentation](../README.md).
+
 This development protocol strengthens evidence, not legal authority. Legacy 0.2.0 manifests remain supported unchanged. Version 0.3.0 supports current NoAI and Configurable draft profiles only.
 
 ## Exact bindings

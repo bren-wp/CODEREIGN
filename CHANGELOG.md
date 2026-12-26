@@ -67,3 +67,9 @@ Initial draft foundation and detailed strategy: policy schema, validator, inspec
 - 26-language exact-byte translation ledger and independent review framework; six full informational translations, 19 remaining, no false approvals.
 - Separate original single-file standalone NoAI consultation proposal with explicit AI exclusions, no mandatory policy or runtime; immutable configurable draft 4 remains unchanged.
 - Standalone English proposal is now the primary public text; previous configurable draft and its translations are archival.
+
+## 0.2.10-dev — standalone multilingual license and cleanup
+- Nine full informational standalone translations plus English original, with 26-language status ledger, local direct downloads and multilingual single-text generator.
+- Exact source/translation byte checks, eight clauses and seven AI subclauses, safe placeholder substitution and control/bidirectional character rejection.
+- Removed obsolete legacy browser generator, duplicate policy mirror and associated tests; historical releases untouched. Public ZIP remains text-only with no executable or JSON requirement.
+- Documentation, legal review gates, adoption, roadmap and deployment updated. Independent review, 14 remaining translations and live deployment remain open.

@@ -5,11 +5,11 @@ MITCRL je prijedlog tekstualne licence, ne program. Predloženi samostalni NoAI 
 **Nacrt za raspravu:** nije pravno važeća dozvola i ne zamjenjuje postojeću licencu.
 
 - [Pročitaj samostalni nacrt](licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-1.txt).
-- [Otvori web generator](website/index.html), unesi projekt, nositelja autorskih prava i godinu te preuzmi jednu tekstualnu datoteku.
+- [Otvori web generator](website/index.html), odaberi dostupan jezik, unesi projekt, nositelja autorskih prava i godinu te preuzmi jednu tekstualnu datoteku.
 - Nakon pravne potvrde konačnog teksta, predviđena je primjena jedne datoteke LICENSE u korijenu projekta. Nema instalacije, računa, dodatnih deklaracija ili programa.
 - [Detaljne upute za pregled i primjenu](docs/en/STANDALONE-NOAI.md).
 
-[26 jezičnih vodiča](docs/licenses/README.md) i šest punih informativnih prijevoda pripadaju ranijem prilagodljivom nacrtu 4. Samostalni NoAI nacrt trenutačno je na engleskom; prijevodi i pravna provjera ostaju obvezni. Ranija izdanja i postojeća MIT licenca alata su očuvani.
+[26 jezičnih vodiča](docs/licenses/README.md) i šest punih informativnih prijevoda pripadaju ranijem prilagodljivom nacrtu 4. Samostalni NoAI nacrt sada ima engleski izvornik i jedanaest punih informativnih prijevoda. [Status prijevoda](docs/licenses/STANDALONE-TRANSLATIONS.md). Preostalih 14 jezika i neovisna pravna/jezična provjera ostaju obvezni. Ranija izdanja i postojeća MIT licenca alata su očuvani.
 
 [Izdanja](https://github.com/bren-wp/CODEREIGN/releases) trebaju sadržavati obični tekst, univerzalni ZIP licence i web ZIP, bez izvršnih datoteka. Jedna automatizirana provjera sadržaja i web stranice, ne zasebne provjere operacijskih sustava.
 

@@ -5,3 +5,5 @@ The [standalone proposal](../../licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft
 The universal release contains the draft text, a review ZIP and website ZIP. Earlier configurable draft and its translations remain an archive only. Do not replace an existing license with a consultation draft. Retain prior grants, third-party notices and mandatory legal exceptions.
 
 [Detailed legal review gates](STANDALONE-NOAI.md) · [Website deployment](WEBSITE-DEPLOYMENT.md).
+
+Choose from the [current standalone language texts](../licenses/STANDALONE-TRANSLATIONS.md); the English reference and eleven full informational translations are available. Fourteen languages and independent native/legal review remain pending.

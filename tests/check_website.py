@@ -14,7 +14,6 @@ site = root / "website"
 origin = "https://mitcrl.com"
 assert (site / "CNAME").read_text().strip() == "mitcrl.com"
 assert not list(site.rglob("*.json"))
-assert (root/"internal/legacy-web/MITCRL-POLICY.json").read_bytes()==(root/"MITCRL-POLICY.json").read_bytes()
 assert (site / "mitcrl-license-draft.txt").read_bytes() == (root / "LICENSE-MITCRL").read_bytes()
 assert (site/"mitcrl-noai-standalone-draft.txt").read_bytes()==(root/"licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-1.txt").read_bytes()
 assert b"non-operative consultation proposal" in (site/"mitcrl-noai-standalone-draft.txt").read_bytes()

@@ -1,5 +1,7 @@
 # CODEREIGN command reference
 
+> Historical/internal reference for the earlier configurable draft and development tooling. The current public license is the separate standalone NoAI consultation text; no application, JSON declaration or CLI is needed for its proposed adoption. See the [current documentation](../README.md).
+
 Run commands from the repository root with Go 1.22 or a compatible later Go toolchain: `go run ./cmd/codereign COMMAND ...`. Release binaries, when published, use the same commands as `codereign COMMAND ...`. All commands read local files; none overwrites source files or contacts an AI provider.
 
 | Command and arguments | Output |

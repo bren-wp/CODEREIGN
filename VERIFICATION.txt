@@ -23,3 +23,5 @@ Current documentation candidate: 26 localized explanatory guides and offline pag
 2026-12-26: previous PR CI #29 completed successfully on all three platforms; push CI #28 macOS remained queued. Owner clarified MITCRL is a license and does not require separate OS jobs. v0.2.9 uses one portable validation job on exact PR HEAD, no platform-specific build, and guarded PR-only prerelease. Local one-file generator, public archive without JSON and translation ledger passed. Publication, final legal review and live domain remain unverified.
 
 Owner clarified no standalone OS jobs, programs or JSON in public license use. Public text generator and ZIP acceptance pass; current standalone English text and prior-draft translations must not be conflated.
+
+2026-12-26: v0.2.9 universal CI #30 and release publication succeeded; release log confirmed https://github.com/bren-wp/CODEREIGN/releases/tag/v0.2.9-dev and all three file checksums. v0.2.10 local standalone language, direct text generator and archive checks pass. Live mitcrl.com access was not confirmed by the web lookup. No legal approval or real adoption claim.

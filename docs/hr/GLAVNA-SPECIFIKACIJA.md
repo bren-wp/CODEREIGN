@@ -1,4 +1,6 @@
 # Glavna razvojna specifikacija 
+
+> Historical/internal reference for the earlier configurable draft and development tooling. The current public license is the separate standalone NoAI consultation text; no application, JSON declaration or CLI is needed for its proposed adoption. See the [current documentation](../README.md).
 CODEREIGN je neovisan sustav upravljanja pravima programera. Cilj je postići visoku mjerljivu uporabljivost, transparentnošću, neutralnošću prema pružateljima AI usluga, tehničkim alatima i preciznijom dokumentacijom. Nije tvrdnja o već postignutoj pravnoj ili tehničkoj nadmoći.
 
 ## Obuhvat

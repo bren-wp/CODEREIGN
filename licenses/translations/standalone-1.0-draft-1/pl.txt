@@ -1,0 +1,45 @@
+MIT + Creator Rights License (MITCRL) — Samodzielna licencja NoAI
+Version 1.0 — CONSULTATION DRAFT 1
+Proponowany identyfikator: LicenseRef-MITCRL-Standalone-NoAI-1.0-draft-1
+Projekt: MITCRL — https://mitcrl.com
+Oznaczenie wydawcy: Brendigo LTD (podane przez właściciela; status prawny niezweryfikowany)
+
+WAŻNE: Jest to niewiążąca propozycja konsultacyjna, a nie udzielenie praw. Nie należy zastępować istniejącej licencji tym projektem. Poniższe warunki proponuje się dla wersji ostatecznej po weryfikacji prawnej i wyraźnym przyjęciu przez uprawnionego posiadacza praw. Nie proponuje się dodatkowego pliku zasad, oprogramowania ani usługi zewnętrznej jako warunku samodzielnej licencji. Jest to informacyjne tłumaczenie projektu angielskiego, bez niezależnej weryfikacji językowej i prawnej.
+
+Copyright (c) [year] [rights holder]
+Utwór objęty licencją: [project or precisely identified material]
+
+1. Zakres
+Utwór to wskazany powyżej materiał, do którego uprawniony posiadacz praw wyraźnie stosuje ostateczną licencję, z wyłączeniem materiałów osób trzecich, materiałów stworzonych niezależnie i praw, którymi posiadacz nie dysponuje. Odbiorca to osoba lub podmiot otrzymujący Utwór. Poniższe udzielenie dotyczy jedynie praw, których posiadacz może zgodnie z prawem udzielić.
+
+2. Zwykłe prawa
+Z zastrzeżeniem warunków niniejszej licencji posiadacz udziela Odbiorcom globalnego, niewyłącznego, nieodpłatnego zezwolenia w ramach swoich praw autorskich na używanie, zwielokrotnianie, modyfikowanie, łączenie, publikowanie, rozpowszechnianie i sprzedaż egzemplarzy Utworu i opracowań w zwykłych celach niezwiązanych z AI. Zezwolenie nie obejmuje działań AI zdefiniowanych w sekcji 3. Żadne prawo patentowe, do znaku towarowego ani inne niezwiązane prawo nie jest udzielane w sposób dorozumiany.
+
+3. Wyraźne wyłączenie działań AI
+Odbiorca NIE MOŻE wykonywać praw do Utworu na podstawie niniejszej licencji dla jakiegokolwiek działania AI. Działanie AI oznacza wykorzystanie Utworu w związku z systemem sztucznej inteligencji lub uczenia maszynowego w dowolnym z następujących celów:
+(a) inferencja, wprowadzanie poleceń lub kontekstu, wsparcie AI lub generowanie;
+(b) trening lub dostrajanie, w tym adaptacja modelu;
+(c) tworzenie, przygotowanie lub wzbogacanie zbiorów danych treningowych lub ewaluacyjnych;
+(d) reprezentacje wektorowe, indeksowanie lub wyszukiwanie na potrzeby AI, w tym generowanie wspomagane wyszukiwaniem;
+(e) testowanie, ewaluacja lub porównywanie wydajności systemów AI;
+(f) destylacja modeli lub inny transfer wyuczonych zdolności;
+(g) gromadzenie, automatyczne pozyskiwanie, kopiowanie, wstępne przetwarzanie, tokenizacja, składowanie, przechowywanie, ujawnianie lub przekazywanie Utworu w którymkolwiek z tych celów.
+
+Wyłączenie dotyczy lokalnego, zdalnego, bezpośredniego, pośredniego, samodzielnie hostowanego, komercyjnego i niekomercyjnego użycia AI niezależnie od tożsamości dostawcy modelu, operatora lub pośrednika. Odbiorca nie może przekazywać Utworu innej stronie w wyłączonym celu AI ani celowo obchodzić warunku przez zmianę nazwy lub podział działania. Zwykła kompilacja, wykonywanie, formatowanie i wyszukiwanie bez AI nie są wyłączone jedynie dlatego, że są zautomatyzowane.
+
+Wszystkie prawa kontrolowane przez posiadacza dla wyłączonych działań AI są wyraźnie zastrzeżone, w tym eksploracja tekstów i danych, jeżeli właściwe prawo dopuszcza zastrzeżenie. Publiczna dostępność, milczenie, dostęp do repozytorium, dyrektywa dla robotów, możliwość techniczna lub oświadczenie w formacie nadającym się do odczytu maszynowego same w sobie nie zezwalają na wyłączone działanie. Odrębne wyraźne zezwolenie uprawnionego posiadacza lub właściwy wyjątek ustawowy może niezależnie zezwolić na czynność w przeciwnym razie zastrzeżoną.
+
+4. Informacje i rozpowszechnianie
+Odbiorcy rozpowszechniający Utwór, istotne części lub opracowania muszą zachować właściwą informację o prawach autorskich, pełny ostateczny tekst licencji i jego wersję, oraz wskazywać zmiany, gdy jest to konieczne, aby nie wprowadzać kolejnych odbiorców w błąd. Nie mogą udzielać szerszych praw do chronionego materiału, niż otrzymali. Niezależne utwory i komponenty osób trzecich zachowują własne warunki; ujawnienie niezwiązanego prywatnego kodu źródłowego nie jest wymagane. Opcjonalna informacja nadająca się do odczytu maszynowego może odzwierciedlać licencję, lecz nie może osłabiać jej warunków.
+
+5. Istniejące prawa i przepisy
+Nic w licencji nie ogranicza zachowań dozwolonych przepisami bezwzględnie obowiązującymi ani nie wyłącza wyjątków, których nie można się zrzec, w tym właściwych wyjątków dotyczących badań naukowych. Wcześniejsze ważne zezwolenia i niezależne prawa pozostają nienaruszone. Publikacja nowej licencji nie zmienia wcześniejszych umów, zezwoleń współtwórców ani licencji osób trzecich. Posiadacze muszą upewnić się, że dysponują prawami, które zamierzają licencjonować.
+
+6. Naruszenie i środki naprawcze
+Istotne naruszenie warunków wykracza poza proponowane zezwolenie w zakresie określonym właściwym prawem. Posiadacz powinien przekazać konkretne powiadomienie i zapewnić rozsądną możliwość zbadania i usunięcia naruszenia nadającego się do usunięcia. Właściwe postanowienia dotyczące powiadomienia, usunięcia naruszenia, ustania i przywrócenia wymagają ostatecznej weryfikacji prawnej. Same automatyczne ustalenia lub zarzuty nie stwierdzają naruszenia. Bezwzględnie obowiązujące środki prawne i legalnie nabyte prawa pozostają nienaruszone.
+
+7. Gwarancja i odpowiedzialność
+Z zastrzeżeniem przepisów bezwzględnie obowiązujących Utwór jest udostępniany bez zapewnień dotyczących przydatności, dokładności, dostępności lub braku naruszeń. Ostateczne ograniczenie odpowiedzialności, prawo właściwe, właściwe forum i postanowienia o rozdzielności wymagają weryfikacji prawnej przed przyjęciem. Nie zakłada się żadnego powiązania, poparcia ani certyfikacji.
+
+8. Wersja i interpretacja
+Niniejsza samodzielna wersja konsultacyjna pozostaje niezmienna po publikacji. Zmiany wymagają nowej wersji i odrębnego przyjęcia przez posiadacza. Tłumaczenia informacyjne nie mają pierwszeństwa przed ostatecznym tekstem oryginalnym. Opcjonalny podpis lub manifest może stanowić dowód techniczny, jednak nie stwierdza uprawnienia prawnego ani ważności zezwolenia.
