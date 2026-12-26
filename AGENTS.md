@@ -10,9 +10,11 @@
 - Least privilege CI, pinned reviewed actions before stable release, SBOM, checksums, signed artifacts, regression test coverage and deterministic output.
 - Verify Windows, Linux, macOS, accessibility, mobile, localization, security, license interoperability and measured performance before stable release.
 - Every module must have tests and real acceptance evidence. Clearly mark unimplemented capabilities.
-- Feature freeze at v0.9.0; prioritize completing existing functions, security and stability; no new feature scope before v1.0.0.
+- Mandatory Strict Feature Freeze is active now; prioritize completing existing functions, security and stability; no new feature scope before v1.0.0.
 - Keep branding/DOMAIN-STRATEGY.md and docs/en/MASTER-SPECIFICATION.md as permanent product criteria. Domain selection, ownership, trademark checks and actual acquisition are distinct; never advertise unowned domains.
 - Use independently measurable product capabilities rather than claiming legal superiority. Never present draft MITCRL as enforceable.
 - Permanent identity: MITCRL is the public license acronym and official website identity; CODEREIGN is the repository/tooling name. Preserve legacy CRL profile IDs and immutable issued materials. Keep original terms, purpose-based consent and the root MIT tooling grant intact.
 
 - Official public domain: mitcrl.com only. MITCRL is not represented as a registered trademark; owner reports no other identical registered mark. Do not claim independent trademark clearance, DNS control or deployment without evidence.
+
+- License-first universal distribution: plain text, portable policy and notices, universal ZIP and complete static website ZIP. No OS-specific executable release assets unless explicitly requested; keep CLI optional and verify it through cross-platform CI.

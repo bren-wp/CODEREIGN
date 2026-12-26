@@ -47,3 +47,9 @@ Initial draft foundation and detailed strategy: policy schema, validator, inspec
 - Added full informational French and Italian translations alongside Croatian, German and Spanish.
 - Added original license-first reference portal with exact full-text reader, archived drafts, clause guide, compatibility comparison, adoption checklist, FAQ, verification guide, project evidence and site information pages.
 - Added local personalized project review notice export and SHA-256 regression tests; never modifies canonical draft bytes.
+
+## 0.2.7-dev — universal license-first candidate
+- One browser-generated project review ZIP; default NoAI, optional advanced settings, exact canonical bytes and SHA-256-bound notice.
+- Portable release assets: universal license ZIP (26 language guides, available full translations, schemas), full static website ZIP, plain-text draft and checksums. No OS-specific executable archives; existing releases unchanged.
+- Windows, Linux and macOS remain CI verification targets for optional CLI and portable packages, not licensing restrictions.
+- Strict feature freeze active; legal, domain, browser/device and stable-release gates remain open.

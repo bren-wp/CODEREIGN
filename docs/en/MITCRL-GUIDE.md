@@ -10,6 +10,7 @@ Read the exact version, compare existing licenses and obtain all necessary permi
 Official owner-selected domain: https://mitcrl.com. MITCRL is not presented as a registered trademark; the owner reports no other identical registered mark. Independent clearance and live hosting/DNS verification remain pending. The website is standalone local HTML/CSS/JS and mirrors canonical draft bytes, no external scripts or tracking. See [website deployment](WEBSITE-DEPLOYMENT.md).
 
 ## Project declaration workflow (draft 4)
+Use the [universal no-installation workflow](UNIVERSAL-USE.md): download one project review ZIP using the browser, with all AI purposes prohibited by default. Separate downloads and optional CLI verification remain available.
 1. Review the versioned MITCRL text, ownership and existing rights.
 2. Select all-AI prohibition or configure each purpose in the offline website; export the declaration as MITCRL-POLICY.json. Export the separate review notice with its exact SHA-256; it is not an operative grant. Do not overwrite an existing license or policy without reviewing it.
 3. Validate with `codereign check-policy LicenseRef-MITCRL-NoAI-1.0-draft-4 MITCRL-POLICY.json` or use the configurable profile identifier.

@@ -54,3 +54,7 @@ Current scope: all 30 chapters and 12 modules, no substitutions. This matrix rec
 
 ## Release gates
 Mandatory Strict Feature Freeze; Single Pull Request Policy; Zero Fake Functionality; Permanent Original MITCRL Branding; Strictly Increasing Release Versions; Verified License Adoption; Verified Stable Production Release. No automated merge. All claims must be supported by evidence; pending work remains open.
+
+### Universal distribution acceptance (v0.2.7-dev)
+- Universal package and website ZIP, plain-text draft and checksums replace OS-specific release binaries. Optional CLI build remains in three-platform CI.
+- Browser ZIP integrity, exact canonical text and policy bindings, deterministic archives and no executable entries are regression checked. Real Android/iOS/browser and live deployment acceptance is pending. All 30 chapters and 12 modules remain mandatory.

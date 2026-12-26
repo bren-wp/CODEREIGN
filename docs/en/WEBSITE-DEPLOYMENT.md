@@ -3,10 +3,11 @@
 The official domain selected by the owner is **https://mitcrl.com**. The domain is configured into the static source; DNS control, registration and live availability are not independently verified. MITCRL is not a registered trademark of the project and a clearance claim is not made.
 
 ## Package
+The website ZIP is universal: shared hosting, static hosts, CDN deployments and local browsers use the same files. No OS-specific installer. See [universal use](UNIVERSAL-USE.md).
 The cross-platform development release workflow packages the validated static `website/` tree as a ZIP with SHA-256 checksums. Extract its contents to the document root of the owner-approved host, preserving relative paths. No backend, database, external scripts or credentials are required.
 
 Included:
-- English/Croatian local policy and personalized review-notice generator
+- English/Croatian one-click project review ZIP generator with optional advanced settings and individual text/JSON downloads
 - Dedicated full-text reader, version archive, clause guide, comparison, adoption, FAQ, verification, project evidence, contact, privacy and terms pages
 - Canonical English license consultation draft
 - Exact repository project draft policy (not an operative grant)

@@ -18,15 +18,16 @@ MITCRL je neovisni prijedlog licence za redovni razvoj, uz precizne uvjete upora
 
 [Cjeloviti hrvatski informativni prijevod](docs/licenses/hr-full-draft.md) · [Točan engleski nacrt](LICENSE-MITCRL) · [Politika projekta](MITCRL-POLICY.json) · [Obavijest o pravima](RIGHTS-NOTICE.md) · [Web stranica](website/index.html) · [26 jezika](docs/licenses/README.md).
 
-## ⚙️ Početak
+## ⚙️ Jednostavno korištenje bez instalacije
 
-```sh
-go run ./cmd/codereign profiles
-go run ./cmd/codereign check-policy LicenseRef-MITCRL-NoAI-1.0-draft-4 MITCRL-POLICY.json
-go test ./...
-```
+MITCRL je tekstualna licenca neovisna o platformi: web, Android, iOS, Windows, macOS, Linux, ChromeOS, poslužitelji, biblioteke, dodaci i drugi projekti.
 
-Za vlastiti projekt otvorite `website/index.html`, unesite projekt i nositelja prava, odaberite svrhe i izvezite politiku. Prije primjene finalne licence obvezno provjerite autorstvo, ranije dozvole, ovisnosti i zakonske iznimke; ne brišite postojeće obavijesti. Licenca ne sprječava tehnički pristup i ne može poništiti ranije valjana prava.
+1. Preuzmite [izvorni nacrt](LICENSE-MITCRL) ili raspakirajte website ZIP i otvorite `index.html`.
+2. Unesite projekt, nositelja prava i godinu. Sve AI svrhe zadano su zabranjene.
+3. Preuzmite jedan projektni ZIP s neizmijenjenim nacrtom, JSON politikom, SHA-256 obavijesti i uputama. Napredne dozvole su neobavezne.
+4. Prije primjene finalne licence provjerite autorstvo i postojeća prava. Ne zamjenjujte postojeću licencu nacrtom.
+
+[Izdanja](https://github.com/bren-wp/CODEREIGN/releases) od v0.2.7-dev predviđena su za univerzalni licencni ZIP, web ZIP, tekst licence i kontrolne zbrojeve, bez zasebnih aplikacija po operacijskim sustavima. CLI ostaje neobavezan iz izvornog koda. [Univerzalne upute](docs/en/UNIVERSAL-USE.md) · [Web hosting](docs/en/WEBSITE-DEPLOYMENT.md).
 
 <img src="branding/readme/rights-flow.svg" alt="Odabir politike, povezivanje, provjera i pravno prihvaćanje" width="100%">
 

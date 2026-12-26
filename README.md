@@ -42,20 +42,18 @@ MITCRL proposes a clear boundary between ordinary development and AI processing.
 
 Collection, retention and transfer inherit the relevant AI purpose under the proposed terms. The default website draft restricts every AI purpose. Prohibited purposes cannot be made permitted by a routine consent record. Unknown purposes do not establish permission. A license cannot technically prevent access or override mandatory statutory exceptions.
 
-## 🚀 Quick start
+## 🚀 Start without installing anything
 
-1. Read the [exact English license draft](LICENSE-MITCRL) and [repository rights notice](RIGHTS-NOTICE.md).
-2. Open `website/index.html` locally. Enter the project and rights holder, then choose the permissions and export `MITCRL-POLICY.json`.
-3. Check that the exported declaration matches the selected profile, before considering lawful adoption:
+MITCRL is platform-independent license text, not an operating-system application. It can accompany websites, Android/iOS apps, desktop applications, APIs, plugins, themes, libraries, servers and embedded software.
 
-```sh
-go run ./cmd/codereign profiles
-go run ./cmd/codereign check-policy LicenseRef-MITCRL-NoAI-1.0-draft-4 MITCRL-POLICY.json
-go run ./cmd/codereign verify-manifest examples/noai-manifest-0.2.0.json examples/noai-0.2.0.json examples/example-work.txt
-go test ./...
-```
+1. Read or download the [exact English license draft](LICENSE-MITCRL).
+2. Open the [web generator](website/index.html) from the extracted website package, enter project, rights holder and year. All seven AI purposes are prohibited by default; advanced settings are optional.
+3. Download one project review ZIP with the exact draft, JSON rights policy, SHA-256-bound notice and instructions. No CLI, installation, account or backend is required.
+4. Keep existing licenses and obtain appropriate legal approval before adopting finalized terms.
 
-For a policy allowing any AI purpose or requiring consent, use `LicenseRef-MITCRL-Configurable-1.0-draft-4`. The browser also exports a separate project review notice, binding the exact policy SHA-256 without rewriting the canonical draft. Go 1.22 is the declared minimum for the current tool module. Do not copy a draft over existing licenses. See [step-by-step project adoption](docs/en/MITCRL-GUIDE.md) and [CLI reference](docs/en/CLI-REFERENCE.md).
+**Release downloads:** [Development releases](https://github.com/bren-wp/CODEREIGN/releases) provide a universal license review ZIP, complete static website ZIP, plain text draft and checksums from v0.2.7-dev onward. Platform-specific application archives are no longer the primary distribution and are not published in the new release. Existing releases are preserved. See [universal use](docs/en/UNIVERSAL-USE.md) and [website deployment](docs/en/WEBSITE-DEPLOYMENT.md).
+
+The optional [Go CLI](docs/en/CLI-REFERENCE.md) remains available from source for developer verification, not required for using license files. No claim is made that every device/browser has been tested. The browser package requires a modern browser with SHA-256 support; separate text and JSON downloads remain available.
 
 <img src="branding/readme/rights-flow.svg" alt="Four stages: choose policy, bind bytes, verify evidence, review adoption" width="100%">
 
