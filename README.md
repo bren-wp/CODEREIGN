@@ -1,6 +1,6 @@
 # MIT + Creator Rights License (MITCRL)
 
-Development version **v0.2.18-dev** · English · Source-available development licenses.
+Development package **v0.2.19-dev** · English · Source-available development licenses.
 
 Publisher designation: Brendigo LTD (owner-selected; legal entity status and authority are not independently verified). Official business information: https://brendigo.com.
 
@@ -190,7 +190,7 @@ recipient may still use the independently available unrestricted grant.
 Single active pull request, strict feature freeze, monotonic versions,
 no automatic merge. Prior published bytes and valid grants remain intact.
 Each development package includes both texts, README, repository notices
-and a SHA-256 manifest. The texts in this candidate are development edition 0.2.18-dev, intended for express adoption but not independently reviewed.
+and a SHA-256 manifest. The license texts remain the byte-identical development edition 0.2.18-dev, intended for express adoption but not independently reviewed. The package version tracks documentation and verification changes independently from the immutable license edition.
 
 ### Stable release gates
 
@@ -207,7 +207,7 @@ text invalidates the corresponding earlier review until reconfirmed.
 | English-language review | Independent proofreading of both exact candidate texts and adoption instructions | OPEN |
 | Identity and publisher | Evidence of authority to publish, legal entity designation and name clearance; no assumed corporate registration | OPEN |
 | Security acceptance | Independent review of the workflow, pinned dependencies, integrity and secret checks, release procedure and remediation findings | OPEN |
-| Publication | Approved exact commit, unique increasing tag, both approved stable texts, verified archive and matching checksums, release page and downloaded bytes verified | OPEN |
+| Publication | Before publication: authorized exact candidate, unique increasing tag, approved stable texts and matching archive/checksums. After publication: verify the tag, release page and downloaded bytes before declaring stable acceptance. | OPEN |
 
 A template-completion test is not an actual legal grant; actual adoption requires authorization and communication with the identified work. A declaration by a
 repository maintainer alone is not independent review. An approving reviewer
@@ -215,9 +215,77 @@ must identify scope, date, exact digest/commit, findings, resolution of blockers
 and approval decision. Keep private personal or privileged documents out of
 public Git history; retain a verifiable reference and nonconfidential summary.
 
-No stable v1.0.0 publication is allowed until every gate is closed with evidence.
-CI intentionally produces development artifacts only; release publication is a
-separate authorized action, never an automatic merge.
+No stable v1.0.0 publication is allowed until the first six gates and
+the pre-publication requirements for the seventh gate are closed with
+evidence. The seventh gate is closed only after the actual published
+release and downloaded bytes are verified. No stable acceptance may
+be claimed before then. CI intentionally produces development artifacts
+only; release publication is a separate authorized action, never an
+automatic merge.
+
+### Evidence package and reviewer instructions
+
+The development CI artifact contains the universal ZIP, its SHA-256
+checksum, a candidate source manifest and a review request form.
+The source manifest binds the checked-out Git commit/tree to the
+hashes of all eight tracked files, including both exact license texts
+and the workflow, and to the packaged ZIP. The form records the same
+candidate identifiers. Neither generated item is a signature,
+attestation by counsel or independent security approval.
+
+Use the form to record one actual decision and independently verifiable
+evidence per gate. Counsel should assess both the complete NoAI and
+Selective AI texts, including effective adoption, scope of controlled
+rights, non-AI and selective AI permissions, mandatory exceptions,
+TDM reservation effectiveness, competition, prior grants, downstream
+notices, third-party responsibility, termination, remedies and
+cross-border limits. Review the compatibility matrix against specific
+licenses and actual component boundaries; document exceptions and
+blockers explicitly.
+
+The English reviewer should inspect the exact legal text and instructions.
+The identity check must establish publisher authority and name clearance.
+The security reviewer should inspect the pinned workflow actions,
+trigger permissions, Git checkout provenance, archive allowlist,
+negative tests, release permissions and the downloaded release asset.
+Preserve confidential evidence privately; a public summary may use a
+nonconfidential reference, date, reviewer role, findings and decision.
+Do not commit privileged advice, identity documents, keys or secrets.
+
+For genuine adoption, use two original works (or distinctly scoped
+original works under common ownership), one for each variant. Record
+rights-holder authority, contributor grants, earlier license history,
+the exact completed LICENSE including effective date, and where and
+when the complete terms were actually communicated. For publicly
+available online works, document actual deployed reservation signals
+and applicable site/service terms; if not under the holder's control,
+record the limitation. Verify the complete distributed text, its
+SHA-256 and the published notice. A fictional example, an unfilled
+template, a README statement or the root MIT grant is not evidence
+of MITCRL adoption.
+
+### Authorized stable publication
+
+1. Freeze a proposed v1.0.0 text for each variant. A change to version,
+   wording or adoption fields within the reviewed template creates a
+   different byte sequence; reviewers must confirm the exact stable
+   candidate, not merely the earlier development edition.
+2. Obtain and verify the first six gate decisions and candidate-bound
+   pre-publication authorization. Keep reviewers and approvals
+   independent where required. Resolve every blocker; do not treat a
+   passing CI run or a generic GitHub approval as legal sign-off.
+3. Build and verify the approved exact commit; use a new and unused
+   tag and release name. Confirm all required assets and SHA-256
+   checksums before publishing. Do not overwrite or reuse earlier tags.
+4. An authorized publisher creates the release separately, without
+   exposing write privileges to an unreviewed PR workflow.
+5. Download the published assets, verify SHA-256 against the approved
+   manifest, verify the release points at the authorized commit and
+   check that both license texts and instructions remain intact.
+   Where supported, enable immutable releases and verify them with
+   [GitHub's release verification tools](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity).
+   Do not claim a signed attestation or immutable release unless verified.
+   Record the publication evidence before declaring v1.0.0 stable.
 
 ### Required development chapters
 

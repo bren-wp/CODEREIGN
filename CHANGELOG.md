@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.19-dev
+
+- Preserve both exact 0.2.18-dev license texts for independent review.
+- Bind the technical review package to the actual Git commit and tree,
+  all tracked SHA-256 digests, and the universal ZIP checksum.
+- Include a generated review request with the seven stable gates, all
+  explicitly open until evidence is verified.
+- Clarify actual adoption evidence, pre-publication authorization and
+  post-publication verification; no stable release or external approval.
+
 ## 0.2.18-dev
 
 - Provide actual development license grants that take effect on authorized
