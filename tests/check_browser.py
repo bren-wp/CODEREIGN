@@ -75,7 +75,11 @@ def check_page(driver,site,url,download_dir,codes):
     project="Projekt Čć — <example>"
     holder="Example & Sons / صاحب الحقوق"
     year="2026"
-    for code in codes:
+    for index,code in enumerate(codes):
+        # Chromium limits bulk automatic downloads per document. Simulate independent visits.
+        if index and index%5==0:
+            driver.navigate(url)
+            wait_for(lambda:driver.js("return !document.querySelector('#fields').disabled"),"form reinitialization")
         driver.js("""const f=document.querySelector('#form');
           f.elements.licenseLanguage.value=arguments[0];
           f.elements.project.value=arguments[1];
@@ -91,7 +95,13 @@ def check_page(driver,site,url,download_dir,codes):
         expected=substitute(text.read_bytes(),project,holder,year)
         assert driver.js("return document.querySelector('#preview').textContent").encode()==expected
         f=download_dir/f"MITCRL-LICENSE-DRAFT-{code}.txt"
-        wait_for(lambda:f.is_file() and f.read_bytes()==expected,f"exact download {code}")
+        # A visible user-activated fallback also works if automatic download is throttled.
+        try:wait_for(lambda:f.is_file(),f"automatic download {code}",seconds=5)
+        except AssertionError:
+            driver.click("#download-retry")
+            wait_for(lambda:f.is_file(),f"manual download {code}")
+        wait_for(lambda:f.read_bytes()==expected,f"exact download {code}")
+        assert driver.js("return !document.querySelector('#download-retry').hidden")
         # Simulated adoption: the only added artifact in a clean project is LICENSE.
         with tempfile.TemporaryDirectory() as project_dir:
             target=Path(project_dir)/"LICENSE"
@@ -103,7 +113,7 @@ def check_page(driver,site,url,download_dir,codes):
     driver.js("""const f=document.querySelector('#form');f.elements.project.value='[rights holder]';
        f.dispatchEvent(new Event('input',{bubbles:true}));""")
     driver.click("#form button[type=submit]")
-    assert driver.js("return document.querySelector('#preview').hidden")
+    assert driver.js("return document.querySelector('#preview').hidden && document.querySelector('#download-retry').hidden")
     assert driver.js("return document.querySelector('#status').textContent")=="Check the project, holder and year."
     assert not list(download_dir.iterdir())
     # No external network request by the website, including during downloads.

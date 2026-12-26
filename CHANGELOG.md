@@ -91,3 +91,5 @@ Initial draft foundation and detailed strategy: policy schema, validator, inspec
 - Required real Chromium acceptance on the extracted website package for all 26 languages, offline and over local HTTP.
 - Added exact simulated single-file adoption and fail-closed checks for a missing script or disabled JavaScript, mobile layout and network requests.
 - Clarified evidence needed for independent legal, language, deployment and adoption review. No legal text was changed and no final approval is claimed.
+
+- CI #35 exposed a repeated-download failure after ten downloads in one browser document. Retest in independent visits and retain a visible user-activated download link while the preview is current; it is cleared when inputs change.

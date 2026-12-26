@@ -31,3 +31,5 @@ Owner clarified no standalone OS jobs, programs or JSON in public license use. P
 v0.2.12-dev: active scope reduced to text, static website and maintenance checks. 26 language texts remain unapproved. No independent rights, hosting or security certification is asserted.
 
 2026-12-26: v0.2.12-dev CI #34 succeeded; prerelease log confirmed https://github.com/bren-wp/CODEREIGN/releases/tag/v0.2.12-dev and three checksums. v0.2.13-dev requires a real Chromium/ChromeDriver test; missing driver prevents local execution. Official site and registry RDAP unavailable via web lookup. New latest-head CI and release evidence required.
+
+CI #35: Chromium 158 started; exact download timed out at language sk (11th consecutive download), prerelease skipped. Retry candidate adds an explicit download link and independent visits; full browser acceptance remains required.
