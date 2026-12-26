@@ -7,13 +7,21 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "website"
 
 def website_files():
+    allowed={"CNAME","index.html","style.css","favicon.svg","robots.txt","sitemap.xml","license-generator.js","mitcrl-noai-standalone-draft.txt","languages/index.html","license.html","adoption.html","faq.html","privacy.html","terms.html","contact.html","standalone-data.js",*(f"standalone-data-{i}.js" for i in range(1,6))}
+    allowed.update("standalone/"+line.split("\t")[0]+".txt" for line in (ROOT/"docs/licenses/languages.tsv").read_text(encoding="utf-8").splitlines() if not line.startswith("en\t"))
+    found=set()
     for path in sorted(SITE.rglob("*")):
         if path.is_symlink():
             raise ValueError(f"symlink not allowed: {path}")
         if path.is_file():
             if any(part.startswith(".") for part in path.relative_to(SITE).parts):
                 raise ValueError(f"hidden path not allowed: {path}")
+            relative=path.relative_to(SITE).as_posix()
+            if relative not in allowed or path.stat().st_size>128*1024:
+                raise ValueError(f"Unexpected public file: {relative}")
+            found.add(relative)
             yield path
+    if found!=allowed:raise ValueError(f"Missing files: {allowed-found}")
 
 def package(destination: Path):
     destination = destination.resolve()

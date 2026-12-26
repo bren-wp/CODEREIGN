@@ -1,0 +1,45 @@
+MIT + Creator Rights License (MITCRL) — Bağımsız NoAI
+Sürüm 1.0 — CONSULTATION DRAFT 1 (istişare taslağı)
+Önerilen tanımlayıcı: LicenseRef-MITCRL-Standalone-NoAI-1.0-draft-1
+Proje: MITCRL — https://mitcrl.com
+Yayıncı unvanı: Brendigo LTD (sahibin beyanı; hukuki statü doğrulanmamıştır)
+
+ÖNEMLİ: Bu, yürürlükte olmayan bir istişare önerisinin bilgilendirme amaçlı çevirisidir; hak vermez. Mevcut LICENSE dosyasını bu taslakla değiştirmeyin. Bu koşullar, hukuki inceleme ve yetkili hak sahibinin açık kabulünden sonraki nihai sürüm için önerilmektedir. Bağımsız hak izninin ön şartı olarak politika dosyası, yazılım veya harici hizmet önerilmemektedir.
+
+Copyright (c) [year] [rights holder]
+Kapsanan Eser: [project or precisely identified material]
+
+1. Kapsam
+Eser, yetkili hak sahibinin nihai lisansı açıkça uyguladığı, yukarıda belirtilen materyaldir; üçüncü taraf materyalleri, bağımsız yaratılmış materyaller ve hak sahibinin kontrol etmediği haklar hariçtir. Alıcı, Eseri alan kişi veya kuruluştur. Aşağıdaki izin yalnızca hak sahibinin hukuken lisanslayabileceği haklara ilişkindir.
+
+2. Olağan haklar
+Lisans koşullarına tabi olarak hak sahibi, kendi telif hakkı kapsamında Alıcılara Eseri ve uyarlamaları olağan, yapay zekâ (YZ) dışı amaçlarla kullanma, çoğaltma, değiştirme, birleştirme, yayımlama, dağıtma ve kopyalarını satma konusunda dünya çapında, münhasır olmayan, telif ücreti gerektirmeyen izin verir. İzin, 3. bölümde tanımlanan YZ faaliyetlerini yetkilendirmez. Patent, marka veya ilgisiz haklar zımnen verilmez.
+
+3. YZ faaliyetlerinin açıkça hariç tutulması
+Alıcı, bu lisans kapsamında Eser üzerindeki hakları herhangi bir YZ faaliyeti için KULLANMAMALIDIR. YZ faaliyeti, Eserin bir yapay zekâ veya makine öğrenimi sistemiyle bağlantılı olarak aşağıdaki amaçlardan herhangi biri için kullanılmasıdır:
+(a) çıkarım, istem veya bağlam alımı, YZ yardımı veya üretimi;
+(b) model uyarlaması dahil eğitim veya ince ayar;
+(c) eğitim veya değerlendirme veri kümelerinin oluşturulması, hazırlanması veya zenginleştirilmesi;
+(d) YZ için gömme, indeksleme veya bilgi getirme, bilgi getirme destekli üretim dahil;
+(e) YZ sistemlerinin test edilmesi, değerlendirilmesi veya kıyaslanması;
+(f) model damıtma veya öğrenilmiş yeteneklerin başka yollarla aktarılması;
+(g) söz konusu amaçlardan herhangi biri için Eserin toplanması, otomatik kazınması, kopyalanması, ön işlenmesi, belirteçlere ayrılması, depolanması, saklanması, açıklanması veya aktarılması.
+
+Hariç tutma, model sağlayıcısı, işletmeci veya aracı kim olursa olsun yerel, uzak, doğrudan, dolaylı, kendi sunucusunda barındırılan, ticari ve ticari olmayan YZ kullanımına uygulanır. Alıcı, Eseri hariç tutulan bir YZ amacı için başka bir tarafa veremez veya faaliyeti yeniden adlandırarak ya da bölerek koşulu kasten dolanamaz. Olağan YZ dışı derleme, çalıştırma, biçimlendirme ve arama yalnızca otomatik oldukları için hariç tutulmaz.
+
+Hak sahibinin hariç tutulan YZ faaliyetleri için kontrol ettiği tüm haklar açıkça saklıdır; uygulanan hukukun izin verdiği durumlarda metin ve veri madenciliği de buna dahildir. Kamuya açık olma, sessizlik, depoya erişim, robot talimatı, teknik olanak veya makinece okunabilir beyan tek başına izin vermez. Yetkili bir hak sahibinin ayrı açık izni veya uygulanabilir yasal istisna, aksi halde saklı bir eylemi bağımsız olarak yetkilendirebilir.
+
+4. Bildirimler ve dağıtım
+Eseri, önemli bölümlerini veya uyarlamalarını dağıtan Alıcılar, geçerli telif bildirimini, nihai lisans metninin tamamını ve sürümünü korumalı, sonraki alıcıların yanıltılmaması gerektiğinde değişiklikleri belirtmelidir. Korunan materyal üzerinde aldıklarının ötesinde hak veremezler. Bağımsız eserler ve üçüncü taraf bileşenleri kendi koşullarını korur; ilgisiz özel kaynak kodunun açıklanması gerekmez. İsteğe bağlı makinece okunabilir bildirim lisansı yansıtabilir, ancak koşullarını zayıflatamaz.
+
+5. Mevcut haklar ve hukuk
+Lisans, emredici hukukun izin verdiği davranışı kısıtlamaz ve uygulanabilir bilimsel araştırma istisnaları dahil vazgeçilemeyen istisnaları bertaraf etmez. Önceden geçerli izinler ve bağımsız haklar etkilenmez. Yeni lisansın yayımlanması önceki sözleşmeleri, katkı sahiplerinin izinlerini veya üçüncü taraf lisanslarını değiştirmez. Hak sahipleri lisanslamayı önerdikleri hakları kontrol ettiklerinden emin olmalıdır.
+
+6. İhlal ve giderim
+Koşulların esaslı ihlali, uygulanabilir hukukun belirlediği ölçüde önerilen iznin dışındadır. Hak sahibi, giderilebilir ihlalin araştırılması ve giderilmesi için somut bildirim ve makul fırsat sağlamalıdır. Bildirim, giderim, sona erme ve yeniden yürürlüğe koymaya ilişkin hükümler nihai hukuki inceleme gerektirir. Otomatik tespitler veya iddialar tek başına hak ihlalini kanıtlamaz. Emredici giderimler ve hukuka uygun kazanılmış haklar etkilenmez.
+
+7. Garanti ve sorumluluk
+Emredici hukuk saklı kalmak üzere Eser, uygunluk, doğruluk, erişilebilirlik veya hak ihlali bulunmamasına ilişkin güvence olmadan sağlanır. Nihai sorumluluk sınırlaması, uygulanacak hukuk, yetkili merci ve ayrılabilirlik hükümleri kabul öncesinde hukuki inceleme gerektirir. Bağlılık, destek veya sertifikalandırma ima edilmez.
+
+8. Sürüm ve yorum
+Bu bağımsız istişare sürümü yayımlandıktan sonra değişmez. Revizyonlar yeni sürüm ve hak sahibinin ayrı kabulünü gerektirir. Bilgilendirici çeviriler nihai özgün metnin yerine geçmez. İsteğe bağlı imza veya manifest teknik delil oluşturabilir, fakat hukuki yetki veya iznin geçerliliğini oluşturmaz.

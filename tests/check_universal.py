@@ -20,13 +20,18 @@ with tempfile.TemporaryDirectory() as d:
         assert set(z.namelist())==set(m.entries())
         assert all(z.read(n)==v for n,v in m.entries().items())
         assert not any(n.lower().endswith((".json",".exe",".app",".apk",".dmg",".so",".dll")) for n in z.namelist())
+        assert len([n for n in z.namelist() if n.startswith("translations/") and n.endswith(".txt")])==25
+        assert not any(n.endswith(".js") for n in z.namelist())
         for p in (root/"licenses/translations/standalone-1.0-draft-1").glob("*.txt"):
             assert z.read("translations/"+p.name)==p.read_bytes()
         assert "LEGAL-REVIEW-CHECKLIST.md" in z.namelist()
-        assert len([n for n in z.namelist() if n.startswith("archive/languages/") and n.endswith(".md") and n not in ("archive/languages/README.md","archive/languages/TRANSLATION-REVIEW.md") and not n.endswith("-full-draft.md")])==26
+        assert z.read("review-candidate/draft-2-en.txt")==(root/"licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-2.txt").read_bytes()
+        assert z.read("review-candidate/draft-2-hr.txt")==(root/"licenses/translations/standalone-1.0-draft-2/hr.txt").read_bytes()
+        for doc in ("README.md","LEGAL-REVIEW-CHECKLIST.md"):
+            assert b"review-candidate/draft-2-en.txt" in z.read(doc)
     try:m.package(first)
     except FileExistsError:pass
     else:raise AssertionError("overwrote archive")
     assert m.entries()["MITCRL-LICENSE-DRAFT.txt"]==(root/"website/mitcrl-noai-standalone-draft.txt").read_bytes()
     subprocess.run(["node","tests/check_text_generator.js"],cwd=root,check=True)
-print("PASS universal text-only license package, archival guides, deterministic ZIP and one-file generator")
+print("PASS universal text-only license package, deterministic ZIP and one-file generator")

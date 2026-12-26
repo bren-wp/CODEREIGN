@@ -1,0 +1,45 @@
+MIT + Creator Rights License (MITCRL) — NoAI autonomă
+Versiunea 1.0 — CONSULTATION DRAFT 1 (proiect pentru consultare)
+Identificator propus: LicenseRef-MITCRL-Standalone-NoAI-1.0-draft-1
+Proiect: MITCRL — https://mitcrl.com
+Denumirea editorului: Brendigo LTD (furnizată de titular; statut juridic neverificat)
+
+IMPORTANT: Aceasta este o traducere informativă a unei propuneri fără efect juridic, nu o acordare de drepturi. Nu înlocuiți o licență existentă cu acest proiect. Condițiile sunt propuse pentru versiunea finală, după verificare juridică și adoptare expresă de către un titular autorizat. Niciun fișier de politici, program sau serviciu extern nu este propus ca premisă a licenței autonome.
+
+Copyright (c) [year] [rights holder]
+Opera acoperită: [project or precisely identified material]
+
+1. Domeniul de aplicare
+Opera este materialul identificat mai sus căruia titularul autorizat îi aplică expres licența finală, cu excluderea materialului terților, a materialului creat independent și a drepturilor pe care titularul nu le controlează. Destinatarul este persoana fizică sau juridică ce primește Opera. Acordarea de mai jos privește numai drepturile pe care titularul le poate licenția legal.
+
+2. Drepturi obișnuite
+Sub rezerva condițiilor licenței, titularul acordă Destinatarilor permisiunea mondială, neexclusivă, fără redevențe, în temeiul dreptului său de autor, de a utiliza, reproduce, modifica, combina, publica, distribui și vinde copii ale Operei și adaptări pentru scopuri obișnuite fără IA. Acordarea nu autorizează activitățile IA definite la secțiunea 3. Nu se acordă implicit drepturi de brevet, marcă sau alte drepturi fără legătură.
+
+3. Excluderea expresă a activităților IA
+Destinatarul NU TREBUIE să exercite drepturile asupra Operei în temeiul licenței pentru nicio activitate IA. Activitatea IA înseamnă utilizarea Operei în legătură cu un sistem de inteligență artificială sau învățare automată în oricare dintre următoarele scopuri:
+(a) inferență, introducerea de prompturi sau context, asistență ori generare IA;
+(b) antrenare sau ajustare fină, inclusiv adaptarea modelului;
+(c) alcătuirea, pregătirea sau îmbogățirea seturilor de date de antrenare ori evaluare;
+(d) reprezentare vectorială, indexare sau regăsire pentru IA, inclusiv generare augmentată prin regăsire;
+(e) testarea, evaluarea sau compararea performanței sistemelor IA;
+(f) distilarea modelului sau alt transfer al capacităților învățate;
+(g) colectarea, extragerea automată, copierea, preprocesarea, tokenizarea, stocarea, păstrarea, divulgarea sau transferul Operei în oricare dintre aceste scopuri.
+
+Excluderea privește utilizarea IA locală, la distanță, directă, indirectă, găzduită de utilizator, comercială și necomercială, indiferent de furnizor, operator ori intermediar. Destinatarul nu trebuie să furnizeze Opera unei alte părți pentru un scop IA exclus sau să eludeze intenționat condiția prin redenumirea ori fragmentarea activității. Compilarea, executarea, formatarea și căutarea obișnuite fără IA nu sunt excluse doar fiindcă sunt automatizate.
+
+Toate drepturile controlate de titular pentru activitățile IA excluse sunt rezervate expres, inclusiv extragerea de texte și date acolo unde legea permite rezervarea. Disponibilitatea publică, tăcerea, accesul la depozit, o directivă pentru roboți, posibilitatea tehnică sau o declarație lizibilă automat nu conferă singure permisiune. O permisiune expresă separată a unui titular autorizat sau o excepție legală aplicabilă poate autoriza independent un act rezervat.
+
+4. Mențiuni și distribuție
+Destinatarii care distribuie Opera, părți substanțiale ori adaptări trebuie să păstreze mențiunea aplicabilă privind dreptul de autor, textul integral finalizat și versiunea licenței și să indice modificările când este necesar pentru a nu induce în eroare destinatarii ulteriori. Ei nu pot acorda drepturi asupra materialului protejat dincolo de cele primite. Operele independente și componentele terților își păstrează condițiile; nu trebuie dezvăluit codul sursă privat fără legătură. O mențiune opțională lizibilă automat poate reflecta licența, dar nu îi poate slăbi condițiile.
+
+5. Drepturi existente și lege
+Licența nu restrânge conduita permisă de norme imperative și nu exclude excepții la care nu se poate renunța, inclusiv excepțiile aplicabile cercetării științifice. Acordările anterioare valabile și drepturile independente rămân neafectate. Publicarea unei noi licențe nu modifică acorduri anterioare, drepturi acordate de contributori sau licențe ale terților. Titularii trebuie să se asigure că controlează drepturile pe care propun să le licențieze.
+
+6. Încălcare și remedii
+O încălcare substanțială a condițiilor se află în afara acordării propuse în măsura stabilită de legea aplicabilă. Titularul ar trebui să ofere o notificare specifică și o ocazie rezonabilă de investigare și remediere a unei încălcări remediabile. Dispozițiile privind notificarea, remedierea, încetarea și restabilirea necesită verificare juridică finală. Constatările automate sau acuzațiile singure nu stabilesc încălcarea drepturilor. Remediile obligatorii și drepturile dobândite legal rămân neafectate.
+
+7. Garanții și răspundere
+Sub rezerva legii imperative, Opera este furnizată fără asigurări privind adecvarea, acuratețea, disponibilitatea ori neîncălcarea drepturilor. Limitarea finală a răspunderii, legea aplicabilă, instanța competentă și separabilitatea dispozițiilor necesită verificare juridică înaintea adoptării. Nu se implică afiliere, aprobare sau certificare.
+
+8. Versiune și interpretare
+Această versiune autonomă de consultare rămâne neschimbată după publicare. Revizuirile necesită o versiune nouă și adoptarea separată de către titular. Traducerile informative nu prevalează asupra textului original finalizat. O semnătură sau un manifest opțional poate stabili dovezi tehnice, dar nu autoritatea juridică sau valabilitatea acordării.

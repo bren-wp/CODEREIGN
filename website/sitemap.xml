@@ -1,13 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://mitcrl.com/about.html</loc>
-  </url>
-  <url>
     <loc>https://mitcrl.com/adoption.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/compare.html</loc>
   </url>
   <url>
     <loc>https://mitcrl.com/contact.html</loc>
@@ -16,109 +10,10 @@
     <loc>https://mitcrl.com/faq.html</loc>
   </url>
   <url>
-    <loc>https://mitcrl.com/guide.html</loc>
-  </url>
-  <url>
     <loc>https://mitcrl.com/</loc>
   </url>
   <url>
-    <loc>https://mitcrl.com/languages/ar.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/bg.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/cs.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/da.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/de-full-draft.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/de.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/el.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/en.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/es-full-draft.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/es.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/fi.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/fr-full-draft.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/fr.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/hi.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/hr-full-draft.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/hr.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/hu.html</loc>
-  </url>
-  <url>
     <loc>https://mitcrl.com/languages/index.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/it-full-draft.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/it.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/ja.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/ko.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/nl.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/pl.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/pt-full-draft.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/pt.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/ro.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/sk.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/sl.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/sv.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/tr.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/uk.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/zh-Hans.html</loc>
   </url>
   <url>
     <loc>https://mitcrl.com/license.html</loc>
@@ -127,12 +22,6 @@
     <loc>https://mitcrl.com/privacy.html</loc>
   </url>
   <url>
-    <loc>https://mitcrl.com/projects.html</loc>
-  </url>
-  <url>
     <loc>https://mitcrl.com/terms.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/verify.html</loc>
   </url>
 </urlset>

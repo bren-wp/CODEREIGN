@@ -73,3 +73,29 @@ Initial draft foundation and detailed strategy: policy schema, validator, inspec
 - Exact source/translation byte checks, eight clauses and seven AI subclauses, safe placeholder substitution and control/bidirectional character rejection.
 - Removed obsolete legacy browser generator, duplicate policy mirror and associated tests; historical releases untouched. Public ZIP remains text-only with no executable or JSON requirement.
 - Documentation, legal review gates, adoption, roadmap and deployment updated. Independent review, 14 remaining translations and live deployment remain open.
+
+## v0.2.11-dev
+- Added the 14 remaining standalone informational translations; all 26 language texts now available for review.
+- Hardened localized template handling and placeholder substitution; grouped offline data scripts, Arabic preview direction.
+- Updated documentation and acceptance records. Independent native-language and legal review, domain/mark clearance, deployment, actual adoption and stable release remain pending.
+
+## v0.2.12-dev
+
+- Removed superseded application code, policy files, examples, old guides and obsolete public pages. Historical releases and immutable license texts remain preserved.
+- Retained 26 complete informational language texts and the single-file generator. Simplified documentation, privacy and adoption guidance.
+- Hardened form initialization, local resource policy, package allowlists, malicious input tests and release permissions.
+- Independent legal, linguistic, hosting, trademark and security review remains pending.
+
+## v0.2.13-dev
+
+- Required real Chromium acceptance on the extracted website package for all 26 languages, offline and over local HTTP.
+- Added exact simulated single-file adoption and fail-closed checks for a missing script or disabled JavaScript, mobile layout and network requests.
+- Clarified evidence needed for independent legal, language, deployment and adoption review. No legal text was changed and no final approval is claimed.
+
+- CI #35 exposed a repeated-download failure after ten downloads in one browser document. Retest in independent visits and retain a visible user-activated download link while the preview is current; it is cleared when inputs change.
+
+## v0.2.14-dev
+
+- Separate English and Croatian draft-2 review texts propose fully written termination, reinstatement, warranty, liability, governing-law and severability clauses. Draft 1 and all 26 language versions remain unchanged and continue to be the website generator text.
+- Clarified Croatian online text/data-mining reservation requirements and applicable-law review. Draft 2 requires independent legal approval and 24 further revised translations.
+- Exact candidate hashes and review-only package checks. No authorized adoption, domain deployment, trademark clearance or stable license is asserted.

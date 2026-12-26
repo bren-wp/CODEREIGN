@@ -25,3 +25,15 @@ Current documentation candidate: 26 localized explanatory guides and offline pag
 Owner clarified no standalone OS jobs, programs or JSON in public license use. Public text generator and ZIP acceptance pass; current standalone English text and prior-draft translations must not be conflated.
 
 2026-12-26: v0.2.9 universal CI #30 and release publication succeeded; release log confirmed https://github.com/bren-wp/CODEREIGN/releases/tag/v0.2.9-dev and all three file checksums. v0.2.10 local standalone language, direct text generator and archive checks pass. Live mitcrl.com access was not confirmed by the web lookup. No legal approval or real adoption claim.
+
+2026-12-26: v0.2.10-dev CI #31 validation and prerelease jobs succeeded; release log confirmed https://github.com/bren-wp/CODEREIGN/releases/tag/v0.2.10-dev and three SHA-256 checks. v0.2.11-dev adds 14 translations, 26/26 structural coverage, multipart offline script regression and single-file generator validation. New latest-head CI required. Domain and registry RDAP unavailable via web lookup; no clearance or deployment claim.
+
+v0.2.12-dev: active scope reduced to text, static website and maintenance checks. 26 language texts remain unapproved. No independent rights, hosting or security certification is asserted.
+
+2026-12-26: v0.2.12-dev CI #34 succeeded; prerelease log confirmed https://github.com/bren-wp/CODEREIGN/releases/tag/v0.2.12-dev and three checksums. v0.2.13-dev requires a real Chromium/ChromeDriver test; missing driver prevents local execution. Official site and registry RDAP unavailable via web lookup. New latest-head CI and release evidence required.
+
+CI #35: Chromium 158 started; exact download timed out at language sk (11th consecutive download), prerelease skipped. Retry candidate adds an explicit download link and independent visits; full browser acceptance remains required.
+
+CI #36: all 26 offline downloads reached the final network log check, which rejected an internal chrome://resources CSS URL. No external HTTP(S) request was reported by that failure. Browser-internal schemes are distinguished from external network requests; full rerun required.
+
+2026-12-26: v0.2.13-dev CI #37 succeeded, including Chromium 158, 26 exact offline + 26 exact HTTP downloads, mobile and fail-closed checks; release log confirmed https://github.com/bren-wp/CODEREIGN/releases/tag/v0.2.13-dev and all three hashes. v0.2.14-dev adds separate review-only English/Croatian draft 2 and clarified online-rights guidance. All 26 draft-1 texts preserved. New CI needed. No independent review or real adoption evidence.
