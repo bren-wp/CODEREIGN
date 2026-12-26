@@ -1,84 +1,98 @@
 name: MITCRL license validation
 on:
-  push:
-    branches-ignore: ['development/mitcrl-v0.2.6']
   pull_request:
-concurrency:
-  group: mitcrl-validation-${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  push:
 permissions:
   contents: read
+concurrency:
+  group: mitcrl-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
-  test:
-    name: Universal license, documentation and website
-    timeout-minutes: 15
+  verify:
     runs-on: ubuntu-24.04
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           persist-credentials: false
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
-      - run: python3 tests/check_publication.py
-      - run: python3 tests/check_documentation.py
-      - run: python3 tests/check_website.py
-      - run: python3 tests/check_standalone_translations.py
-      - run: node tests/check_text_generator.js
-      - run: python3 tests/check_universal.py
-      - run: python3 tests/check_security.py
-      - name: Real browser acceptance (no skipped test)
-        run: python3 tests/check_browser.py
-      - name: Package development candidate
-        if: github.event_name == 'pull_request' && github.event.pull_request.number == 4 && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'development/mitcrl-v0.2.6' && github.event.pull_request.base.ref == 'main'
-        shell: bash
+      - name: Validate texts and universal archive
         run: |
-          set -euo pipefail
-          mkdir release-assets
-          python3 scripts/package_license.py release-assets/mitcrl-license-v0.2.14-dev.zip
-          python3 scripts/package_website.py release-assets/mitcrl-website-v0.2.14-dev.zip
-          cp licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-1.txt release-assets/MITCRL-LICENSE-DRAFT.txt
-          (cd release-assets && sha256sum MITCRL-LICENSE-DRAFT.txt mitcrl-license-v0.2.14-dev.zip mitcrl-website-v0.2.14-dev.zip > SHA256SUMS.txt && sha256sum -c SHA256SUMS.txt)
+          set -eu
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib, re, subprocess, zipfile, stat
+          
+          root = Path.cwd()
+          paths = ['AGENTS.md', 'CHANGELOG.md', 'LICENSE', 'README.md', 'SECURITY.md',
+                   '.github/workflows/ci.yml', 'licenses/MITCRL-NoAI/LICENSE',
+                   'licenses/MITCRL-Selective-AI/LICENSE']
+          assert sorted(subprocess.check_output(['git', 'ls-files', '-z']).decode().rstrip('\0').split('\0')) == sorted(paths), 'unexpected tracked files'
+          data = {}
+          for name in paths:
+              p = root / name
+              assert p.is_file() and not p.is_symlink() and p.stat().st_size < 65536
+              b = p.read_bytes()
+              text = b.decode('utf-8')
+              assert b.endswith(b'\n') and not b'\r' in b
+              assert not any(ord(c) < 32 and c not in '\n\t' for c in text)
+              assert not any(c in text for c in '\u202a\u202b\u202c\u202d\u202e\u2066\u2067\u2068\u2069')
+              assert not re.search(r'-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9]{30,}|AKIA[A-Z0-9]{16}', text)
+              data[name] = b
+          assert len(set(data.values())) == len(data), 'duplicate files'
+          assert subprocess.check_output(['git','hash-object','LICENSE'], text=True).strip() == '33fe488b005fac6017c80f6240bd21d5a8e6ee15'
+          licenses = paths[-2:]
+          for name in licenses:
+              text = data[name].decode()
+              assert re.findall(r'(?m)^([1-8])\. ', text) == list('12345678')
+              assert re.findall(r'(?m)^\(([a-g])\) ', text) == list('abcdefg')
+              for phrase in ('CONSULTATION DRAFT 4','non-operative consultation proposal','[year] [rights holder]',
+                             '[project or precisely identified material]','synthetic examples','fine-tuning',
+                             'prompt or context ingestion','retrieval-augmented','distillation','text and data',
+                             '30 calendar days','Previously valid grants','rights-management'):
+                  assert phrase in text, (name, phrase)
+              assert ('Excluded Providers:' in text) == ('Selective' in name)
+              assert 'LicenseRef-MITCRL-Standalone-' in text
+          assert 'for any AI activity' in data[licenses[0]].decode()
+          assert 'Ordinary non-AI use is permitted, including by an Excluded Provider' in data[licenses[1]].decode()
+          for path in licenses:
+              assert path in data['README.md'].decode()
+          # Simulate a single-file review copy (not legal adoption).
+          for name in licenses:
+              text = data[name].decode().replace('[year]', '2026').replace('[rights holder]', 'Example Author').replace('[project or precisely identified material]', 'Example Project')
+              if 'Selective' in name:
+                  text = text.replace('[exact legal entity names; optional service/model scope]', 'Example AI Ltd')
+              assert not re.search(r'\[(?:year|rights holder|project or precisely|exact legal entity)', text)
+              assert 'non-operative consultation proposal' in text
+          # Exact, deterministic universal archive; no execution or extracted paths.
+          output = root / 'release-assets'
+          output.mkdir(exist_ok=True)
+          entries = {p: data[p] for p in ['LICENSE', 'README.md', *licenses]}
+          manifest = ''.join(f'{hashlib.sha256(b).hexdigest()}  {p}\n' for p,b in entries.items()).encode()
+          entries['SHA256SUMS.txt'] = manifest
+          archive = output / 'MITCRL-v0.2.16-dev.zip'
+          with zipfile.ZipFile(archive, 'x', compression=zipfile.ZIP_DEFLATED) as z:
+              for name,b in sorted(entries.items()):
+                  info = zipfile.ZipInfo(name, (2026,1,1,0,0,0))
+                  info.create_system = 3
+                  info.external_attr = (stat.S_IFREG | 0o644) << 16
+                  info.compress_type = zipfile.ZIP_DEFLATED
+                  z.writestr(info, b)
+          with zipfile.ZipFile(archive) as z:
+              assert z.testzip() is None
+              assert sorted(z.namelist()) == sorted(entries)
+              for name,b in entries.items():
+                  assert z.read(name) == b and not name.startswith('/') and '..' not in Path(name).parts
+              for line in z.read('SHA256SUMS.txt').decode().splitlines():
+                  digest,name = line.split('  ',1)
+                  assert hashlib.sha256(z.read(name)).hexdigest() == digest
+          (output / 'SHA256SUMS.txt').write_text(f'{hashlib.sha256(archive.read_bytes()).hexdigest()}  {archive.name}\n')
+          print(f'Validated {len(paths)} tracked files, 2 templates, {len(entries)} ZIP members and SHA-256 integrity.')
+          PY
+          (cd release-assets && sha256sum -c SHA256SUMS.txt)
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
-        if: github.event_name == 'pull_request' && github.event.pull_request.number == 4 && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'development/mitcrl-v0.2.6' && github.event.pull_request.base.ref == 'main'
         with:
-          name: mitcrl-development-v0.2.14
+          name: MITCRL-v0.2.16-dev
           path: release-assets/
           if-no-files-found: error
-          retention-days: 7
-  prerelease:
-    if: github.event_name == 'pull_request' && github.event.pull_request.number == 4 && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'development/mitcrl-v0.2.6' && github.event.pull_request.base.ref == 'main'
-    needs: test
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    permissions:
-      contents: write
-      pull-requests: read
-    steps:
-      # No source checkout or execution of build scripts in the privileged job.
-      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
-        with:
-          name: mitcrl-development-v0.2.14
-          path: release-assets
-      - name: Verify and publish development prerelease
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
-          CANDIDATE_SHA: ${{ github.event.pull_request.head.sha }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          [[ "$CANDIDATE_SHA" =~ ^[0-9a-f]{40}$ ]]
-          cd release-assets
-          test "$(find . -mindepth 1 | wc -l)" -eq 4
-          for f in MITCRL-LICENSE-DRAFT.txt mitcrl-license-v0.2.14-dev.zip mitcrl-website-v0.2.14-dev.zip SHA256SUMS.txt; do
-            test -f "$f" && test ! -L "$f"
-          done
-          sha256sum MITCRL-LICENSE-DRAFT.txt mitcrl-license-v0.2.14-dev.zip mitcrl-website-v0.2.14-dev.zip | cmp - SHA256SUMS.txt
-          sha256sum -c SHA256SUMS.txt
-          head="$(gh api "repos/$GH_REPO/git/ref/heads/development/mitcrl-v0.2.6" --jq .object.sha)"
-          test "$head" = "$CANDIDATE_SHA"
-          pr="$(gh api "repos/$GH_REPO/pulls/4" --jq '[.state,.head.sha,.head.repo.full_name,.head.ref,.base.ref] | join(" ")')"
-          test "$pr" = "open $CANDIDATE_SHA $GH_REPO development/mitcrl-v0.2.6 main"
-          tags="$(gh api "repos/$GH_REPO/git/matching-refs/tags/v0.2.14-dev" --jq '.[].ref')"
-          test -z "$tags"
-          printf 'Development review material from commit %s. Not a legally approved or stable license.\n' "$CANDIDATE_SHA" > ../release-notes.txt
-          gh release create v0.2.14-dev MITCRL-LICENSE-DRAFT.txt mitcrl-license-v0.2.14-dev.zip mitcrl-website-v0.2.14-dev.zip SHA256SUMS.txt --target "$CANDIDATE_SHA" --prerelease --title "MITCRL v0.2.14-dev — standalone license" --notes-file ../release-notes.txt
+          retention-days: 30
