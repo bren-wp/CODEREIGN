@@ -1,33 +1,34 @@
 # MIT + Creator Rights License (MITCRL)
 
-Development version **v0.2.17-dev** · English · Source-available license proposals.
+Development version **v0.2.18-dev** · English · Source-available development licenses.
 
 Publisher designation: Brendigo LTD (owner-selected; legal entity status and authority are not independently verified). Official business information: https://brendigo.com.
 
-MITCRL is designed for creators who want royalty-free ordinary use, modification, redistribution and commercial sale while reserving AI-related rights. It consists of two independent consultation texts. Neither is an operative license; the proposed purpose and provider restrictions are inconsistent with the Open Source Definition. The repository's existing [MIT grant](LICENSE) is preserved; the proposed terms do not retroactively revoke it.
+MITCRL is designed for creators who want royalty-free ordinary use, modification, redistribution and commercial sale while reserving AI-related rights. It consists of two independent development license templates with operative grants when expressly adopted by an authorized rights holder. Unfilled templates do not license a work. Independent legal review is outstanding; these are not stable releases or OSI open-source licenses. The repository's existing [MIT grant](LICENSE) is preserved and these terms do not retroactively revoke it.
 
 | Variant | AI activity | Ordinary commercial and noncommercial use |
 |---|---|---|
 | [MITCRL NoAI](licenses/MITCRL-NoAI/LICENSE) | Excluded for every provider, including local and self-hosted systems | Permitted on stated terms |
 | [MITCRL Selective AI](licenses/MITCRL-Selective-AI/LICENSE) | Excluded for identified providers or expressly scoped services/models | Permitted, including for named providers acting outside the restriction |
 
-The proposed rights apply to software, websites, themes, plugins, applications, APIs, documentation, research, databases, photographs, graphics and other protected works, subject to existing component licenses and distribution requirements, only to the extent the licensor controls the relevant rights. Independent material and third-party rights are unaffected. No patent or trademark grant is implied. Nonwaivable moral rights and independently applicable privacy and personality rights remain unaffected.
+The granted rights apply to software, websites, themes, plugins, applications, APIs, documentation, research, databases, photographs, graphics and other protected works, subject to existing component licenses and distribution requirements, only to the extent the licensor controls the relevant rights. Independent material and third-party rights are unaffected. No patent or trademark grant is implied. Nonwaivable moral rights and independently applicable privacy and personality rights remain unaffected.
 
-## Adopting a final license
+## Adopting a license
 
-1. Confirm ownership and contributor permissions. Choose exactly one final, approved variant.
-2. Fill in the year, rights holder and covered work. For Selective AI, specify the exact entity and any service/model limitation inside LICENSE itself.
-3. Put the complete approved text in the project root as LICENSE. Preserve notices in distributions. For media without a project root, attach the license to the work and make its scope clear.
+1. Confirm ownership and contributor permissions. Choose exactly one variant. This development edition is available for express adoption; review its suitability and enforceability before adoption.
+2. Fill in the year, rights holder, precisely covered work and effective date. For Selective AI, specify the exact entity and any service/model limitation inside LICENSE itself.
+3. Expressly adopt the complete filled text by publishing or delivering it with the work; use LICENSE at the project root. Preserve notices in distributions. For media without a project root, attach the license to the work and make its scope clear.
 4. Where legally required, publish an appropriate machine-readable reservation for online works; this is separate from the single-file license grant.
 5. Keep the chosen version and exclusion list immutable for existing grants. Publish any change for future grants explicitly; prior valid rights remain unaffected.
 
-For photographs, graphics, research, databases and other non-code material, the proposed grant expressly includes display, performance, public communication, database extraction and reutilization where the holder controls those rights. The consultation drafts are for review only. Do not treat filling in a draft as adoption of the final license. No account, website, generator or extra policy file is needed for the proposed license grant.
+For photographs, graphics, research, databases and other non-code material, the grant expressly includes display, performance, public communication, database extraction and reutilization where the holder controls those rights. Completing the fields without authorization and communication of the terms is not adoption. No account, website, generator or extra policy file is needed for the license grant; applicable online reservation requirements remain separate.
 
 ### Selective AI example (fictional entities)
 
 ```text
 Copyright (c) 2026 Example Author
 Covered Work: Example Project, version 1.0
+Effective Date: 2026-12-26
 Excluded Providers: Example AI Ltd (all AI activities);
     Sample Systems Inc (only its Sample Assistant service)
 ```
@@ -36,16 +37,120 @@ Name exact legal entities, not just brands. An optional service or model limitat
 
 ## Practical scope
 
-Ordinary compilation, non-AI execution, manual editing, distribution and sales are proposed permitted uses. AI training, fine-tuning, prompt/context ingestion, inference, dataset construction (including protected synthetic examples), scraping for AI, embeddings/RAG, benchmarks and model distillation fall inside the AI activity definition. NoAI excludes all such licensed activities; Selective AI excludes them only within its specified scope. Independent legal permissions and statutory exceptions remain separate. Merely running software that does not exercise a controlled right may not require a copyright license.
+Ordinary compilation, non-AI execution, manual editing, distribution and sales are permitted uses under a valid adoption. AI training, fine-tuning, prompt/context ingestion, inference, dataset construction (including protected synthetic examples), scraping for AI, embeddings/RAG, benchmarks and model distillation fall inside the AI activity definition. NoAI excludes all such licensed activities; Selective AI excludes them only within its specified scope. Independent legal permissions and statutory exceptions remain separate. Merely running software that does not exercise a controlled right may not require a copyright license.
 
 ## Legal boundaries and compatibility
 
 - [Directive (EU) 2019/790, Articles 3, 4 and 7](https://eur-lex.europa.eu/eli/dir/2019/790/oj): scientific-research mining by qualifying institutions with lawful access has mandatory protection under Article 3; Article 4 permits certain other mining unless rights have been appropriately reserved. Article 7 protects Article 3 against contrary contractual terms. Not every AI act is necessarily text and data mining.
 - [Croatian Copyright and Related Rights Act, Articles 187–188](https://narodne-novine.nn.hr/clanci/sluzbeni/2021_10_111_1941.html): qualifying research exceptions cannot be contracted away; Article 188(5) requires machine-readable reservation for protected content publicly accessible online, including metadata and relevant website/service terms. A plain LICENSE alone may be insufficient. For Selective AI, reserve relevant rights appropriately and separately grant the allowed purposes; the effectiveness of scoped reservations requires review.
+- [Regulation (EU) 2024/1689, Article 53(1)(c)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj): providers of general-purpose AI models covered by the provision must maintain a Union copyright compliance policy, including identifying and complying with applicable rights reservations under Article 4(3) of Directive 2019/790. This is not a universal obligation on every user or system and does not guarantee respect for all MITCRL conditions. Scope and transitional rules must be assessed separately.
 - [WIPO Copyright Treaty, Articles 10–12](https://www.wipo.int/edocs/pubdocs/en/wipo_pub_226.pdf): national exceptions, technology measures and rights-management information are subject to applicable implementing law; no automatic international remedy is asserted.
 - MIT and other permissively licensed components retain their notices and grants. MITCRL cannot remove permissions already granted under MIT. GPL-family licenses generally do not permit added downstream restrictions on covered combined works; do not relicense third-party GPL code under MITCRL. Separate components and dual licensing need case-specific review. An unrestricted alternative grant may independently authorize AI use.
-- Purpose/provider restrictions are inconsistent with the [Open Source Definition](https://opensource.org/osd); neither variant is presented as OSI open source. Proposed LicenseRef identifiers are custom references, not official SPDX list entries. Record the exact adopted text and provider selection in SPDX records using locally unique identifiers ([SPDX specification](https://spdx.github.io/spdx-spec/v2.3.1/other-licensing-information-detected/)).
+- Purpose/provider restrictions are inconsistent with the [Open Source Definition](https://opensource.org/osd); neither variant is presented as OSI open source. Custom LicenseRef identifiers are custom references, not official SPDX list entries. Record the exact adopted text and provider selection in SPDX records using locally unique identifiers ([SPDX specification](https://spdx.github.io/spdx-spec/v2.3.1/other-licensing-information-detected/)).
 - License conditions apply to controlled rights, not unprotected facts or ideas; limits, enforceability, competition law, personal-data obligations, remedies and conflicts of law depend on circumstances and jurisdiction. No guaranteed legal or technical prevention is claimed.
+
+## Making AI restrictions discoverable and enforceable in practice
+
+The license is a rights grant with conditions, not a command executable
+by an AI model. The responsible actors are people and organizations
+exercising controlled rights. A model may disregard text or may not see
+it. A provider or recipient using an excluded activity must obtain
+separate authorization if required under applicable law. Neither a
+prompt nor a crawler preference substitutes for permission.
+
+### 1. Preserve and identify the applicable license
+
+Place the completed LICENSE alongside the specific protected work,
+including in downloadable copies. Put a clear notice in the README,
+download page and applicable site/service terms. Identify the work,
+rights holder, effective date and exact license version; for Selective
+AI, identify the entities and limited scope. Keep prior valid grants
+and third-party notices clear. A new restrictive license cannot undo
+an earlier MIT grant, including the repository's existing MIT grant.
+
+### 2. Publish machine-readable text and data mining reservations
+
+For online works under the holder's control, publish an appropriate
+machine-readable reservation and related site/service terms, where
+applicable. The [TDM Reservation Protocol (TDMRep), community group
+report](https://www.w3.org/community/reports/tdmrep/CG-FINAL-tdmrep-20240202/)
+describes an HTTP response header or HTML metadata signal.
+
+Example HTTP response header for a covered resource:
+
+```http
+tdm-reservation: 1
+```
+
+Alternative HTML metadata inside the head of a covered HTML page:
+
+```html
+<meta name="tdm-reservation" content="1">
+```
+
+Verify the actual served headers or metadata, including on downloads,
+redirect destinations, CDNs and mirrors under your control. Choose
+a supported technique; if multiple signals coexist, keep them consistent.
+A value of 1 reserves statutory TDM rights; it does not encode the
+full license or a per-provider allowlist. Both variants expressly
+reserve controlled TDM rights, then grant their respective allowed
+activities under section 2. Publish the exact completed LICENSE
+and explanatory site terms alongside the reservation, especially for
+Selective AI: allowed providers may rely on the applicable express
+grant; an unqualified signal declaring no reservation would undermine
+the intended opt-out. The signal is not a guarantee of effective
+reservation in every jurisdiction or a universally recognized standard.
+
+### 3. Use documented crawler controls as supplementary signals
+
+The [Robots Exclusion Protocol (RFC 9309)](https://www.rfc-editor.org/rfc/rfc9309.html)
+sets crawler access preferences, not access authorization or a license.
+Where you control the host, use appropriate provider-documented
+directives for the intended resource paths. Example for a host where
+the relevant OpenAI training/search and Google-Extended uses are
+excluded (do not copy unselected providers into a Selective AI policy):
+
+```text
+User-agent: GPTBot
+Disallow: /protected/
+
+User-agent: OAI-SearchBot
+Disallow: /protected/
+
+User-agent: Google-Extended
+Disallow: /protected/
+```
+
+[OpenAI crawler documentation](https://developers.openai.com/api/docs/bots)
+distinguishes training, search and user-triggered requests; its
+user-triggered ChatGPT-User requests may not follow robots.txt.
+[Google-Extended documentation](https://developers.google.com/crawling/docs/google-extended)
+describes the token's specific scope and limitations; it is not a
+general block on Google Search or every AI use. Review current
+provider documentation and other applicable controls. The example is
+not an exhaustive provider list, universal bot block or evidence of
+provider compliance. Git hosting and third-party mirrors may not let a
+project owner configure origin headers or robots.txt. A file added to
+a repository is not automatically served as an origin-level directive.
+
+### 4. Verify deployment and respond to suspected misuse
+
+Record the published license bytes, SHA-256, URL, effective date,
+coverage, relevant response headers and crawler configuration.
+Test actual public endpoints (for example, inspect HTTP responses
+with curl), and periodically review access logs and settings, where
+lawful. User-agent names can be spoofed. For material requiring
+confidentiality or real access prevention, keep it private or apply
+proper authentication and authorization on a host you control; a
+public license and robots.txt do not provide that protection.
+
+For a suspected unauthorized use, retain lawful evidence of the work,
+rights, adoption, reservation and specific alleged acts. Contact the
+responsible operator through its published rights/complaint channels
+or pursue remedies available under applicable law. Section 6 provides
+cessation and remedy conditions; no automatic deletion of independent
+AI model weights, automatic fines, or guaranteed enforcement is claimed.
+A copyright claim still requires a valid legal basis and evidence.
 
 ## License compatibility and distribution review
 
@@ -85,7 +190,7 @@ recipient may still use the independently available unrestricted grant.
 Single active pull request, strict feature freeze, monotonic versions,
 no automatic merge. Prior published bytes and valid grants remain intact.
 Each development package includes both texts, README, repository notices
-and a SHA-256 manifest. The consultation texts in this candidate are draft 5.
+and a SHA-256 manifest. The texts in this candidate are development edition 0.2.18-dev, intended for express adoption but not independently reviewed.
 
 ### Stable release gates
 
@@ -99,12 +204,12 @@ text invalidates the corresponding earlier review until reconfirmed.
 | Independent legal review | Written assessment from qualified independent counsel; jurisdictions, proposed wording, both variants, exceptions, TDM, competition, remedies, enforceability and unresolved issues | OPEN |
 | License compatibility | Source-based matrix above plus independent review of its conclusions, component boundaries and real adoption cases | OPEN |
 | Rights-holder adoption | Verified authority and contributor rights for a specific original work; final license bytes, completed fields, effective date and earlier-grant record | OPEN |
-| English-language review | Independent proofreading of both exact final texts and adoption instructions | OPEN |
+| English-language review | Independent proofreading of both exact candidate texts and adoption instructions | OPEN |
 | Identity and publisher | Evidence of authority to publish, legal entity designation and name clearance; no assumed corporate registration | OPEN |
 | Security acceptance | Independent review of the workflow, pinned dependencies, integrity and secret checks, release procedure and remediation findings | OPEN |
-| Publication | Approved exact commit, unique increasing tag, both finalized texts, verified archive and matching checksums, release page and downloaded bytes verified | OPEN |
+| Publication | Approved exact commit, unique increasing tag, both approved stable texts, verified archive and matching checksums, release page and downloaded bytes verified | OPEN |
 
-An adoption simulation is not an actual legal grant. A declaration by a
+A template-completion test is not an actual legal grant; actual adoption requires authorization and communication with the identified work. A declaration by a
 repository maintainer alone is not independent review. An approving reviewer
 must identify scope, date, exact digest/commit, findings, resolution of blockers
 and approval decision. Keep private personal or privileged documents out of
@@ -116,7 +221,7 @@ separate authorized action, never an automatic merge.
 
 ### Required development chapters
 
-The following 30 chapters identify preliminary textual coverage or evidence
+The following 30 chapters identify textual coverage or evidence
 requirements. Coverage is not proof of legal effectiveness.
 
 | # | Chapter | Location |

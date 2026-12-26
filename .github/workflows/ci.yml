@@ -22,6 +22,9 @@ jobs:
           python3 -I - <<'PY'
           from pathlib import Path
           import hashlib, io, re, subprocess, zipfile, stat, warnings
+          from datetime import date
+          from html.parser import HTMLParser
+          from urllib.robotparser import RobotFileParser
           
           if not __debug__:
               raise RuntimeError('validation must not run with assertions disabled')
@@ -55,7 +58,9 @@ jobs:
               text = data[name].decode()
               assert re.findall(r'(?m)^([1-8])\. ', text) == list('12345678')
               assert re.findall(r'(?m)^\(([a-g])\) ', text) == list('abcdefg')
-              for phrase in ('CONSULTATION DRAFT 5','non-operative consultation proposal','[year] [rights holder]',
+              for phrase in ('Version 0.2.18-dev','DEVELOPMENT EDITION','[year] [rights holder]',
+                             'Effective Date: [YYYY-MM-DD]','An unfilled template grants no rights',
+                             'expressly applies','whichever is later','A Recipient relying on the grant',
                              '[project or precisely identified material]','synthetic examples','fine-tuning',
                              'prompt or context ingestion','retrieval-augmented','distillation','text and data',
                              '30 calendar days','Previously valid grants','rights-management',
@@ -63,18 +68,72 @@ jobs:
                              'moral rights'):
                   assert phrase in text, (name, phrase)
               assert ('Excluded Providers:' in text) == ('Selective' in name)
-              assert 'LicenseRef-MITCRL-Standalone-' in text
+              assert re.search(r'(?m)^SPDX-License-Identifier: LicenseRef-MITCRL-(?:NoAI|SelectiveAI)-0\.2\.18-dev$', text)
+              assert 'reserves all controlled rights in text and data' in text
+              assert 'guarantees compliance' in text
+              assert 'non-operative consultation proposal' not in text
           assert 'for any AI activity' in data[licenses[0]].decode()
           assert 'Ordinary non-AI use is permitted, including by an Excluded Provider' in data[licenses[1]].decode()
           for path in licenses:
               assert path in data['README.md'].decode()
-          # Simulate a single-file review copy (not legal adoption).
+          # Structural checks only: no claim of authority or enforceability.
+          def check_adoption_fields(text, selective):
+              first = text.split('\n1. ', 1)[0]
+              values = {}
+              for key in ('Copyright (c)', 'Covered Work:', 'Effective Date:'):
+                  m = re.search(r'^' + re.escape(key) + r' (.+)$', first, re.M)
+                  assert m, key
+                  values[key] = m.group(1).strip()
+              assert re.fullmatch(r'\d{4}\s+\S.*', values['Copyright (c)'])
+              assert re.fullmatch(r'\d{4}-\d{2}-\d{2}', values['Effective Date:'])
+              date.fromisoformat(values['Effective Date:'])
+              assert all(v and '[' not in v and ']' not in v for v in values.values())
+              match = re.search(r'^Excluded Providers: (.+)$', first, re.M)
+              assert bool(match) == selective
+              if match:
+                  assert match.group(1).strip() and '[' not in match.group(1) and ']' not in match.group(1)
+          adoption_negative = 0
           for name in licenses:
-              text = data[name].decode().replace('[year]', '2026').replace('[rights holder]', 'Example Author').replace('[project or precisely identified material]', 'Example Project')
-              if 'Selective' in name:
+              template = data[name].decode()
+              selective = 'Selective' in name
+              text = template.replace('[year]', '2026').replace('[rights holder]', 'Example Author').replace('[project or precisely identified material]', 'Example Project').replace('[YYYY-MM-DD]', '2026-12-26')
+              if selective:
                   text = text.replace('[exact legal entity names; optional service/model scope]', 'Example AI Ltd')
-              assert not re.search(r'\[(?:year|rights holder|project or precisely|exact legal entity)', text)
-              assert 'non-operative consultation proposal' in text
+              check_adoption_fields(text, selective)
+              bad = [template, text.replace('2026-12-26', '2026-02-31'),
+                     text.replace('Covered Work: Example Project', 'Covered Work: ')]
+              if selective:
+                  bad.append(text.replace('Excluded Providers: Example AI Ltd', 'Excluded Providers: [unresolved]'))
+              for item in bad:
+                  try:
+                      check_adoption_fields(item, selective)
+                  except (AssertionError, ValueError):
+                      adoption_negative += 1
+                  else:
+                      raise RuntimeError('invalid adoption fields accepted')
+          assert adoption_negative == 7
+          # Verify the documented examples, not any live provider or host.
+          readme = data['README.md'].decode()
+          http = re.search(r'```http\n([^\n]+)\n```', readme).group(1)
+          assert http == 'tdm-reservation: 1'
+          html = re.search(r'```html\n(.+?)\n```', readme, re.S).group(1)
+          class Meta(HTMLParser):
+              tags = []
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'meta':
+                      self.tags.append(dict(attrs))
+          parser = Meta()
+          parser.feed(html)
+          assert parser.tags == [{'name': 'tdm-reservation', 'content': '1'}]
+          robots = next(block for block in re.findall(r'```text\n(.+?)\n```', readme, re.S) if block.startswith('User-agent:'))
+          rp = RobotFileParser()
+          rp.parse(robots.splitlines())
+          for agent in ('GPTBot', 'OAI-SearchBot', 'Google-Extended'):
+              assert not rp.can_fetch(agent, 'https://example.invalid/protected/file')
+              assert rp.can_fetch(agent, 'https://example.invalid/public/file')
+          assert rp.can_fetch('OtherBot', 'https://example.invalid/protected/file')
+          assert 'not a guarantee of effective' in readme and 'reservation in every jurisdiction' in readme
+          print(f'Validated 2 completed example notices, {adoption_negative} invalid field cases, and 3 machine-readable example types; no live provider compliance claim.')
           # Canonical, uncompressed archive avoids compressor-version drift.
           output = root / 'release-assets'
           output.mkdir(exist_ok=True)
@@ -129,7 +188,7 @@ jobs:
                   print(f'Rejected malformed archive: {case}')
               else:
                   raise RuntimeError(f'validation accepted {case}')
-          archive = output / 'MITCRL-v0.2.17-dev.zip'
+          archive = output / 'MITCRL-v0.2.18-dev.zip'
           with archive.open('xb') as f:
               f.write(raw)
           verify(archive.read_bytes())
@@ -142,7 +201,7 @@ jobs:
           (cd release-assets && sha256sum -c SHA256SUMS.txt)
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: MITCRL-v0.2.17-dev
+          name: MITCRL-v0.2.18-dev
           path: release-assets/
           if-no-files-found: error
           retention-days: 30

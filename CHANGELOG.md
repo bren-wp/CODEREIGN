@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.2.18-dev
+
+- Provide actual development license grants that take effect on authorized
+  express adoption, with precise covered work, effective date and scope.
+- Clarify recipient/operator responsibility, separate permission, TDM
+  reservation scope, preservation of notices and remediation obligations.
+- Document TDMRep, provider-specific crawler controls, deployment verification,
+  and the EU AI Act copyright-policy obligation and limits.
+- Preserve the existing repository MIT grant and previous license bytes.
+  Independent legal and security acceptance and stable publication remain open.
+
 ## 0.2.17-dev
 
 - Draft 5 specifies duration and public communication, display, performance,
