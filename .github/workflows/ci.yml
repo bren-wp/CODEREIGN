@@ -17,15 +17,25 @@ jobs:
           persist-credentials: false
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - name: Validate texts and universal archive
+        env:
+          MITCRL_EXPECTED_HEAD: ${{ github.event.pull_request.head.sha || github.sha }}
         run: |
           set -eu
           python3 -I - <<'PY'
           from pathlib import Path
-          import hashlib, io, re, subprocess, zipfile, stat, warnings
+          import hashlib, io, os, re, subprocess, zipfile, stat, warnings
+          from datetime import date
+          from html.parser import HTMLParser
+          from urllib.robotparser import RobotFileParser
           
           if not __debug__:
               raise RuntimeError('validation must not run with assertions disabled')
           root = Path.cwd()
+          head = subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip()
+          tree = subprocess.check_output(['git', 'rev-parse', 'HEAD^{tree}'], text=True).strip()
+          assert re.fullmatch(r'[0-9a-f]{40}', head) and re.fullmatch(r'[0-9a-f]{40}', tree)
+          assert head == os.environ['MITCRL_EXPECTED_HEAD'], 'checkout does not match expected head'
+          assert not subprocess.check_output(['git', 'status', '--porcelain', '--untracked-files=all']), 'checkout is not clean'
           paths = ['AGENTS.md', 'CHANGELOG.md', 'LICENSE', 'README.md', 'SECURITY.md',
                    '.github/workflows/ci.yml', 'licenses/MITCRL-NoAI/LICENSE',
                    'licenses/MITCRL-Selective-AI/LICENSE']
@@ -36,6 +46,13 @@ jobs:
               mode, digest, stage = metadata.split()
               assert mode == '100644' and stage == '0', (name, mode, stage)
               index[name] = digest
+          committed = {}
+          for record in subprocess.check_output(['git', 'ls-tree', '-r', '-z', 'HEAD']).decode().rstrip('\0').split('\0'):
+              metadata, name = record.split('\t', 1)
+              mode, kind, digest = metadata.split()
+              assert mode == '100644' and kind == 'blob', (name, mode, kind)
+              committed[name] = digest
+          assert index == committed, 'index differs from checked-out commit tree'
           data = {}
           for name in paths:
               p = root / name
@@ -51,11 +68,18 @@ jobs:
           assert len(set(data.values())) == len(data), 'duplicate files'
           assert subprocess.check_output(['git','hash-object','LICENSE'], text=True).strip() == '33fe488b005fac6017c80f6240bd21d5a8e6ee15'
           licenses = paths[-2:]
+          expected_license_digests = {
+              licenses[0]: '1d67c7cf1be045dec09f1194caf425ce38b17e894b9bcfaeef96d3629ed64871',
+              licenses[1]: 'f56a4824afae969be90e3322c8d709e781647b0bd096ccea9bcf5307012acd55',
+          }
+          assert all(hashlib.sha256(data[p]).hexdigest() == digest for p,digest in expected_license_digests.items()), 'reviewed edition changed without a new license version'
           for name in licenses:
               text = data[name].decode()
               assert re.findall(r'(?m)^([1-8])\. ', text) == list('12345678')
               assert re.findall(r'(?m)^\(([a-g])\) ', text) == list('abcdefg')
-              for phrase in ('CONSULTATION DRAFT 5','non-operative consultation proposal','[year] [rights holder]',
+              for phrase in ('Version 0.2.18-dev','DEVELOPMENT EDITION','[year] [rights holder]',
+                             'Effective Date: [YYYY-MM-DD]','An unfilled template grants no rights',
+                             'expressly applies','whichever is later','A Recipient relying on the grant',
                              '[project or precisely identified material]','synthetic examples','fine-tuning',
                              'prompt or context ingestion','retrieval-augmented','distillation','text and data',
                              '30 calendar days','Previously valid grants','rights-management',
@@ -63,42 +87,98 @@ jobs:
                              'moral rights'):
                   assert phrase in text, (name, phrase)
               assert ('Excluded Providers:' in text) == ('Selective' in name)
-              assert 'LicenseRef-MITCRL-Standalone-' in text
+              assert re.search(r'(?m)^SPDX-License-Identifier: LicenseRef-MITCRL-(?:NoAI|SelectiveAI)-0\.2\.18-dev$', text)
+              assert 'reserves all controlled rights in text and data' in text
+              assert 'guarantees compliance' in text
+              assert 'non-operative consultation proposal' not in text
           assert 'for any AI activity' in data[licenses[0]].decode()
           assert 'Ordinary non-AI use is permitted, including by an Excluded Provider' in data[licenses[1]].decode()
           for path in licenses:
               assert path in data['README.md'].decode()
-          # Simulate a single-file review copy (not legal adoption).
+          # Structural checks only: no claim of authority or enforceability.
+          def check_adoption_fields(text, selective):
+              first = text.split('\n1. ', 1)[0]
+              values = {}
+              for key in ('Copyright (c)', 'Covered Work:', 'Effective Date:'):
+                  m = re.search(r'^' + re.escape(key) + r' (.+)$', first, re.M)
+                  assert m, key
+                  values[key] = m.group(1).strip()
+              assert re.fullmatch(r'\d{4}\s+\S.*', values['Copyright (c)'])
+              assert re.fullmatch(r'\d{4}-\d{2}-\d{2}', values['Effective Date:'])
+              date.fromisoformat(values['Effective Date:'])
+              assert all(v and '[' not in v and ']' not in v for v in values.values())
+              match = re.search(r'^Excluded Providers: (.+)$', first, re.M)
+              assert bool(match) == selective
+              if match:
+                  assert match.group(1).strip() and '[' not in match.group(1) and ']' not in match.group(1)
+          adoption_negative = 0
           for name in licenses:
-              text = data[name].decode().replace('[year]', '2026').replace('[rights holder]', 'Example Author').replace('[project or precisely identified material]', 'Example Project')
-              if 'Selective' in name:
+              template = data[name].decode()
+              selective = 'Selective' in name
+              text = template.replace('[year]', '2026').replace('[rights holder]', 'Example Author').replace('[project or precisely identified material]', 'Example Project').replace('[YYYY-MM-DD]', '2026-12-26')
+              if selective:
                   text = text.replace('[exact legal entity names; optional service/model scope]', 'Example AI Ltd')
-              assert not re.search(r'\[(?:year|rights holder|project or precisely|exact legal entity)', text)
-              assert 'non-operative consultation proposal' in text
+              check_adoption_fields(text, selective)
+              bad = [template, text.replace('2026-12-26', '2026-02-31'),
+                     text.replace('Covered Work: Example Project', 'Covered Work: ')]
+              if selective:
+                  bad.append(text.replace('Excluded Providers: Example AI Ltd', 'Excluded Providers: [unresolved]'))
+              for item in bad:
+                  try:
+                      check_adoption_fields(item, selective)
+                  except (AssertionError, ValueError):
+                      adoption_negative += 1
+                  else:
+                      raise RuntimeError('invalid adoption fields accepted')
+          assert adoption_negative == 7
+          # Verify the documented examples, not any live provider or host.
+          readme = data['README.md'].decode()
+          http = re.search(r'```http\n([^\n]+)\n```', readme).group(1)
+          assert http == 'tdm-reservation: 1'
+          html = re.search(r'```html\n(.+?)\n```', readme, re.S).group(1)
+          class Meta(HTMLParser):
+              tags = []
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'meta':
+                      self.tags.append(dict(attrs))
+          parser = Meta()
+          parser.feed(html)
+          assert parser.tags == [{'name': 'tdm-reservation', 'content': '1'}]
+          robots = next(block for block in re.findall(r'```text\n(.+?)\n```', readme, re.S) if block.startswith('User-agent:'))
+          rp = RobotFileParser()
+          rp.parse(robots.splitlines())
+          for agent in ('GPTBot', 'OAI-SearchBot', 'Google-Extended'):
+              assert not rp.can_fetch(agent, 'https://example.invalid/protected/file')
+              assert rp.can_fetch(agent, 'https://example.invalid/public/file')
+          assert rp.can_fetch('OtherBot', 'https://example.invalid/protected/file')
+          assert 'not a guarantee of effective' in readme and 'reservation in every jurisdiction' in readme
+          print(f'Validated 2 completed example notices, {adoption_negative} invalid field cases, and 3 machine-readable example types; no live provider compliance claim.')
           # Canonical, uncompressed archive avoids compressor-version drift.
           output = root / 'release-assets'
-          output.mkdir(exist_ok=True)
+          output.mkdir(exist_ok=False)
           entries = {p: data[p] for p in sorted(['LICENSE', 'README.md', 'CHANGELOG.md', 'SECURITY.md', *licenses])}
           manifest = ''.join(f'{hashlib.sha256(b).hexdigest()}  {p}\n' for p,b in entries.items()).encode()
           entries['SHA256SUMS.txt'] = manifest
-          def zip_bytes(items):
+          def zip_bytes(items, first_mode=stat.S_IFREG | 0o644):
               stream = io.BytesIO()
               with zipfile.ZipFile(stream, 'w', compression=zipfile.ZIP_STORED) as z:
-                  for name, b in items:
+                  for position, (name, b) in enumerate(items):
                       info = zipfile.ZipInfo(name, (2026,1,1,0,0,0))
                       info.create_system = 3
-                      info.external_attr = (stat.S_IFREG | 0o644) << 16
+                      info.external_attr = (first_mode if position == 0 else stat.S_IFREG | 0o644) << 16
                       info.compress_type = zipfile.ZIP_STORED
                       z.writestr(info, b)
               return stream.getvalue()
           def verify(raw):
               with zipfile.ZipFile(io.BytesIO(raw)) as z:
-                  assert z.testzip() is None
+                  assert z.testzip() is None and not z.comment
                   assert z.namelist() == sorted(entries), 'unexpected, duplicate or missing member'
                   for info in z.infolist():
                       name = info.filename
                       assert not name.startswith('/') and '..' not in Path(name).parts
-                      assert stat.S_IFMT(info.external_attr >> 16) == stat.S_IFREG
+                      assert info.create_system == 3 and info.external_attr == (stat.S_IFREG | 0o644) << 16
+                      assert info.date_time == (2026,1,1,0,0,0) and not info.extra and not info.comment
+                      assert info.flag_bits == 0
                       assert info.compress_type == zipfile.ZIP_STORED
                       assert info.file_size == len(entries[name])
                       assert z.read(name) == entries[name], name
@@ -129,20 +209,80 @@ jobs:
                   print(f'Rejected malformed archive: {case}')
               else:
                   raise RuntimeError(f'validation accepted {case}')
-          archive = output / 'MITCRL-v0.2.17-dev.zip'
+          # Additional adversarial checks exercise metadata and CRC, not external services.
+          offset = raw.find(entries['README.md'])
+          assert offset >= 0
+          corrupt = raw[:offset] + bytes([raw[offset] ^ 1]) + raw[offset+1:]
+          for case, bad in [
+              ('symlink-mode', zip_bytes(canonical, stat.S_IFLNK | 0o777)),
+              ('executable-mode', zip_bytes(canonical, stat.S_IFREG | 0o755)),
+              ('truncated', raw[:-22]),
+              ('corrupted-payload', corrupt),
+          ]:
+              try:
+                  verify(bad)
+              except (AssertionError, zipfile.BadZipFile):
+                  print(f'Rejected malformed archive: {case}')
+              else:
+                  raise RuntimeError(f'validation accepted {case}')
+          archive = output / 'MITCRL-v0.2.19-dev.zip'
           with archive.open('xb') as f:
               f.write(raw)
           verify(archive.read_bytes())
           with (output / 'SHA256SUMS.txt').open('x') as f:
               f.write(f'{hashlib.sha256(raw).hexdigest()}  {archive.name}\n')
+          # Generate source evidence outside the stable universal ZIP.
+          source_manifest = ''.join(f'{hashlib.sha256(data[p]).hexdigest()}  {p}\n' for p in sorted(paths))
+          source_manifest += f'{hashlib.sha256(raw).hexdigest()}  release-assets/{archive.name}\n'
+          source_manifest_file = output / 'CANDIDATE-SHA256.txt'
+          with source_manifest_file.open('x') as f:
+              f.write(source_manifest)
+          for line in source_manifest.splitlines():
+              digest, name = line.split('  ', 1)
+              assert hashlib.sha256((root / name).read_bytes()).hexdigest() == digest
+          review = [
+              '# MITCRL independent review request — NOT AN APPROVAL',
+              '',
+              'Development package: v0.2.19-dev',
+              'License edition: 0.2.18-dev (unchanged)',
+              f'Git commit: {head}',
+              f'Git tree: {tree}',
+              f'Universal ZIP SHA-256: {hashlib.sha256(raw).hexdigest()}',
+              f'Source manifest SHA-256: {hashlib.sha256(source_manifest_file.read_bytes()).hexdigest()}',
+              '',
+              'Exact license texts:',
+          ]
           for name in licenses:
-              print(f'{hashlib.sha256(data[name]).hexdigest()}  {name}')
-          print(f'Validated {len(paths)} tracked files, 2 templates, {len(entries)} ZIP members, 6 negative cases and reproducible SHA-256 integrity.')
+              digest = hashlib.sha256(data[name]).hexdigest()
+              review.append(f'- {name}: {digest}')
+              print(f'{digest}  {name}')
+          review.extend([
+              '', 'Complete each gate separately. This generated form certifies no independent review.',
+              'For every gate record reviewer/authority, date, evidence reference, exact reviewed commit',
+              'and license digests, jurisdiction/scope, findings, unresolved issues and decision.',
+              'Keep confidential supporting evidence private; never publish credentials or personal documents.',
+              '', '| Gate | Status | Evidence reference / findings |',
+              '|---|---|---|',
+              '| Independent legal review | OPEN | Not supplied |',
+              '| License compatibility | OPEN | Not supplied |',
+              '| Rights-holder adoption (both variants) | OPEN | Not supplied |',
+              '| Independent English-language review | OPEN | Not supplied |',
+              '| Identity and publisher authority | OPEN | Not supplied |',
+              '| Independent security acceptance | OPEN | Not supplied |',
+              '| Publication authorization and verification | OPEN | Not supplied |',
+              '', 'No authorization to publish v1.0.0 is implied. See README for the gate requirements.',
+          ])
+          with (output / 'REVIEW-REQUEST.md').open('x') as f:
+              f.write('\n'.join(review) + '\n')
+          assert sorted(p.name for p in output.iterdir()) == sorted([archive.name, 'SHA256SUMS.txt', 'CANDIDATE-SHA256.txt', 'REVIEW-REQUEST.md'])
+          print(f'Candidate commit: {head}; tree: {tree}')
+          print(f'Validated {len(paths)} tracked files, 2 templates, {len(entries)} ZIP members, 10 negative archive cases and reproducible SHA-256 integrity.')
           PY
           (cd release-assets && sha256sum -c SHA256SUMS.txt)
+          sha256sum -c release-assets/CANDIDATE-SHA256.txt
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: MITCRL-v0.2.17-dev
+          name: MITCRL-v0.2.19-dev
           path: release-assets/
           if-no-files-found: error
           retention-days: 30

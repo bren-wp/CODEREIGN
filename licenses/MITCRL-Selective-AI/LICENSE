@@ -1,21 +1,31 @@
 MIT + Creator Rights License (MITCRL) — Standalone Selective AI
-Version 1.0 — CONSULTATION DRAFT 5
-Proposed SPDX-License-Identifier: LicenseRef-MITCRL-Standalone-SelectiveAI-1.0-draft-5
-Source-available license proposal (not OSI-approved).
+Version 0.2.18-dev — DEVELOPMENT EDITION
+SPDX-License-Identifier: LicenseRef-MITCRL-SelectiveAI-0.2.18-dev
+Source-available license (not OSI-approved).
 
-IMPORTANT: This is a non-operative consultation proposal, not a grant of
-rights. Do not replace an existing LICENSE with this draft. The following
-terms are proposed for a finalized version, after legal review and express
-adoption by an authorized rights holder. The proposed grant requires the complete license text, not an
-account, application, or additional configuration file.
+Development edition: this text may be expressly adopted by a rights
+holder as described in section 1. It is not independently legally
+reviewed, certified or a stable release. Publication of this unfilled
+template does not license any work under these terms.
 
 Copyright (c) [year] [rights holder]
 Covered Work: [project or precisely identified material]
+Effective Date: [YYYY-MM-DD]
 Excluded Providers: [exact legal entity names; optional service/model scope]
 
-1. Scope and covered material
+1. Adoption, scope and covered material
+This license takes effect for a Work only when its authorized holder
+completes the copyright, Work and effective date fields and the
+Excluded Providers field and expressly applies
+this complete license to that Work by publishing or delivering it with the Work, or otherwise
+clearly identifying the Work to recipients with the complete terms.
+The effective date is the stated date or the date these terms are
+first communicated with the holder's authority, whichever is later.
+An unfilled template grants no rights in any Work. Earlier valid
+grants remain unaffected.
+
 The Work means the identified material to which the authorized rights
-holder applies the finalized license. The holder is the person or
+holder applies this license. The holder is the person or
 entity legally entitled to grant the relevant rights. The Work may include software, source
 code, documentation, research, images, text, datasets, model weights,
 benchmarks, configurations and other protected material. A Covered Copy is the Work or any whole or
@@ -33,6 +43,10 @@ learned models or machine inference to generate, predict, classify,
 recommend, decide or otherwise derive results from inputs. Ordinary
 deterministic tools performing only non-AI operations are not AI
 systems for those operations. The grant reaches only rights the holder is legally entitled to license.
+A Recipient relying on the grant must comply with its conditions; mere
+access or possession does not alone establish contractual assent. The
+conditions address persons and entities exercising rights, including
+operators and providers using AI systems, not software as a legal person.
 
 2. Licensed rights
 Subject to these conditions, the holder grants Recipients worldwide,
@@ -63,7 +77,7 @@ Independent affiliates and unrelated customers are not excluded merely
 by association. Identity is determined by the actual entity and
 activity, not by a product label or change of trading name.
 
-The finalized selective license must contain at least one unambiguous
+An adopted selective license must contain at least one unambiguous
 provider entry. A blank field, unresolved placeholder or ambiguous
 reference is not an effective selection. The holder must resolve any
 ambiguity before adoption. New exclusions require a newly adopted
@@ -104,17 +118,21 @@ permission for mining within section 2 and subject to this section.
 No implied grant arises from public availability, a technical signal,
 access to a repository or a service's own terms. Separate express
 permission from the authorized holder or an applicable legal exception
-may independently authorize an otherwise reserved act.
+may independently authorize an otherwise reserved act. A service
+provider's general terms or a user's instructions do not, on their own,
+supply the holder's authorization to use protected material.
 
 4. Notices and distribution
-Recipients distributing Covered Copies must preserve the applicable copyright notice, the complete finalized
+Recipients distributing Covered Copies must preserve the applicable copyright notice, the complete adopted
 license text, its version and the complete Excluded Providers field,
 including any associated rights-management information identifying the
 Work or holder, and identify changes where needed to prevent deception.
 When exercising licensed rights, Recipients must not knowingly remove,
 falsify or conceal required notices or rights-management information,
 including during copying or processing, except as authorized by the
-holder or applicable law. Recipients may not grant rights to protected material beyond those
+holder or applicable law. Where an applicable reservation is conveyed
+with a Covered Copy, preserve it in redistribution by retaining the
+notice or an equivalent accurate representation of its scope. Recipients may not grant rights to protected material beyond those
 received. Each downstream Recipient receives an offer of these same
 permissions directly from the holder, subject to these conditions;
 a sublicense must not relax or obscure them. A Recipient using an
@@ -123,8 +141,9 @@ must not authorize or direct an act the Recipient could not perform
 under this license. No party is strictly liable for an unrelated
 third party's independent acts merely by distributing the Work. Independent works
 and third-party components retain their own terms; unrelated private
-source is not required to be disclosed. A machine-readable reservation may reflect the license but cannot
-weaken its terms. Where the applicable law requires such a reservation
+source is not required to be disclosed. A machine-readable reservation or crawler preference supplements the
+license; it neither grants reserved rights nor guarantees compliance.
+Where the applicable law requires such a reservation
 for publicly accessible material, the holder must make it in an
 appropriate manner to rely on that reservation under that law.
 
@@ -146,7 +165,11 @@ to that Recipient terminate upon the breach, to the extent permitted
 by applicable law.
 
 A Recipient must stop the unauthorized conduct and, so far as lawful
-and reasonably within its control, remedy the breach. For a first unintentional
+and reasonably within its control, remedy the breach, including
+preventing further unauthorized use and removing unauthorized Covered
+Copies where appropriate. Lawful evidence preservation and mandatory
+retention remain unaffected. This does not create an automatic duty
+to destroy an independent model or artifact that is not a Covered Copy. For a first unintentional
 material breach that can be fully remedied, the permissions are
 automatically reinstated from the date of remedy if the Recipient
 remedies the breach within 30 calendar days after becoming aware of
@@ -189,11 +212,12 @@ the extent they can operate independently. No affiliation,
 endorsement or certification is implied.
 
 8. Version and interpretation
-This standalone consultation version remains immutable after publication.
-Revisions require a new version and separate adoption by the holder.
+This development edition is versioned independently of later editions.
+Revisions require a new version and separate adoption by the holder;
+they do not retrospectively modify grants under this text.
 English is the authoritative text, subject to mandatory law.
 
 Anyone may reproduce, share and use this license template, including
-filling in its designated fields for review, without a fee. This permission concerns the text
-of the template only, not the Work. Altered legal terms must not be
+filling in its designated fields and adopting it, without a fee. This permission concerns the template text only, not any Work
+to which this license is separately applied. Altered legal terms must not be
 misrepresented as an unchanged MITCRL version.
