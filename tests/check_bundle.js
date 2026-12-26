@@ -1,7 +1,7 @@
 "use strict";
 const assert=require("node:assert/strict"),fs=require("node:fs"),crypto=require("node:crypto");
-const review=require("../website/review.js"),bundle=require("../website/bundle.js");
-require("../website/license-data.js");
+const review=require("../internal/legacy-web/review.js"),bundle=require("../internal/legacy-web/bundle.js");
+require("../internal/legacy-web/license-data.js");
 (async()=>{
  const draft=globalThis.MITCRL_DRAFT;
  assert.deepEqual(Buffer.from(draft),fs.readFileSync("LICENSE-MITCRL"));

@@ -14,5 +14,11 @@
 /examples/noai-manifest-0.2.0.json -text
 /examples/noai-manifest-0.3.0.json -text
 /examples/noai-consent-0.3.0.json -text
-/website/MITCRL-POLICY.json -text
+/internal/legacy-web/MITCRL-POLICY.json -text
 /website/versions/*.txt -text
+
+# Translations are hashed against exact source bytes.
+/docs/licenses/*-full-draft.md -text
+
+/licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-1.txt -text
+/website/mitcrl-noai-standalone-draft.txt -text

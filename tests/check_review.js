@@ -2,7 +2,7 @@
 const assert=require("node:assert/strict");
 const crypto=require("node:crypto");
 const fs=require("node:fs");
-const review=require("../website/review.js");
+const review=require("../internal/legacy-web/review.js");
 (async()=>{
  const data={project:"Example",rightsHolder:"Owner",year:"2026",...Object.fromEntries(review.purposes.map((k,i)=>[k,i<4?"allowed":"restricted"]))};
  const p=review.policy(data);

@@ -19,18 +19,11 @@ with tempfile.TemporaryDirectory() as d:
         assert z.testzip() is None
         assert set(z.namelist())==set(m.entries())
         assert all(z.read(n)==v for n,v in m.entries().items())
-        assert not any(n.lower().endswith((".exe",".app",".apk",".dmg",".so",".dll")) for n in z.namelist())
-        assert len([n for n in z.namelist() if n.startswith("languages/") and n.endswith(".md") and n not in ("languages/README.md",) and not n.endswith("-full-draft.md")])==26
+        assert not any(n.lower().endswith((".json",".exe",".app",".apk",".dmg",".so",".dll")) for n in z.namelist())
+        assert len([n for n in z.namelist() if n.startswith("archive/languages/") and n.endswith(".md") and n not in ("archive/languages/README.md","archive/languages/TRANSLATION-REVIEW.md") and not n.endswith("-full-draft.md")])==26
     try:m.package(first)
     except FileExistsError:pass
     else:raise AssertionError("overwrote archive")
-    subprocess.run(["node","tests/check_bundle.js",str(browser)],cwd=root,check=True)
-    with zipfile.ZipFile(browser) as z:
-        assert z.testzip() is None
-        assert set(z.namelist())=={"LICENSE-MITCRL-DRAFT.txt","MITCRL-POLICY.json","MITCRL-RIGHTS-NOTICE.txt","README.txt"}
-        assert z.read("LICENSE-MITCRL-DRAFT.txt")== (root/"LICENSE-MITCRL").read_bytes()
-        policy=z.read("MITCRL-POLICY.json");p=json.loads(policy)
-        assert p["project"]=="Projekt čćž" and p["status"]=="draft"
-        assert all(p["permissions"][k]=="restricted" for k in ("aiInference","aiTraining","fineTuning","datasets","aiRetrieval","aiEvaluation","aiDistillation"))
-        assert hashlib.sha256(policy).hexdigest() in z.read("MITCRL-RIGHTS-NOTICE.txt").decode()
-print("PASS universal license package, 26 guides, browser ZIP CRC and exact policy/draft bytes")
+    assert m.entries()["MITCRL-LICENSE-DRAFT.txt"]==(root/"website/mitcrl-noai-standalone-draft.txt").read_bytes()
+    subprocess.run(["node","tests/check_text_generator.js"],cwd=root,check=True)
+print("PASS universal text-only license package, archival guides, deterministic ZIP and one-file generator")

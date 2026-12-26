@@ -1,0 +1,267 @@
+{
+  "licenseId": "LicenseRef-MITCRL-1.0-draft-4",
+  "sourceSha256": "d6d5f027145ea5b35e0f88965f3bb64b10341ab1d7b4ae3ea734da6d3fedd8f0",
+  "languages": [
+    {
+      "code": "en",
+      "language": "English",
+      "guide": "en.md",
+      "coverage": "canonical-original",
+      "fullText": "../../LICENSE-MITCRL",
+      "fullTextSha256": "d6d5f027145ea5b35e0f88965f3bb64b10341ab1d7b4ae3ea734da6d3fedd8f0",
+      "nativeReview": "pending",
+      "legalReview": "pending"
+    },
+    {
+      "code": "hr",
+      "language": "Hrvatski",
+      "guide": "hr.md",
+      "coverage": "full-informational-draft",
+      "fullText": "hr-full-draft.md",
+      "fullTextSha256": "5bf88f6b254e100f4f1f05b9c56d0785e7718f0ee964370479082e40d7a634a5",
+      "nativeReview": "pending",
+      "legalReview": "pending"
+    },
+    {
+      "code": "de",
+      "language": "Deutsch",
+      "guide": "de.md",
+      "coverage": "full-informational-draft",
+      "fullText": "de-full-draft.md",
+      "fullTextSha256": "21bb9b2c27cf36e117392737136591951a90dff444fbe0f64b620a0697c9e966",
+      "nativeReview": "pending",
+      "legalReview": "pending"
+    },
+    {
+      "code": "fr",
+      "language": "Français",
+      "guide": "fr.md",
+      "coverage": "full-informational-draft",
+      "fullText": "fr-full-draft.md",
+      "fullTextSha256": "f92a8baca5d0810be49445014647fbfcb60e50c450ca9fdbaa1cdbf2d4531b6c",
+      "nativeReview": "pending",
+      "legalReview": "pending"
+    },
+    {
+      "code": "es",
+      "language": "Español",
+      "guide": "es.md",
+      "coverage": "full-informational-draft",
+      "fullText": "es-full-draft.md",
+      "fullTextSha256": "33b6c8f253235dc264c6618021a9e55a2307e37fad9253514b22c19f64ba54a0",
+      "nativeReview": "pending",
+      "legalReview": "pending"
+    },
+    {
+      "code": "it",
+      "language": "Italiano",
+      "guide": "it.md",
+      "coverage": "full-informational-draft",
+      "fullText": "it-full-draft.md",
+      "fullTextSha256": "6f0a96a4c4dd89119458b12d4d1215889ea5c3d16bb470413f5a944f49a8c280",
+      "nativeReview": "pending",
+      "legalReview": "pending"
+    },
+    {
+      "code": "pt",
+      "language": "Português",
+      "guide": "pt.md",
+      "coverage": "full-informational-draft",
+      "fullText": "pt-full-draft.md",
+      "fullTextSha256": "e759756ca080653f788ef24bff30f5ba2ae5831cf43a7d1ed4931d575c1dc51b",
+      "nativeReview": "pending",
+      "legalReview": "pending"
+    },
+    {
+      "code": "nl",
+      "language": "Nederlands",
+      "guide": "nl.md",
+      "coverage": "guide-only",
+      "fullText": null,
+      "fullTextSha256": null,
+      "nativeReview": "pending",
+      "legalReview": "pending"
+    },
+    {
+      "code": "pl",
+      "language": "Polski",
+      "guide": "pl.md",
+      "coverage": "guide-only",
+      "fullText": null,
+      "fullTextSha256": null,
+      "nativeReview": "pending",
+      "legalReview": "pending"
+    },
+    {
+      "code": "cs",
+      "language": "Čeština",
+      "guide": "cs.md",
+      "coverage": "guide-only",
+      "fullText": null,
+      "fullTextSha256": null,
+      "nativeReview": "pending",
+      "legalReview": "pending"
+    },
+    {
+      "code": "sk",
+      "language": "Slovenčina",
+      "guide": "sk.md",
+      "coverage": "guide-only",
+      "fullText": null,
+      "fullTextSha256": null,
+      "nativeReview": "pending",
+      "legalReview": "pending"
+    },
+    {
+      "code": "sl",
+      "language": "Slovenščina",
+      "guide": "sl.md",
+      "coverage": "guide-only",
+      "fullText": null,
+      "fullTextSha256": null,
+      "nativeReview": "pending",
+      "legalReview": "pending"
+    },
+    {
+      "code": "hu",
+      "language": "Magyar",
+      "guide": "hu.md",
+      "coverage": "guide-only",
+      "fullText": null,
+      "fullTextSha256": null,
+      "nativeReview": "pending",
+      "legalReview": "pending"
+    },
+    {
+      "code": "ro",
+      "language": "Română",
+      "guide": "ro.md",
+      "coverage": "guide-only",
+      "fullText": null,
+      "fullTextSha256": null,
+      "nativeReview": "pending",
+      "legalReview": "pending"
+    },
+    {
+      "code": "bg",
+      "language": "Български",
+      "guide": "bg.md",
+      "coverage": "guide-only",
+      "fullText": null,
+      "fullTextSha256": null,
+      "nativeReview": "pending",
+      "legalReview": "pending"
+    },
+    {
+      "code": "el",
+      "language": "Ελληνικά",
+      "guide": "el.md",
+      "coverage": "guide-only",
+      "fullText": null,
+      "fullTextSha256": null,
+      "nativeReview": "pending",
+      "legalReview": "pending"
+    },
+    {
+      "code": "sv",
+      "language": "Svenska",
+      "guide": "sv.md",
+      "coverage": "guide-only",
+      "fullText": null,
+      "fullTextSha256": null,
+      "nativeReview": "pending",
+      "legalReview": "pending"
+    },
+    {
+      "code": "da",
+      "language": "Dansk",
+      "guide": "da.md",
+      "coverage": "guide-only",
+      "fullText": null,
+      "fullTextSha256": null,
+      "nativeReview": "pending",
+      "legalReview": "pending"
+    },
+    {
+      "code": "fi",
+      "language": "Suomi",
+      "guide": "fi.md",
+      "coverage": "guide-only",
+      "fullText": null,
+      "fullTextSha256": null,
+      "nativeReview": "pending",
+      "legalReview": "pending"
+    },
+    {
+      "code": "uk",
+      "language": "Українська",
+      "guide": "uk.md",
+      "coverage": "guide-only",
+      "fullText": null,
+      "fullTextSha256": null,
+      "nativeReview": "pending",
+      "legalReview": "pending"
+    },
+    {
+      "code": "tr",
+      "language": "Türkçe",
+      "guide": "tr.md",
+      "coverage": "guide-only",
+      "fullText": null,
+      "fullTextSha256": null,
+      "nativeReview": "pending",
+      "legalReview": "pending"
+    },
+    {
+      "code": "ar",
+      "language": "العربية",
+      "guide": "ar.md",
+      "coverage": "guide-only",
+      "fullText": null,
+      "fullTextSha256": null,
+      "nativeReview": "pending",
+      "legalReview": "pending"
+    },
+    {
+      "code": "ja",
+      "language": "日本語",
+      "guide": "ja.md",
+      "coverage": "guide-only",
+      "fullText": null,
+      "fullTextSha256": null,
+      "nativeReview": "pending",
+      "legalReview": "pending"
+    },
+    {
+      "code": "ko",
+      "language": "한국어",
+      "guide": "ko.md",
+      "coverage": "guide-only",
+      "fullText": null,
+      "fullTextSha256": null,
+      "nativeReview": "pending",
+      "legalReview": "pending"
+    },
+    {
+      "code": "zh-Hans",
+      "language": "简体中文",
+      "guide": "zh-Hans.md",
+      "coverage": "guide-only",
+      "fullText": null,
+      "fullTextSha256": null,
+      "nativeReview": "pending",
+      "legalReview": "pending"
+    },
+    {
+      "code": "hi",
+      "language": "हिन्दी",
+      "guide": "hi.md",
+      "coverage": "guide-only",
+      "fullText": null,
+      "fullTextSha256": null,
+      "nativeReview": "pending",
+      "legalReview": "pending"
+    }
+  ],
+  "allLegalReviewsComplete": false
+}

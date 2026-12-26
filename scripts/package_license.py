@@ -5,17 +5,12 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 def entries():
-    fixed = {"LICENSE-MITCRL-DRAFT.txt":"LICENSE-MITCRL",
-             "MITCRL-POLICY.json":"MITCRL-POLICY.json",
-             "RIGHTS-NOTICE.md":"RIGHTS-NOTICE.md",
-             "README.md":"docs/en/UNIVERSAL-USE.md",
-             "LICENSING.md":"LICENSING.md"}
+    fixed = {"MITCRL-LICENSE-DRAFT.txt":"licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-1.txt",
+             "README.md":"docs/en/STANDALONE-NOAI.md",
+             "archive/earlier-configurable-draft.txt":"LICENSE-MITCRL"}
     result = {name:(ROOT/file).read_bytes() for name,file in fixed.items()}
     for path in sorted((ROOT/"docs/licenses").glob("*.md")):
-        result["languages/"+path.name]=path.read_bytes()
-    result["languages/catalog.json"]=(ROOT/"docs/licenses/catalog.json").read_bytes()
-    for path in sorted((ROOT/"schemas").glob("*.json")):
-        result["schemas/"+path.name]=path.read_bytes()
+        result["archive/languages/"+path.name]=path.read_bytes()
     return result
 
 def package(destination):

@@ -94,6 +94,9 @@
     <loc>https://mitcrl.com/languages/pl.html</loc>
   </url>
   <url>
+    <loc>https://mitcrl.com/languages/pt-full-draft.html</loc>
+  </url>
+  <url>
     <loc>https://mitcrl.com/languages/pt.html</loc>
   </url>
   <url>
@@ -131,8 +134,5 @@
   </url>
   <url>
     <loc>https://mitcrl.com/verify.html</loc>
-  </url>
-  <url>
-    <loc>https://mitcrl.com/languages/pt-full-draft.html</loc>
   </url>
 </urlset>

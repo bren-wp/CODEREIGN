@@ -42,3 +42,5 @@ Français: [Traduction intégrale informative](fr-full-draft.md) — information
 Italiano: [Traduzione integrale informativa](it-full-draft.md) — informational full-text translation, not legally reviewed.
 
 Português: [Tradução informativa integral](pt-full-draft.md) — informational full-text translation, not legally reviewed.
+
+[Translation review framework](TRANSLATION-REVIEW.md) · [Exact-byte status ledger](translation-status.json).

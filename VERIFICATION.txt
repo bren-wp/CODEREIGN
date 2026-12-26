@@ -19,3 +19,7 @@ Current documentation candidate: 26 localized explanatory guides and offline pag
 2026-12-26: local v0.2.7 candidate universal ZIP and browser ZIP independently verified by Python zipfile (CRC, names, exact canonical bytes, UTF-8 project name and policy SHA-256); 26 language guides included. Platform CI, actual browser/device acceptance, legal approval and live hosting remain required. Prior v0.2.6 PR CI #25 passed all platforms; push CI #24 was still waiting for macOS at last check.
 
 2026-12-26: prior v0.2.7 push CI #26 and PR CI #27 passed Linux/Windows; macOS remained queued. v0.2.8 adds signed revocation snapshots, three explicit WITH exception pairs, a sixth complete informational translation (Portuguese), and new regression tests. Local Python/Node tests passed; Go compiler unavailable locally; exact latest-head matrix and release publication remain unverified.
+
+2026-12-26: previous PR CI #29 completed successfully on all three platforms; push CI #28 macOS remained queued. Owner clarified MITCRL is a license and does not require separate OS jobs. v0.2.9 uses one portable validation job on exact PR HEAD, no platform-specific build, and guarded PR-only prerelease. Local one-file generator, public archive without JSON and translation ledger passed. Publication, final legal review and live domain remain unverified.
+
+Owner clarified no standalone OS jobs, programs or JSON in public license use. Public text generator and ZIP acceptance pass; current standalone English text and prior-draft translations must not be conflated.

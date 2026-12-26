@@ -8,7 +8,7 @@
 - Legal review gate before stable CRL text; distinguish MIT tooling from source-available CRL drafts. Never claim legal enforcement guarantees or trademark clearance.
 - Strict schema validation, bounded untrusted file parsing, no network by default; do not upload private code, store secrets or follow symlinks in scanners without explicit consent.
 - Least privilege CI, pinned reviewed actions before stable release, SBOM, checksums, signed artifacts, regression test coverage and deterministic output.
-- Verify Windows, Linux, macOS, accessibility, mobile, localization, security, license interoperability and measured performance before stable release.
+- Verify the platform-independent license files, browser website, accessibility, localization, security, license interoperability and measured performance before stable release. Do not require separate operating-system jobs or desktop builds.
 - Every module must have tests and real acceptance evidence. Clearly mark unimplemented capabilities.
 - Mandatory Strict Feature Freeze is active now; prioritize completing existing functions, security and stability; no new feature scope before v1.0.0.
 - Keep branding/DOMAIN-STRATEGY.md and docs/en/MASTER-SPECIFICATION.md as permanent product criteria. Domain selection, ownership, trademark checks and actual acquisition are distinct; never advertise unowned domains.
@@ -17,4 +17,6 @@
 
 - Official public domain: mitcrl.com only. MITCRL is not represented as a registered trademark; owner reports no other identical registered mark. Do not claim independent trademark clearance, DNS control or deployment without evidence.
 
-- License-first universal distribution: plain text, portable policy and notices, universal ZIP and complete static website ZIP. No OS-specific executable release assets unless explicitly requested; keep CLI optional and verify it through cross-platform CI.
+- License-first universal distribution: plain text, portable policy and notices, universal ZIP and complete static website ZIP. No OS-specific executable release assets unless explicitly requested; keep CLI optional and test supporting code on the single universal CI runner without building platform-specific applications.
+
+- Public MITCRL adoption must use one plain-text license, without required machine-readable files or applications. Public website and license release contain no JSON files or executables. Preserve historical internal development fixtures outside the public website and identify earlier drafts/translations as archival.

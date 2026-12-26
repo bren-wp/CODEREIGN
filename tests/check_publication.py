@@ -26,7 +26,7 @@ parser = Links()
 parser.feed((site / "index.html").read_text(encoding="utf-8"))
 for link in parser.links:
     if not link.startswith(("#", "https:", "mailto:")):
-        assert (site / link).is_file(), link
+        assert (site / link.split("#",1)[0]).is_file(), link
 assert "https://brendigo.com" in parser.links
 assert "mailto:info@brendigo.com" in parser.links
 assert "mitcrl-license-draft.txt" in parser.links

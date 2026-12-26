@@ -59,3 +59,11 @@ Initial draft foundation and detailed strategy: policy schema, validator, inspec
 - Three curated SPDX WITH exception pairs supported conservatively with per-branch manual review and references.
 - Portuguese full informational translation (six full translations total, 26 guides); no legal approval claim.
 - CLI version aligned; superseded new workflow runs cancel by ref; universal release layout unchanged. Previous queued prerelease is not claimed published.
+
+## 0.2.9-dev — license-first validation
+- Plain-text draft download is the primary website action; ZIP and optional browser evidence verifier are supplementary.
+- Single universal content-validation job, no OS matrix and no executable build or platform archive. Same-repository PR #3 exact head gates the development prerelease; no duplicate push CI on the development branch.
+- Local browser Ed25519 manifest signature, exact work/policy/issuer checks, duplicate-key rejection and size bounds. No consent/revocation or legal authority claim from browser.
+- 26-language exact-byte translation ledger and independent review framework; six full informational translations, 19 remaining, no false approvals.
+- Separate original single-file standalone NoAI consultation proposal with explicit AI exclusions, no mandatory policy or runtime; immutable configurable draft 4 remains unchanged.
+- Standalone English proposal is now the primary public text; previous configurable draft and its translations are archival.

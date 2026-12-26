@@ -1,0 +1,102 @@
+MIT + Creator Rights License (MITCRL) — Standalone NoAI
+Version 1.0 — CONSULTATION DRAFT 1
+Proposed identifier: LicenseRef-MITCRL-Standalone-NoAI-1.0-draft-1
+Project: MITCRL — https://mitcrl.com
+Publisher designation: Brendigo LTD (owner-supplied; legal status unverified)
+
+IMPORTANT: This is a non-operative consultation proposal, not a grant of
+rights. Do not replace an existing LICENSE with this draft. The following
+terms are proposed for a finalized version, after legal review and express
+adoption by an authorized rights holder. No policy file, software or
+external service is proposed as a prerequisite to the standalone grant.
+
+Copyright (c) [year] [rights holder]
+Covered Work: [project or precisely identified material]
+
+1. Scope
+The Work is the material identified above to which the authorized rights
+holder expressly applies the finalized license, excluding third-party
+material, independently created material and rights the holder does not
+control. A Recipient is a person or entity receiving the Work. The grant
+below concerns only rights the holder is legally entitled to license.
+
+2. Ordinary rights
+Subject to the conditions of this license, the holder grants Recipients
+a worldwide, nonexclusive, royalty-free permission under the holder's
+copyright to use, reproduce, modify, combine, publish, distribute and
+sell copies of the Work and adaptations for ordinary non-AI purposes.
+The grant does not authorize an AI activity as defined in section 3.
+No patent, trademark or unrelated right is granted by implication.
+
+3. Express exclusion of AI activities
+The Recipient MUST NOT exercise rights in the Work under this license
+for any AI activity. An AI activity means use of the Work in connection
+with an artificial intelligence or machine-learning system for any of
+the following purposes:
+
+(a) inference, prompt or context ingestion, AI assistance or generation;
+(b) training or fine-tuning, including model adaptation;
+(c) assembling, preparing or enriching training or evaluation datasets;
+(d) embedding, indexing or retrieval for AI, including retrieval-augmented
+    generation;
+(e) testing, evaluating or benchmarking AI systems;
+(f) model distillation or other transfer of learned capabilities;
+(g) collecting, scraping, copying, preprocessing, tokenizing, storing,
+    retaining, disclosing or transferring the Work for any such purpose.
+
+The exclusion applies to local, remote, direct, indirect, self-hosted,
+commercial and noncommercial AI use, regardless of the identity of the
+model provider, operator or intermediary. A Recipient must not supply
+the Work to another party for an excluded AI purpose or intentionally
+evade the condition by relabeling or dividing an activity. Ordinary
+non-AI compilation, execution, formatting and search are not excluded
+merely because automated.
+
+All rights controlled by the holder for excluded AI activities are
+expressly reserved, including text and data mining where reservation is
+permitted by applicable law. Public availability, silence, repository
+access, a robot directive, a technical capability or a machine-readable
+statement alone does not grant permission for an excluded activity.
+Separate express permission from an authorized holder or an applicable
+legal exception may independently authorize an otherwise reserved act.
+
+4. Notices and distribution
+Recipients distributing the Work, substantial portions or adaptations
+must preserve the applicable copyright notice, the complete finalized
+license text and its version, and identify any changes when necessary
+to avoid misleading downstream recipients. Recipients may not grant
+rights to protected material beyond those received. Independent works
+and third-party components retain their own terms; unrelated private
+source is not required to be disclosed. An optional machine-readable
+notice may reflect the license but cannot weaken its terms.
+
+5. Existing rights and law
+Nothing in the license restricts conduct that mandatory law permits,
+or excludes an exception that cannot be waived, including applicable
+scientific research exceptions. Previously valid grants and independent
+rights are unaffected. Publication of a new license does not amend
+prior agreements, contributor grants or third-party licenses. Rights
+holders must ensure they control the rights they propose to license.
+
+6. Breach and remedy
+A material breach of the conditions is outside the proposed grant to
+the extent determined under applicable law. The holder should provide
+specific notice and a reasonable opportunity to investigate and cure
+a remediable breach. The applicable notice, cure, termination and
+reinstatement provisions require final legal review. Automated findings
+or allegations alone do not establish infringement. Mandatory remedies
+and lawfully accrued rights remain unaffected.
+
+7. Warranty and liability
+Subject to mandatory law, the Work is provided without assurances of
+fitness, accuracy, availability or noninfringement. The final limitation
+of liability, governing law, competent forum and severability provisions
+require legal review before adoption. No affiliation, endorsement or
+certification is implied.
+
+8. Version and interpretation
+This standalone consultation version remains immutable after publication.
+Revisions require a new version and separate adoption by the holder.
+Informational translations do not supersede a finalized original text.
+An optional signature or manifest can establish technical evidence but
+does not establish legal authority or validity of a grant.
