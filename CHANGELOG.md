@@ -53,3 +53,9 @@ Initial draft foundation and detailed strategy: policy schema, validator, inspec
 - Portable release assets: universal license ZIP (26 language guides, available full translations, schemas), full static website ZIP, plain-text draft and checksums. No OS-specific executable archives; existing releases unchanged.
 - Windows, Linux and macOS remain CI verification targets for optional CLI and portable packages, not licensing restrictions.
 - Strict feature freeze active; legal, domain, browser/device and stable-release gates remain open.
+
+## 0.2.8-dev — authenticated rights and compatibility hardening
+- Native signed revocation snapshot evaluation with exact manifest and consent binding, fixed validity limit, bounded unique entries and explicit latest-snapshot limitation.
+- Three curated SPDX WITH exception pairs supported conservatively with per-branch manual review and references.
+- Portuguese full informational translation (six full translations total, 26 guides); no legal approval claim.
+- CLI version aligned; superseded new workflow runs cancel by ref; universal release layout unchanged. Previous queued prerelease is not claimed published.

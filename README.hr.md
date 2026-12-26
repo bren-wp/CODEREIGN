@@ -27,7 +27,7 @@ MITCRL je tekstualna licenca neovisna o platformi: web, Android, iOS, Windows, m
 3. Preuzmite jedan projektni ZIP s neizmijenjenim nacrtom, JSON politikom, SHA-256 obavijesti i uputama. Napredne dozvole su neobavezne.
 4. Prije primjene finalne licence provjerite autorstvo i postojeća prava. Ne zamjenjujte postojeću licencu nacrtom.
 
-[Izdanja](https://github.com/bren-wp/CODEREIGN/releases) od v0.2.7-dev predviđena su za univerzalni licencni ZIP, web ZIP, tekst licence i kontrolne zbrojeve, bez zasebnih aplikacija po operacijskim sustavima. CLI ostaje neobavezan iz izvornog koda. [Univerzalne upute](docs/en/UNIVERSAL-USE.md) · [Web hosting](docs/en/WEBSITE-DEPLOYMENT.md).
+[Izdanja](https://github.com/bren-wp/CODEREIGN/releases) od univerzalnog razvojnog kandidata predviđena su za univerzalni licencni ZIP, web ZIP, tekst licence i kontrolne zbrojeve, bez zasebnih aplikacija po operacijskim sustavima. CLI ostaje neobavezan iz izvornog koda. [Univerzalne upute](docs/en/UNIVERSAL-USE.md) · [Web hosting](docs/en/WEBSITE-DEPLOYMENT.md).
 
 <img src="branding/readme/rights-flow.svg" alt="Odabir politike, povezivanje, provjera i pravno prihvaćanje" width="100%">
 

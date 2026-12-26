@@ -9,7 +9,7 @@ Current scope: all 30 chapters and 12 modules, no substitutions. This matrix rec
 | 3 | Rights definitions | Draft 4 explicit seven AI purposes plus linked activity; verify legal scope. |
 | 4 | Schemas | 0.1.0 / 0.2.0 strict validation; schema/Go consistency and malformed fixtures. |
 | 5 | AI policy | NoAI and configurable implemented; pass signed-consent and downgrade regression tests. |
-| 6 | Compatibility | Conservative bare-ID and bounded AND/OR expression findings; WITH exceptions and broader evidence pending. |
+| 6 | Compatibility | Conservative bare-ID and bounded AND/OR expression findings; three curated WITH pairs marked for manual review; broader coverage pending. |
 | 7 | Generator | Offline EN/HR generator; independent browser/accessibility verification. |
 | 8 | Studio | Partial generator only; complete persistent local editor before acceptance. |
 | 9 | CLI | Implemented current commands; latest-head native binaries and tests on three OSes. |
@@ -17,7 +17,7 @@ Current scope: all 30 chapters and 12 modules, no substitutions. This matrix rec
 | 11 | Dependencies | Pending; verified dependency graph and declared license provenance. |
 | 12 | SPDX/CycloneDX | Pending; interoperable outputs; custom identifiers never represented as listed SPDX IDs. |
 | 13 | CI | Three-platform workflow; require successful exact latest-head run. |
-| 14 | Signatures | Detached manifest and consent verification with pinned issuer key implemented; identity, revocation and release signing pending. |
+| 14 | Signatures | Detached manifest and consent verification with pinned issuer key implemented; signed bounded revocation snapshots implemented; latest-snapshot verification, identity, release signing and Go CI pending. |
 | 15 | Integrity | SHA-256 work/policy bindings and exact draft mirrors; v0.3.0 binds exact draft license and issuer key; finalized license scope binding remains pending. |
 | 16 | Versions | Immutable draft archive and guarded prerelease; verify published artifacts. |
 | 17 | TDM reservations | Draft reservation clause; legal and hosting-specific machine-readable signal review. |
@@ -25,7 +25,7 @@ Current scope: all 30 chapters and 12 modules, no substitutions. This matrix rec
 | 19 | Pulse | Pending; only factual deduplicated analytics, no fabricated activity. |
 | 20 | Commercial permissions | Draft profile; executed agreement lifecycle and authority review pending. |
 | 21 | SDK / API | Pending; versioned interoperability and access-control tests. |
-| 22 | Web and languages | Static bilingual generator and review notice; full license reader, nine-clause guide, comparison, adoption checklist and reference pages; 26 explanatory guides, five full informational translations and reproducible static deployment ZIP; reviewed full translations and live publication pending. |
+| 22 | Web and languages | Static bilingual generator and review notice; full license reader, nine-clause guide, comparison, adoption checklist and reference pages; 26 explanatory guides, six full informational translations and reproducible static deployment ZIP; reviewed full translations and live publication pending. |
 | 23 | Documentation | CLI, guides, README, matrix and localized pages; independent accuracy and localization review pending. |
 | 24 | SEO | Semantic source; mitcrl.com canonical metadata and sitemap implemented; verify live indexing and domain control. |
 | 25 | Accessibility | Semantic HTML, focus and RTL guides; independently test WCAG-related requirements. |
@@ -41,7 +41,7 @@ Current scope: all 30 chapters and 12 modules, no substitutions. This matrix rec
 |---|---|
 | License | Draft license and profiles; not legally operative |
 | Studio | Partial offline editor |
-| Generator | Draft JSON export |
+| Generator | Universal project ZIP and individual draft JSON export |
 | CLI | Native Go commands |
 | Scanner | Pending |
 | Shield | Partial CI and strict policy checks; no enforcement of external actors |

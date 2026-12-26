@@ -50,7 +50,7 @@ for item in catalog:
     if code == "ar":
         assert 'dir="rtl"' in page.read_text(encoding="utf-8")
 
-for code in ("hr","de","es","fr","it"):
+for code in ("hr","de","es","fr","it","pt"):
     full = root / "docs/licenses" / f"{code}-full-draft.md"
     page = root / "website/languages" / f"{code}-full-draft.html"
     assert len(re.findall(r"^## [1-9]\.",full.read_text(encoding="utf-8"),re.M)) == 9

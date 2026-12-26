@@ -40,3 +40,5 @@ Español: [Traducción informativa completa](es-full-draft.md) — informational
 Français: [Traduction intégrale informative](fr-full-draft.md) — informational full-text translation, not legally reviewed.
 
 Italiano: [Traduzione integrale informativa](it-full-draft.md) — informational full-text translation, not legally reviewed.
+
+Português: [Tradução informativa integral](pt-full-draft.md) — informational full-text translation, not legally reviewed.

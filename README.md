@@ -22,9 +22,9 @@ MITCRL proposes a clear boundary between ordinary development and AI processing.
 |---|---|
 | 🛡️ NoAI | Explicit prohibition of all seven recorded AI purposes, including local and remote assistance. |
 | 🎛️ Configurable rights | Independent allowed, restricted, consent-required and unspecified declarations. |
-| 🔏 Consent authentication | Detached Ed25519 manifest and consent verification plus subject, purpose, exact license and time checks. |
+| 🔏 Consent authentication | Detached Ed25519 manifest and consent verification, pinned issuer, exact scope and optional signed revocation snapshot checks. |
 | 🧾 Integrity | SHA-256 linkage of exact work and policy bytes; checksums are not ownership evidence. |
-| 🔍 Compatibility | Conservative bounded AND/OR and operation-specific findings; unknown and manual review when not established. |
+| 🔍 Compatibility | Conservative bounded AND/OR/WITH and operation-specific findings; unknown and manual review when not established. |
 | 🌐 Multilingual guides | 26 offline language guides; English is the canonical consultation text. |
 | 💻 Local tooling | Go CLI and static HTML/CSS/JavaScript policy builder; no mandatory network. |
 
@@ -51,7 +51,7 @@ MITCRL is platform-independent license text, not an operating-system application
 3. Download one project review ZIP with the exact draft, JSON rights policy, SHA-256-bound notice and instructions. No CLI, installation, account or backend is required.
 4. Keep existing licenses and obtain appropriate legal approval before adopting finalized terms.
 
-**Release downloads:** [Development releases](https://github.com/bren-wp/CODEREIGN/releases) provide a universal license review ZIP, complete static website ZIP, plain text draft and checksums from v0.2.7-dev onward. Platform-specific application archives are no longer the primary distribution and are not published in the new release. Existing releases are preserved. See [universal use](docs/en/UNIVERSAL-USE.md) and [website deployment](docs/en/WEBSITE-DEPLOYMENT.md).
+**Release downloads:** [Development releases](https://github.com/bren-wp/CODEREIGN/releases) provide a universal license review ZIP, complete static website ZIP, plain text draft and checksums from the universal development candidate onward. Platform-specific application archives are no longer the primary distribution and are not published in the new release. Existing releases are preserved. See [universal use](docs/en/UNIVERSAL-USE.md) and [website deployment](docs/en/WEBSITE-DEPLOYMENT.md).
 
 The optional [Go CLI](docs/en/CLI-REFERENCE.md) remains available from source for developer verification, not required for using license files. No claim is made that every device/browser has been tested. The browser package requires a modern browser with SHA-256 support; separate text and JSON downloads remain available.
 
@@ -61,7 +61,7 @@ The optional [Go CLI](docs/en/CLI-REFERENCE.md) remains available from source fo
 
 [English](docs/licenses/en.md) · [Hrvatski](docs/licenses/hr.md) · [Deutsch](docs/licenses/de.md) · [Français](docs/licenses/fr.md) · [Español](docs/licenses/es.md) · [Italiano](docs/licenses/it.md) · [Português](docs/licenses/pt.md) · [Nederlands](docs/licenses/nl.md) · [Polski](docs/licenses/pl.md) · [Čeština](docs/licenses/cs.md) · [Slovenčina](docs/licenses/sk.md) · [Slovenščina](docs/licenses/sl.md) · [Magyar](docs/licenses/hu.md) · [Română](docs/licenses/ro.md) · [Български](docs/licenses/bg.md) · [Ελληνικά](docs/licenses/el.md) · [Svenska](docs/licenses/sv.md) · [Dansk](docs/licenses/da.md) · [Suomi](docs/licenses/fi.md) · [Українська](docs/licenses/uk.md) · [Türkçe](docs/licenses/tr.md) · [العربية](docs/licenses/ar.md) · [日本語](docs/licenses/ja.md) · [한국어](docs/licenses/ko.md) · [简体中文](docs/licenses/zh-Hans.md) · [हिन्दी](docs/licenses/hi.md).
 
-[Browse all language guides on the website](website/languages/index.html). These are localized explanatory summaries, not full legally reviewed translations or operative license versions. Full informational translations in [Croatian](docs/licenses/hr-full-draft.md), [German](docs/licenses/de-full-draft.md), [Spanish](docs/licenses/es-full-draft.md), [French](docs/licenses/fr-full-draft.md) and [Italian](docs/licenses/it-full-draft.md) are also available, pending legal and native-language review. The existing generator UI is English/Croatian.
+[Browse all language guides on the website](website/languages/index.html). These are localized explanatory summaries, not full legally reviewed translations or operative license versions. Full informational translations in [Portuguese](docs/licenses/pt-full-draft.md), [Croatian](docs/licenses/hr-full-draft.md), [German](docs/licenses/de-full-draft.md), [Spanish](docs/licenses/es-full-draft.md), [French](docs/licenses/fr-full-draft.md) and [Italian](docs/licenses/it-full-draft.md) are also available, pending legal and native-language review. The existing generator UI is English/Croatian.
 
 ## 📚 Documentation
 

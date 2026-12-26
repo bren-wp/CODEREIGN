@@ -10,6 +10,7 @@ type Result struct{
  References []string `json:"references"`
  LegalConclusion bool `json:"legalConclusion"`
  BranchesExamined int `json:"branchesExamined,omitempty"`
+ ExceptionReviewBranches int `json:"exceptionReviewBranches,omitempty"`
  PotentialConflictBranches int `json:"potentialConflictBranches,omitempty"`
 }
 func standard(s string)bool{switch s{case "MIT","Apache-2.0","BSD-2-Clause","BSD-3-Clause","GPL-2.0-only","GPL-2.0-or-later","GPL-3.0-only","GPL-3.0-or-later","AGPL-3.0-only","AGPL-3.0-or-later":return true};return false}
