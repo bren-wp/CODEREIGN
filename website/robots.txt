@@ -1,2 +1,0 @@
-# Crawl metadata does not grant rights or permission for AI use.
-Sitemap: https://mitcrl.com/sitemap.xml

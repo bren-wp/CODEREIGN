@@ -1,42 +1,62 @@
 MIT + Creator Rights License (MITCRL) — Standalone NoAI
-Version 1.0 — CONSULTATION DRAFT 2
-Proposed identifier: LicenseRef-MITCRL-Standalone-NoAI-1.0-draft-2
-Project: MITCRL — https://mitcrl.com
-Publisher designation: Brendigo LTD (owner-supplied; legal status unverified)
+Version 1.0 — CONSULTATION DRAFT 5
+Proposed SPDX-License-Identifier: LicenseRef-MITCRL-Standalone-NoAI-1.0-draft-5
+Source-available license proposal (not OSI-approved).
 
 IMPORTANT: This is a non-operative consultation proposal, not a grant of
 rights. Do not replace an existing LICENSE with this draft. The following
 terms are proposed for a finalized version, after legal review and express
-adoption by an authorized rights holder. No policy file, software or
-external service is proposed as a prerequisite to the standalone grant.
+adoption by an authorized rights holder. The proposed grant requires the complete license text, not an
+account, application, or additional configuration file.
 
 Copyright (c) [year] [rights holder]
 Covered Work: [project or precisely identified material]
 
-1. Scope
-The Work is the material identified above to which the authorized rights
-holder expressly applies the finalized license, excluding third-party
-material, independently created material and rights the holder does not
-control. A Recipient is a person or entity receiving the Work. The grant
-below concerns only rights the holder is legally entitled to license.
+1. Scope and covered material
+The Work means the identified material to which the authorized rights
+holder applies the finalized license. The holder is the person or
+entity legally entitled to grant the relevant rights. The Work may include software, source
+code, documentation, research, images, text, datasets, model weights,
+benchmarks, configurations and other protected material. A Covered Copy is the Work or any whole or
+partial reproduction,
+extract, adaptation, dataset, synthetic example, model artifact or
+other material to the extent it embodies protected content of the
+Work or exercises a database right controlled by the holder. A model
+or output is not automatically a Covered Copy merely because the Work
+was used in its development.
+Independent material, third-party rights, facts and ideas not protected
+by applicable law, and unrelated applications are not brought within
+this license merely by association. A Recipient is any person or entity receiving
+or exercising licensed rights in the Work. An AI system is a computational system that uses
+learned models or machine inference to generate, predict, classify,
+recommend, decide or otherwise derive results from inputs. Ordinary
+deterministic tools performing only non-AI operations are not AI
+systems for those operations. The grant reaches only rights the holder is legally entitled to license.
 
 2. Ordinary rights
-Subject to the conditions of this license, the holder grants Recipients
-a worldwide, nonexclusive, royalty-free permission under the holder's
-copyright to use, reproduce, modify, combine, publish, distribute and
-sell copies of the Work and adaptations for ordinary non-AI purposes.
+Subject to these conditions, the holder grants Recipients worldwide,
+nonexclusive permission without fee, under the copyright and database
+rights the holder controls, for the duration of those rights unless
+terminated under section 6, to use, reproduce, modify, adapt, combine,
+publish, display, perform, communicate or make available to the public,
+distribute, extract and reutilize database contents, sublicense on
+these same terms and sell Covered Copies for
+ordinary non-AI purposes.
 The grant does not authorize an AI activity as defined in section 3.
 No patent, trademark or unrelated right is granted by implication.
+Nonwaivable moral rights and independently applicable privacy and
+personality rights remain unaffected.
 
 3. Express exclusion of AI activities
 The Recipient MUST NOT exercise rights in the Work under this license
-for any AI activity. An AI activity means use of the Work in connection
-with an artificial intelligence or machine-learning system for any of
-the following purposes:
+for any AI activity. An AI activity means use of a Covered Copy in connection
+with an AI system for any of the following purposes, including
+functionally equivalent activities:
 
 (a) inference, prompt or context ingestion, AI assistance or generation;
 (b) training or fine-tuning, including model adaptation;
-(c) assembling, preparing or enriching training or evaluation datasets;
+(c) assembling, preparing or enriching training or evaluation datasets,
+    including synthetic examples that reproduce protected material;
 (d) embedding, indexing or retrieval for AI, including retrieval-augmented
     generation;
 (e) testing, evaluating or benchmarking AI systems;
@@ -46,9 +66,13 @@ the following purposes:
 
 The exclusion applies to local, remote, direct, indirect, self-hosted,
 commercial and noncommercial AI use, regardless of the identity of the
-model provider, operator or intermediary. A Recipient must not supply
-the Work to another party for an excluded AI purpose or intentionally
-evade the condition by relabeling or dividing an activity. Ordinary
+model provider, operator or intermediary. Free, paid, public, private,
+open-weight and proprietary systems are treated alike. Even temporary
+prompt submission or session-only inference for a Recipient is outside
+the grant. Mere public hosting without purposeful provision for an AI
+activity does not by itself violate this condition. A Recipient must
+not knowingly supply the Work for an excluded AI purpose or intentionally evade the condition through proxies,
+outsourcing, relabeling, transformation or splitting an activity. Ordinary
 non-AI compilation, execution, formatting and search are not excluded
 merely because automated.
 
@@ -61,11 +85,20 @@ Separate express permission from an authorized holder or an applicable
 legal exception may independently authorize an otherwise reserved act.
 
 4. Notices and distribution
-Recipients distributing the Work, substantial portions or adaptations
-must preserve the applicable copyright notice, the complete finalized
-license text and its version, and identify any changes when necessary
-to avoid misleading downstream recipients. Recipients may not grant
-rights to protected material beyond those received. Independent works
+Recipients distributing Covered Copies must preserve the applicable copyright notice, the complete finalized
+license text and its version, including any associated rights-management information identifying the
+Work or holder, and identify changes where needed to prevent deception.
+When exercising licensed rights, Recipients must not knowingly remove,
+falsify or conceal required notices or rights-management information,
+including during copying or processing, except as authorized by the
+holder or applicable law. Recipients may not grant rights to protected material beyond those
+received. Each downstream Recipient receives an offer of these same
+permissions directly from the holder, subject to these conditions;
+a sublicense must not relax or obscure them. A Recipient using an
+agent or contractor must inform it of applicable restrictions and
+must not authorize or direct an act the Recipient could not perform
+under this license. No party is strictly liable for an unrelated
+third party's independent acts merely by distributing the Work. Independent works
 and third-party components retain their own terms; unrelated private
 source is not required to be disclosed. A machine-readable reservation may reflect the license but cannot
 weaken its terms. Where the applicable law requires such a reservation
@@ -73,9 +106,11 @@ for publicly accessible material, the holder must make it in an
 appropriate manner to rely on that reservation under that law.
 
 5. Existing rights and law
-Nothing in the license restricts conduct that mandatory law permits,
-or excludes an exception that cannot be waived, including applicable
-scientific research exceptions. Previously valid grants and independent
+This license does not restrict acts independently authorized by law,
+including applicable scientific research exceptions, nor does it
+waive exceptions that cannot lawfully be waived. Where an exception
+depends on the absence of an effective rights reservation, section 3
+reserves rights to the extent allowed by applicable law. Previously valid grants and independent
 rights are unaffected. Publication of a new license does not amend
 prior agreements, contributor grants or third-party licenses. Rights
 holders must ensure they control the rights they propose to license.
@@ -88,7 +123,7 @@ to that Recipient terminate upon the breach, to the extent permitted
 by applicable law.
 
 A Recipient must stop the unauthorized conduct and, so far as lawful
-and reasonably within its control, remedy the breach. For a first
+and reasonably within its control, remedy the breach. For a first unintentional
 material breach that can be fully remedied, the permissions are
 automatically reinstated from the date of remedy if the Recipient
 remedies the breach within 30 calendar days after becoming aware of
@@ -133,6 +168,9 @@ endorsement or certification is implied.
 8. Version and interpretation
 This standalone consultation version remains immutable after publication.
 Revisions require a new version and separate adoption by the holder.
-Informational translations do not supersede a finalized original text.
-An optional signature or manifest can establish technical evidence but
-does not establish legal authority or validity of a grant.
+English is the authoritative text, subject to mandatory law.
+
+Anyone may reproduce, share and use this license template, including
+filling in its designated fields for review, without a fee. This permission concerns the text
+of the template only, not the Work. Altered legal terms must not be
+misrepresented as an unchanged MITCRL version.
