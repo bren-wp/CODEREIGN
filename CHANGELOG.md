@@ -85,3 +85,9 @@ Initial draft foundation and detailed strategy: policy schema, validator, inspec
 - Retained 26 complete informational language texts and the single-file generator. Simplified documentation, privacy and adoption guidance.
 - Hardened form initialization, local resource policy, package allowlists, malicious input tests and release permissions.
 - Independent legal, linguistic, hosting, trademark and security review remains pending.
+
+## v0.2.13-dev
+
+- Required real Chromium acceptance on the extracted website package for all 26 languages, offline and over local HTTP.
+- Added exact simulated single-file adoption and fail-closed checks for a missing script or disabled JavaScript, mobile layout and network requests.
+- Clarified evidence needed for independent legal, language, deployment and adoption review. No legal text was changed and no final approval is claimed.

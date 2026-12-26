@@ -29,3 +29,5 @@ Owner clarified no standalone OS jobs, programs or JSON in public license use. P
 2026-12-26: v0.2.10-dev CI #31 validation and prerelease jobs succeeded; release log confirmed https://github.com/bren-wp/CODEREIGN/releases/tag/v0.2.10-dev and three SHA-256 checks. v0.2.11-dev adds 14 translations, 26/26 structural coverage, multipart offline script regression and single-file generator validation. New latest-head CI required. Domain and registry RDAP unavailable via web lookup; no clearance or deployment claim.
 
 v0.2.12-dev: active scope reduced to text, static website and maintenance checks. 26 language texts remain unapproved. No independent rights, hosting or security certification is asserted.
+
+2026-12-26: v0.2.12-dev CI #34 succeeded; prerelease log confirmed https://github.com/bren-wp/CODEREIGN/releases/tag/v0.2.12-dev and three checksums. v0.2.13-dev requires a real Chromium/ChromeDriver test; missing driver prevents local execution. Official site and registry RDAP unavailable via web lookup. New latest-head CI and release evidence required.

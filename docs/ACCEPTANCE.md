@@ -51,3 +51,7 @@ Thirty development chapters and twelve modules are retained as a record. Retired
 | Docs | Current documentation, translations, review evidence |
 
 Stable release requires independent legal and native-language review, verified ownership and adoption, official website deployment, domain/trademark review, full security and browser acceptance, and verified publication. No automated merge. This is a scope and evidence record, not a certificate.
+
+## v0.2.13-dev evidence requirements
+
+Browser acceptance is now a mandatory latest-head test of the actual website ZIP in Chromium, covering all 26 language downloads offline and via local HTTP. A temporary project containing only LICENSE demonstrates the proposed one-file workflow; it does not demonstrate adoption of an approved license. Independent legal and linguistic approval, real adoption, external hosting, domain/trademark clearance and stable release remain mandatory. No change to immutable license text.

@@ -21,3 +21,9 @@ The included CNAME declares the selected target, not a DNS change or a Pages act
 ## AI rights and search
 
 The license text expresses the proposed reservations. Sitemap and robots metadata do not authorize AI use or establish legal compliance. The release is not proof of live publication.
+
+## Release acceptance
+
+The browser acceptance test runs the extracted website ZIP in Chromium through the runner's installed ChromeDriver. It checks all 26 downloads offline and via a local HTTP server, right-to-left Arabic display, language switching, input handling, mobile layout and a disabled form if a required script fails. The test uses fictional sample inputs and checks exact bytes. This is not a test of mitcrl.com or of actual license adoption.
+
+Live acceptance requires the approved host and domain control, successful HTTPS and certificate checks, correct canonical redirects, matching release bytes for each text and static file, and verification of actual response headers and browser behavior. A ZIP or DNS record alone does not establish deployment.

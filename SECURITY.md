@@ -20,3 +20,7 @@ Technical source checks cover current files, links, license bytes, browser scrip
 No license can compel every external AI service to comply. Access controls and lawful enforcement are separate.
 
 Local checks also screen for a limited set of recognizable credential patterns; this is not a full secret-history scan. A browser executable was unavailable in the local environment, so actual browser execution and deployed security headers are not verified.
+
+## Browser acceptance
+
+The release workflow now requires the real Chromium test of the extracted ZIP on a hosted runner with ChromeDriver. It checks local HTTP and file URLs, all 26 exact downloads, text-only rendering of special characters, invalid fields, disabled initialization on missing scripts, mobile layout and network requests. There is no skip or mock-success path when ChromeDriver is unavailable. The local environment does not have a usable browser/driver. Independent penetration testing and deployed response headers are still not verified.

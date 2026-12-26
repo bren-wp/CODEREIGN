@@ -12,7 +12,7 @@ jobs:
   test:
     name: Universal license, documentation and website
     timeout-minutes: 15
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -25,20 +25,22 @@ jobs:
       - run: node tests/check_text_generator.js
       - run: python3 tests/check_universal.py
       - run: python3 tests/check_security.py
+      - name: Real browser acceptance (no skipped test)
+        run: python3 tests/check_browser.py
       - name: Package development candidate
         if: github.event_name == 'pull_request' && github.event.pull_request.number == 4 && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'development/mitcrl-v0.2.6' && github.event.pull_request.base.ref == 'main'
         shell: bash
         run: |
           set -euo pipefail
           mkdir release-assets
-          python3 scripts/package_license.py release-assets/mitcrl-license-v0.2.12-dev.zip
-          python3 scripts/package_website.py release-assets/mitcrl-website-v0.2.12-dev.zip
+          python3 scripts/package_license.py release-assets/mitcrl-license-v0.2.13-dev.zip
+          python3 scripts/package_website.py release-assets/mitcrl-website-v0.2.13-dev.zip
           cp licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-1.txt release-assets/MITCRL-LICENSE-DRAFT.txt
-          (cd release-assets && sha256sum MITCRL-LICENSE-DRAFT.txt mitcrl-license-v0.2.12-dev.zip mitcrl-website-v0.2.12-dev.zip > SHA256SUMS.txt && sha256sum -c SHA256SUMS.txt)
+          (cd release-assets && sha256sum MITCRL-LICENSE-DRAFT.txt mitcrl-license-v0.2.13-dev.zip mitcrl-website-v0.2.13-dev.zip > SHA256SUMS.txt && sha256sum -c SHA256SUMS.txt)
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: github.event_name == 'pull_request' && github.event.pull_request.number == 4 && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'development/mitcrl-v0.2.6' && github.event.pull_request.base.ref == 'main'
         with:
-          name: mitcrl-development-v0.2.12
+          name: mitcrl-development-v0.2.13
           path: release-assets/
           if-no-files-found: error
           retention-days: 7
@@ -54,7 +56,7 @@ jobs:
       # No source checkout or execution of build scripts in the privileged job.
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
         with:
-          name: mitcrl-development-v0.2.12
+          name: mitcrl-development-v0.2.13
           path: release-assets
       - name: Verify and publish development prerelease
         env:
@@ -67,16 +69,16 @@ jobs:
           [[ "$CANDIDATE_SHA" =~ ^[0-9a-f]{40}$ ]]
           cd release-assets
           test "$(find . -mindepth 1 | wc -l)" -eq 4
-          for f in MITCRL-LICENSE-DRAFT.txt mitcrl-license-v0.2.12-dev.zip mitcrl-website-v0.2.12-dev.zip SHA256SUMS.txt; do
+          for f in MITCRL-LICENSE-DRAFT.txt mitcrl-license-v0.2.13-dev.zip mitcrl-website-v0.2.13-dev.zip SHA256SUMS.txt; do
             test -f "$f" && test ! -L "$f"
           done
-          sha256sum MITCRL-LICENSE-DRAFT.txt mitcrl-license-v0.2.12-dev.zip mitcrl-website-v0.2.12-dev.zip | cmp - SHA256SUMS.txt
+          sha256sum MITCRL-LICENSE-DRAFT.txt mitcrl-license-v0.2.13-dev.zip mitcrl-website-v0.2.13-dev.zip | cmp - SHA256SUMS.txt
           sha256sum -c SHA256SUMS.txt
           head="$(gh api "repos/$GH_REPO/git/ref/heads/development/mitcrl-v0.2.6" --jq .object.sha)"
           test "$head" = "$CANDIDATE_SHA"
           pr="$(gh api "repos/$GH_REPO/pulls/4" --jq '[.state,.head.sha,.head.repo.full_name,.head.ref,.base.ref] | join(" ")')"
           test "$pr" = "open $CANDIDATE_SHA $GH_REPO development/mitcrl-v0.2.6 main"
-          tags="$(gh api "repos/$GH_REPO/git/matching-refs/tags/v0.2.12-dev" --jq '.[].ref')"
+          tags="$(gh api "repos/$GH_REPO/git/matching-refs/tags/v0.2.13-dev" --jq '.[].ref')"
           test -z "$tags"
           printf 'Development review material from commit %s. Not a legally approved or stable license.\n' "$CANDIDATE_SHA" > ../release-notes.txt
-          gh release create v0.2.12-dev MITCRL-LICENSE-DRAFT.txt mitcrl-license-v0.2.12-dev.zip mitcrl-website-v0.2.12-dev.zip SHA256SUMS.txt --target "$CANDIDATE_SHA" --prerelease --title "MITCRL v0.2.12-dev — standalone license" --notes-file ../release-notes.txt
+          gh release create v0.2.13-dev MITCRL-LICENSE-DRAFT.txt mitcrl-license-v0.2.13-dev.zip mitcrl-website-v0.2.13-dev.zip SHA256SUMS.txt --target "$CANDIDATE_SHA" --prerelease --title "MITCRL v0.2.13-dev — standalone license" --notes-file ../release-notes.txt
