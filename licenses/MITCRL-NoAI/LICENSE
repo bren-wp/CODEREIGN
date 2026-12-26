@@ -1,6 +1,6 @@
 MIT + Creator Rights License (MITCRL) — Standalone NoAI
-Version 1.0 — CONSULTATION DRAFT 4
-Proposed SPDX-License-Identifier: LicenseRef-MITCRL-Standalone-NoAI-1.0-draft-4
+Version 1.0 — CONSULTATION DRAFT 5
+Proposed SPDX-License-Identifier: LicenseRef-MITCRL-Standalone-NoAI-1.0-draft-5
 Source-available license proposal (not OSI-approved).
 
 IMPORTANT: This is a non-operative consultation proposal, not a grant of
@@ -14,7 +14,8 @@ Covered Work: [project or precisely identified material]
 
 1. Scope and covered material
 The Work means the identified material to which the authorized rights
-holder applies the finalized license. It may include software, source
+holder applies the finalized license. The holder is the person or
+entity legally entitled to grant the relevant rights. The Work may include software, source
 code, documentation, research, images, text, datasets, model weights,
 benchmarks, configurations and other protected material. A Covered Copy is the Work or any whole or
 partial reproduction,
@@ -35,11 +36,16 @@ systems for those operations. The grant reaches only rights the holder is legall
 2. Ordinary rights
 Subject to these conditions, the holder grants Recipients worldwide,
 nonexclusive permission without fee, under the copyright and database
-rights the holder controls, to use, reproduce, modify, combine, publish,
-distribute, sublicense on these same terms and sell Covered Copies for
+rights the holder controls, for the duration of those rights unless
+terminated under section 6, to use, reproduce, modify, adapt, combine,
+publish, display, perform, communicate or make available to the public,
+distribute, extract and reutilize database contents, sublicense on
+these same terms and sell Covered Copies for
 ordinary non-AI purposes.
 The grant does not authorize an AI activity as defined in section 3.
 No patent, trademark or unrelated right is granted by implication.
+Nonwaivable moral rights and independently applicable privacy and
+personality rights remain unaffected.
 
 3. Express exclusion of AI activities
 The Recipient MUST NOT exercise rights in the Work under this license
@@ -164,7 +170,7 @@ This standalone consultation version remains immutable after publication.
 Revisions require a new version and separate adoption by the holder.
 English is the authoritative text, subject to mandatory law.
 
-Anyone may reproduce and share this license template, including filling
-in its designated fields for review. This permission concerns the text
+Anyone may reproduce, share and use this license template, including
+filling in its designated fields for review, without a fee. This permission concerns the text
 of the template only, not the Work. Altered legal terms must not be
 misrepresented as an unchanged MITCRL version.

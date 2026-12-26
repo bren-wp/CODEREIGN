@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.17-dev
+
+- Draft 5 specifies duration and public communication, display, performance,
+  extraction and reutilization permissions for copyright and database works;
+  clarifies nonwaivable moral rights and independent privacy rights.
+- Expanded source-based compatibility analysis and explicit 30-chapter,
+  12-module coverage records; introduced evidence-bound stable release gates.
+- Strengthened archive validation, byte reproducibility, and negative checks.
+- Independent legal/security review and genuine adoption are still pending.
+
 ## 0.2.16-dev
 
 - Consolidate the English-only standalone NoAI and Selective AI consultation texts under the canonical license paths.
