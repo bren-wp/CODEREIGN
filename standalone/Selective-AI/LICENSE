@@ -1,0 +1,170 @@
+MIT + Creator Rights License (MITCRL) — Standalone Selective AI
+Version 1.0 — CONSULTATION DRAFT 3
+Proposed SPDX-License-Identifier: LicenseRef-MITCRL-Standalone-SelectiveAI-1.0-draft-3
+Source-available license proposal (not OSI-approved).
+
+IMPORTANT: This is a non-operative consultation proposal, not a grant of
+rights. Do not replace an existing LICENSE with this draft. The following
+terms are proposed for a finalized version, after legal review and express
+adoption by an authorized rights holder. The proposed grant requires the complete license text, not an account,
+application, or additional configuration file.
+
+Copyright (c) [year] [rights holder]
+Covered Work: [project or precisely identified material]
+Excluded Providers: [exact legal entity names and optional specified services]
+
+1. Scope and covered material
+The Work means the identified material to which the authorized rights
+holder applies the finalized license. It may include software, source
+code, documentation, research, images, text, datasets, model weights,
+benchmarks, configurations and other protected material. A Covered Copy
+is the Work or a copy, extract, adaptation, dataset or other artifact
+to the extent that it incorporates protected material from the Work.
+Independent material, third-party rights, facts and ideas not protected
+by applicable law, and unrelated applications are not brought within
+this license merely by association. A Recipient is any person or entity
+receiving or exercising licensed rights in the Work. The grant reaches
+only rights the holder is legally entitled to license.
+
+2. Licensed rights
+Subject to these conditions, the holder grants Recipients worldwide,
+nonexclusive permission without fee, under the copyright and database
+rights the holder controls, to use, reproduce, modify, combine, publish,
+distribute, sublicense on these same terms and sell Covered Copies.
+Ordinary non-AI use is permitted, including by an Excluded Provider.
+AI activities are permitted only insofar as they do not involve an
+Excluded Provider as defined in section 3. No patent, trademark or
+unrelated right is granted by implication.
+
+3. Excluded Providers and restricted AI activities
+An Excluded Provider is a legal entity expressly identified in the
+Excluded Providers field above. If the holder expressly limits an entry
+to specified services, only activity involving those services is
+excluded. Otherwise every AI activity involving the named entity is
+excluded. This includes persons acting on its behalf, intermediaries
+supplying or operating the specified AI activity for it, and successors
+continuing the covered AI operations of the named entity. A separately
+operating affiliate or unrelated customer is not excluded simply by
+association. Identity is determined by the actual entity and activity,
+not by a product label or change of trading name.
+
+The finalized selective license must contain at least one unambiguous
+provider entry. A blank field, unresolved placeholder or ambiguous
+reference is not an effective selection. The holder must resolve any
+ambiguity before adoption. New exclusions require a newly adopted
+license for future grants; earlier valid grants remain unaffected.
+
+A Recipient must not exercise licensed rights in a Covered Copy for an
+AI activity performed by, on behalf of, through or for the benefit of
+an Excluded Provider in its covered capacity. AI activities include:
+
+(a) inference, prompt or context ingestion, AI assistance or generation;
+(b) training or fine-tuning, including model adaptation;
+(c) assembling, preparing or enriching training or evaluation datasets;
+(d) embedding, indexing or retrieval for AI, including retrieval-augmented
+    generation;
+(e) testing, evaluating or benchmarking AI systems;
+(f) model distillation or other transfer of learned capabilities;
+(g) collecting, scraping, copying, preprocessing, tokenizing, storing,
+    retaining, disclosing or transferring Covered Copies for any such
+    purpose.
+
+The exclusion applies to local and remote, direct and indirect, paid
+and unpaid, open-weight and proprietary systems. No temporary session
+or inference exception applies to an Excluded Provider. Recipients
+must not knowingly supply Covered Copies for a restricted activity or
+deliberately route them through affiliates or intermediaries to avoid
+the exclusion. Mere public hosting without purposeful provision for a
+restricted activity is not a breach. Ordinary tools without an AI
+purpose are permitted.
+
+The holder expressly reserves all controlled rights in text and data
+mining to the extent reservation is permitted by law, then grants
+permission for mining within section 2 and subject to this section.
+No implied grant arises from public availability, a technical signal,
+access to a repository or a service's own terms. Separate express
+permission from the authorized holder or an applicable legal exception
+may independently authorize an otherwise reserved act.
+
+4. Notices and distribution
+Recipients distributing Covered Copies
+must preserve the applicable copyright notice, the complete finalized
+license text, its version and the complete Excluded Providers field,
+including any associated rights-management
+information that identifies the Work or its rights holder, and identify any changes when necessary
+to avoid misleading downstream recipients. Recipients may not remove or alter such information in a manner
+prohibited by applicable law. Recipients may not grant
+rights to protected material beyond those received. Independent works
+and third-party components retain their own terms; unrelated private
+source is not required to be disclosed. A machine-readable reservation may reflect the license but cannot
+weaken its terms. Where the applicable law requires such a reservation
+for publicly accessible material, the holder must make it in an
+appropriate manner to rely on that reservation under that law.
+
+5. Existing rights and law
+Nothing in the license restricts conduct that mandatory law permits,
+or excludes an exception that cannot be waived, including applicable
+scientific research exceptions. Previously valid grants and independent
+rights are unaffected. Publication of a new license does not amend
+prior agreements, contributor grants or third-party licenses. Rights
+holders must ensure they control the rights they propose to license.
+
+6. Breach, termination and reinstatement
+An exercise of rights for a purpose excluded by section 3 is not
+authorized by this license. If a Recipient materially breaches a
+condition of this license, the permissions granted by this license
+to that Recipient terminate upon the breach, to the extent permitted
+by applicable law.
+
+A Recipient must stop the unauthorized conduct and, so far as lawful
+and reasonably within its control, remedy the breach. For a first unintentional
+material breach that can be fully remedied, the permissions are
+automatically reinstated from the date of remedy if the Recipient
+remedies the breach within 30 calendar days after becoming aware of
+it or receiving a specific notice of it, whichever occurs first.
+Reinstatement does not authorize past unauthorized conduct, waive
+accrued claims, or provide permission for an activity excluded by
+section 3. In other cases reinstatement requires separate express
+permission from the authorized holder, subject to applicable law.
+
+The holder may pursue remedies available under applicable law.
+A notice should identify the Work, the asserted breach and the
+requested remedy. An allegation or automated finding alone does
+not establish infringement. Evidence access, deletion, retention,
+remedies and any court orders remain subject to applicable law.
+Termination of one Recipient's permissions does not terminate the
+independent permissions of compliant downstream Recipients.
+
+7. Warranty, liability and governing law
+To the maximum extent permitted by applicable law, the Work is
+provided as is, without express or implied warranties, including
+fitness for a particular purpose, satisfactory quality, accuracy,
+availability, title and noninfringement.
+
+To the extent permitted by applicable law, the holder is not liable
+under this license for indirect, incidental, consequential or special
+loss, loss of profits or data, or other damages arising from the Work
+or its use. Nothing in this section excludes or limits liability for
+fraud, intentional misconduct, death or personal injury, or any other
+liability or remedy that applicable law does not allow to be excluded
+or limited. This section does not limit the holder's remedies for an
+unauthorized exercise of rights in the Work.
+
+The applicable law and jurisdiction are determined by the applicable
+rules of law, including mandatory conflict-of-laws and jurisdiction
+rules. This license does not select an exclusive court or override
+mandatory consumer, copyright or other protections. If a provision
+is held invalid or unenforceable, it is severed to the extent
+permitted by law; the remaining provisions continue to apply to
+the extent they can operate independently. No affiliation,
+endorsement or certification is implied.
+
+8. Version and interpretation
+This standalone consultation version remains immutable after publication.
+Revisions require a new version and separate adoption by the holder.
+Informational translations do not supersede a finalized original text.
+
+Anyone may reproduce and share this license template, including filling
+in its designated fields for review. This permission concerns the text
+of the template only, not the Work. Altered legal terms must not be
+misrepresented as an unchanged MITCRL version.
