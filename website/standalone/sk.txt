@@ -1,0 +1,45 @@
+MIT + Creator Rights License (MITCRL) — Samostatná licencia NoAI
+Version 1.0 — CONSULTATION DRAFT 1
+Navrhovaný identifikátor: LicenseRef-MITCRL-Standalone-NoAI-1.0-draft-1
+Projekt: MITCRL — https://mitcrl.com
+Označenie vydavateľa: Brendigo LTD (údaj vlastníka; právny status neoverený)
+
+DÔLEŽITÉ: Ide o nezáväzný konzultačný návrh, nie o udelenie práv. Nenahrádzajte existujúcu licenciu týmto návrhom. Nasledujúce podmienky sa navrhujú pre konečnú verziu po právnom preskúmaní a výslovnom prijatí oprávneným nositeľom práv. Doplnkový súbor pravidiel, softvér ani externá služba sa nenavrhujú ako podmienka samostatného udelenia práv. Ide o informatívny preklad anglického návrhu bez nezávislého jazykového a právneho preskúmania.
+
+Copyright (c) [year] [rights holder]
+Dotknuté Dielo: [project or precisely identified material]
+
+1. Rozsah
+Dielom je vyššie označený materiál, na ktorý oprávnený nositeľ práv výslovne uplatňuje konečnú licenciu, s výnimkou materiálu tretích strán, nezávisle vytvoreného materiálu a práv, ktorými nositeľ nedisponuje. Príjemcom je osoba alebo subjekt, ktorý dostane Dielo. Nižšie uvedené udelenie sa týka len práv, ktoré je nositeľ zo zákona oprávnený licencovať.
+
+2. Bežné práva
+Za podmienok tejto licencie udeľuje nositeľ Príjemcom celosvetové, nevýhradné a bezodplatné oprávnenie v rámci svojho autorského práva používať, rozmnožovať, upravovať, kombinovať, zverejňovať, distribuovať a predávať kópie Diela a úpravy na bežné účely bez AI. Udelenie neoprávňuje na činnosť AI podľa oddielu 3. Patentové právo, právo k ochrannej známke ani iné nesúvisiace právo sa neudeľuje implicitne.
+
+3. Výslovné vylúčenie činností AI
+Príjemca NESMIE vykonávať práva k Dielu podľa tejto licencie na žiadnu činnosť AI. Činnosť AI znamená využitie Diela v súvislosti so systémom umelej inteligencie alebo strojového učenia na ktorýkoľvek z nasledujúcich účelov:
+(a) inferencia, príjem zadaní alebo kontextu, asistencia AI alebo generovanie;
+(b) trénovanie alebo jemné dolaďovanie vrátane adaptácie modelu;
+(c) zostavovanie, príprava alebo obohacovanie trénovacích či hodnotiacich dátových súborov;
+(d) vektorové reprezentácie, indexovanie alebo vyhľadávanie pre AI vrátane generovania podporeného vyhľadávaním;
+(e) testovanie, hodnotenie alebo porovnávanie výkonu systémov AI;
+(f) destilácia modelov alebo iný prenos naučených schopností;
+(g) zber, automatizované získavanie, kopírovanie, predspracovanie, tokenizácia, ukladanie, uchovávanie, sprístupňovanie alebo prenos Diela na ktorýkoľvek z takýchto účelov.
+
+Výluka sa vzťahuje na miestne, vzdialené, priame, nepriame, vlastné hostované, komerčné i nekomerčné využívanie AI bez ohľadu na totožnosť poskytovateľa modelu, prevádzkovateľa alebo sprostredkovateľa. Príjemca nesmie poskytnúť Dielo inej strane na vylúčený účel AI ani úmyselne obísť podmienku premenovaním alebo rozdelením činnosti. Bežná kompilácia, vykonávanie, formátovanie a vyhľadávanie bez AI nie sú vylúčené iba preto, že sú automatizované.
+
+Všetky práva, ktorými nositeľ disponuje pre vylúčené činnosti AI, sú výslovne vyhradené vrátane vyťažovania textu a údajov, ak výhradu dovoľuje rozhodné právo. Verejná dostupnosť, mlčanie, prístup k repozitáru, direktíva pre roboty, technická schopnosť alebo strojovo čitateľné vyhlásenie samy osebe neoprávňujú na vylúčenú činnosť. Samostatné výslovné povolenie oprávneného nositeľa alebo príslušná zákonná výnimka môžu nezávisle povoliť inak vyhradený úkon.
+
+4. Oznámenia a distribúcia
+Príjemcovia distribuujúci Dielo, podstatné časti alebo úpravy musia zachovať príslušné oznámenie o autorských právach, úplné konečné znenie licencie a jeho verziu a uviesť zmeny, ak je to potrebné na zabránenie uvedenia ďalších príjemcov do omylu. Nesmú udeliť širšie práva k chránenému materiálu, než dostali. Nezávislé diela a komponenty tretích strán si zachovávajú vlastné podmienky; zverejnenie nesúvisiaceho súkromného zdrojového kódu sa nevyžaduje. Voliteľné strojovo čitateľné oznámenie môže odrážať licenciu, ale nemôže oslabiť jej podmienky.
+
+5. Existujúce práva a zákon
+Nič v licencii neobmedzuje konanie dovolené kogentným právom ani nevylučuje výnimku, ktorej sa nemožno vzdať, vrátane príslušných výnimiek pre vedecký výskum. Skôr platne udelené a nezávislé práva zostávajú nedotknuté. Publikovanie novej licencie nemení skoršie dohody, práva udelené prispievateľmi ani licencie tretích strán. Nositelia musia zabezpečiť, že disponujú právami, ktoré chcú licencovať.
+
+6. Porušenie a náprava
+Podstatné porušenie podmienok je mimo navrhovaného oprávnenia v rozsahu stanovenom rozhodným právom. Nositeľ by mal poskytnúť konkrétne oznámenie a primeranú možnosť prešetrenia a nápravy odstrániteľného porušenia. Príslušné ustanovenia o oznámení, náprave, ukončení a obnovení vyžadujú konečné právne preskúmanie. Automatizované zistenia alebo tvrdenia samy osebe nepreukazujú porušenie práv. Povinné právne prostriedky a zákonne nadobudnuté práva zostávajú nedotknuté.
+
+7. Záruka a zodpovednosť
+S výhradou kogentného práva sa Dielo poskytuje bez uistení o vhodnosti, presnosti, dostupnosti alebo neporušovaní práv. Konečné obmedzenie zodpovednosti, rozhodné právo, príslušné fórum a ustanovenia o oddeliteľnosti vyžadujú právne preskúmanie pred prijatím. Nepredpokladá sa žiadne spojenie, schválenie ani certifikácia.
+
+8. Verzia a výklad
+Táto samostatná konzultačná verzia zostáva po zverejnení nemenná. Revízie vyžadujú novú verziu a samostatné prijatie nositeľom. Informatívne preklady nemajú prednosť pred konečným pôvodným textom. Voliteľný podpis alebo manifest môže poskytnúť technický dôkaz, nepreukazuje však právne oprávnenie ani platnosť udelenia.

@@ -37,3 +37,14 @@ for field,path in [('licenseSha256','LICENSE-MITCRL'),('workSha256','examples/ex
 key=bytes.fromhex((root/'examples/fixture-public-key.hex').read_text())
 assert manifest_v3['issuerKeySha256']==hashlib.sha256(key).hexdigest()
 print('PASS signed manifest v3 schema, 8 missing-field rejections and 4 exact bindings')
+
+revocation_schema=read("schemas/revocation-0.1.0.schema.json")
+Draft202012Validator.check_schema(revocation_schema)
+rv=Draft202012Validator(revocation_schema,format_checker=FormatChecker())
+snapshot={"schemaVersion":"0.1.0","status":"asserted","manifestSha256":"a"*64,"issuedAt":"2026-12-25T00:00:00Z","expiresAt":"2026-12-26T00:00:00Z","revokedConsentSha256":["b"*64]}
+rv.validate(snapshot)
+for key in snapshot:
+ bad=copy.deepcopy(snapshot);del bad[key];assert not rv.is_valid(bad)
+for values in [None,["b"*64,"b"*64],["bad"],[f"{i:064x}" for i in range(257)]]:
+ bad=copy.deepcopy(snapshot);bad["revokedConsentSha256"]=values;assert not rv.is_valid(bad)
+print("PASS revocation snapshot schema and 10 invalid cases; runtime signature and time checks require Go CI")

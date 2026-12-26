@@ -1,28 +1,36 @@
-name: Cross-platform validation
+name: MITCRL license validation
 on:
   push:
+    branches-ignore: ['development/mitcrl-v0.2.6']
   pull_request:
+concurrency:
+  group: mitcrl-validation-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
   test:
-    timeout-minutes: 30
-    strategy:
-      fail-fast: false
-      matrix:
-        os: [ubuntu-latest, windows-latest, macos-latest]
-    runs-on: ${{ matrix.os }}
+    name: Universal license, documentation and website
+    timeout-minutes: 20
+    # Hosted environment for portable file checks, not an OS-specific product target.
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5
         with:
           go-version-file: go.mod
           cache: false
       - run: python tests/check_publication.py
       - run: python tests/check_documentation.py
-      - run: node --check website/app.js
+      - run: python tests/check_website.py
+      - run: node --check website/license-generator.js
+      - run: node tests/check_text_generator.js
+      - run: python tests/check_translation_status.py
+      - run: python tests/check_standalone_translations.py
+      - run: python tests/check_universal.py
       - run: go vet ./...
       - run: go test -v ./...
       - run: go run ./cmd/codereign license
@@ -35,59 +43,43 @@ jobs:
       - run: go run ./cmd/codereign validate examples/community-0.2.0.json
       - run: go run ./cmd/codereign evaluate examples/manifest-0.2.0.json examples/community-0.2.0.json examples/example-work.txt aiTraining example-developer 2026-12-25T00:00:00Z examples/consent-0.2.0.json
       - run: go run ./cmd/codereign compatibility GPL-3.0-only LicenseRef-Codereign-Community-1.0-draft combine-distribute
-      - run: mkdir dist
-      - run: go build -trimpath -o dist/ ./cmd/codereign
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
-        with:
-          name: codereign-v0.2.5-dev-${{ matrix.os }}
-          path: dist/
-          if-no-files-found: error
   prerelease:
-    # Publish only this authorized development candidate, after the complete matrix.
-    if: github.event_name == 'push' && github.ref == 'refs/heads/development/mitcrl'
+    # Publish only this authorized development candidate, after universal validation.
+    if: github.event_name == 'pull_request' && github.event.pull_request.number == 3 && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'development/mitcrl-v0.2.6' && github.event.pull_request.base.ref == 'main'
     needs: test
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
       contents: write
+      pull-requests: read
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with:
-          pattern: codereign-v0.2.5-dev-*
-          path: candidate-artifacts
-      - name: Package verified candidates
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha }}
+      - name: Package platform-independent release
         shell: bash
         run: |
           set -euo pipefail
           mkdir release-assets
-          python3 - <<'PY'
-          from pathlib import Path
-          import zipfile
-          root = Path('candidate-artifacts')
-          for osname in ('ubuntu-latest','windows-latest','macos-latest'):
-              name = 'codereign-v0.2.5-dev-' + osname
-              files = list((root/name).rglob('*'))
-              binaries = [p for p in files if p.is_file()]
-              expected = 'codereign.exe' if osname == 'windows-latest' else 'codereign'
-              assert len(binaries) == 1 and binaries[0].name == expected, (osname, binaries)
-              if osname != 'windows-latest':
-                  binaries[0].chmod(0o755)
-              with zipfile.ZipFile(Path('release-assets')/(name+'.zip'),'w',zipfile.ZIP_DEFLATED) as z:
-                  z.write(binaries[0],expected)
-          PY
-          (cd release-assets && sha256sum *.zip > SHA256SUMS.txt)
+          python3 scripts/package_license.py release-assets/mitcrl-license-v0.2.10-dev.zip
+          python3 scripts/package_website.py release-assets/mitcrl-website-v0.2.10-dev.zip
+          cp licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-1.txt release-assets/MITCRL-LICENSE-DRAFT.txt
+          (cd release-assets && sha256sum *.zip *.txt > SHA256SUMS.txt && sha256sum -c SHA256SUMS.txt)
       - name: Create immutable development prerelease
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
+          CANDIDATE_SHA: ${{ github.event.pull_request.head.sha }}
         shell: bash
         run: |
           set -euo pipefail
           # Never publish a superseded head or overwrite an existing version/tag.
-          head="$(gh api "repos/$GH_REPO/git/ref/heads/development/mitcrl" --jq .object.sha)"
-          if [ "$head" != "$GITHUB_SHA" ]; then echo "Superseded candidate: no release."; exit 0; fi
-          existing="$(git ls-remote --tags origin refs/tags/v0.2.5-dev)"
+          head="$(gh api "repos/$GH_REPO/git/ref/heads/development/mitcrl-v0.2.6" --jq .object.sha)"
+          if [ "$head" != "$CANDIDATE_SHA" ] || [ "$(git rev-parse HEAD)" != "$CANDIDATE_SHA" ]; then echo "Superseded candidate: no release."; exit 0; fi
+          pr="$(gh api "repos/$GH_REPO/pulls/3" --jq '[.state,.head.sha,.head.repo.full_name,.head.ref,.base.ref] | join(" ")')"
+          if [ "$pr" != "open $CANDIDATE_SHA $GH_REPO development/mitcrl-v0.2.6 main" ]; then echo "PR changed: no release."; exit 0; fi
+          existing="$(git ls-remote --tags origin refs/tags/v0.2.10-dev)"
           if [ -n "$existing" ]; then echo "Development version already tagged; not overwritten."; exit 0; fi
-          printf 'Development prerelease from validated matrix, commit %s. Draft policies and asserted consent findings are not legal grants. No stable license, trademark clearance or domain acquisition is claimed.\n' "$GITHUB_SHA" > release-notes.txt
-          gh release create v0.2.5-dev release-assets/* --target "$GITHUB_SHA" --prerelease --title "CODEREIGN v0.2.5-dev" --notes-file release-notes.txt
+          printf 'Universal license review ZIP, website ZIP and plain-text draft; no executable installation required. Development prerelease from validated license content and supporting checks, commit %s. Draft policies and asserted consent findings are not legal grants. No stable license, trademark clearance or domain acquisition is claimed.\n' "$CANDIDATE_SHA" > release-notes.txt
+          gh release create v0.2.10-dev release-assets/* --target "$CANDIDATE_SHA" --prerelease --title "MITCRL v0.2.10-dev — universal license and website" --notes-file release-notes.txt

@@ -7,6 +7,7 @@ Contact details are taken from the official website, specifically https://brendi
 | Material | Status |
 | --- | --- |
 | Repository tools and existing covered contributions | Original MIT grant in `LICENSE` remains in force. |
+| Standalone MITCRL NoAI consultation draft 1 | [Original proposed single-file text](licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-1.txt); not operative. [Current translation status](docs/licenses/STANDALONE-TRANSLATIONS.md). |
 | MITCRL 1.0 consultation draft 4 | Proposed text in `LICENSE-MITCRL`, identical to the versioned text and website download. No operative grant. |
 | Consultation draft 3 | Archived unchanged at `versions/MITCRL-1.0-draft-3/LICENSE`. |
 | Consultation draft 2 | Archived unchanged at `versions/MITCRL-1.0-draft-2/LICENSE`. |
@@ -17,7 +18,9 @@ Contact details are taken from the official website, specifically https://brendi
 
 Before applying finalized MITCRL terms to future releases, verify the legal identity and authority of the rights holder, contributor permissions and third-party obligations; obtain independent legal review; approve an immutable final version and explicit scope; and record the decision in the release notes. Do not retroactively revoke previously valid grants. The proposed license is not an official SPDX-listed or OSI-approved license. No name, trademark or domain clearance is asserted.
 
-For now the root draft is available for review—not a replacement for the existing operative grant.
+For now the standalone draft is available for review—not a replacement for the existing operative grant.
 
 ## Languages
-[26 localized license guides](docs/licenses/README.md) are informational summaries. No translated guide amends the exact English draft or constitutes a legally approved translation.
+[26 localized license guides](docs/licenses/README.md) are earlier configurable-draft informational summaries. No translated guide amends the exact English draft or constitutes a legally approved translation.
+
+Official owner-selected project domain: [mitcrl.com](https://mitcrl.com). MITCRL is not a registered trademark of the project; the owner reports no other identical registered mark. No independent trademark clearance, DNS control or live deployment evidence is asserted.

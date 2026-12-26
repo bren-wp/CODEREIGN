@@ -1,16 +1,18 @@
 # Development roadmap
 
+**Active scope:** standalone plain-text MITCRL, multilingual review, public website and single-file adoption. Strict Feature Freeze is active now. The historical technical module schedule below tracks previous work, not required user installations or OS-specific product builds.
+
 | Version | Scope | Acceptance gate |
 |---|---|---|
 | 0.1.0 | Brand, docs, policies, generator, basic validator | Local tests; draft status |
 | 0.2.0 | Versioned CRL drafts, legal definitions, compatibility data | Legal review; rejection of incompatible combinations |
 | 0.3.0 | Web, Studio, local export, EN/HR generator, 26 language guides | Accessibility, mobile, privacy, browser tests |
-| 0.4.0 | CLI and core | Windows/Linux/macOS acceptance |
+| 0.4.0 | CLI and core | Optional source tests only; no OS-specific release |
 | 0.5.0 | Scanner and dependency analysis | SPDX/CycloneDX, fixture accuracy, bounded scans |
 | 0.6.0 | Shield, signature verification, GitHub integration | Least privilege, key rotation and tamper tests |
 | 0.7.0 | Registry and Pulse | Opt-in data, provenance, correct counting |
 | 0.8.0 | SDK, API, commercial permissions | Auth, access control, interoperability |
-| 0.9.0 | Feature freeze and complete implementation | Security, legal, performance and recovery acceptance |
+| 0.9.0 | Historical completion milestone; freeze already active | Security, legal, performance and recovery acceptance |
 | 1.0.0 | Stable release | All 30 criteria and 12 modules verified; signed artifacts |
 
 ## Mandatory completion areas

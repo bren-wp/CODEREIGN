@@ -1,4 +1,6 @@
-# MITCRL — multilingual license guides
+# MITCRL — languages
+
+**Current standalone license:** [exact language status](STANDALONE-TRANSLATIONS.md). English original plus eleven full informational translations. The materials below are the earlier configurable draft-4 archive only.
 
 26 language editions of the explanatory guide. The English draft is the exact original license proposal. These summaries are not full legal translations, authoritative texts or operative grants. They require native-language and legal review before being represented as approved translations.
 
@@ -36,3 +38,11 @@ Hrvatski: [cjeloviti informativni prijevod nacrta 4](hr-full-draft.md), nije pra
 Deutsch: [Vollständige informative Übersetzung](de-full-draft.md) — informational full-text translation, not legally reviewed.
 
 Español: [Traducción informativa completa](es-full-draft.md) — informational full-text translation, not legally reviewed.
+
+Français: [Traduction intégrale informative](fr-full-draft.md) — informational full-text translation, not legally reviewed.
+
+Italiano: [Traduzione integrale informativa](it-full-draft.md) — informational full-text translation, not legally reviewed.
+
+Português: [Tradução informativa integral](pt-full-draft.md) — informational full-text translation, not legally reviewed.
+
+[Translation review framework](TRANSLATION-REVIEW.md) · [Exact-byte status ledger](translation-status.json).

@@ -1,4 +1,6 @@
 # Glavna razvojna specifikacija 
+
+> Historical/internal reference for the earlier configurable draft and development tooling. The current public license is the separate standalone NoAI consultation text; no application, JSON declaration or CLI is needed for its proposed adoption. See the [current documentation](../README.md).
 CODEREIGN je neovisan sustav upravljanja pravima programera. Cilj je postići visoku mjerljivu uporabljivost, transparentnošću, neutralnošću prema pružateljima AI usluga, tehničkim alatima i preciznijom dokumentacijom. Nije tvrdnja o već postignutoj pravnoj ili tehničkoj nadmoći.
 
 ## Obuhvat
@@ -8,7 +10,7 @@ Dvanaest modula: License, Studio, Generator, CLI, Scanner, Shield, Registry, Pul
 Dopuštenje za običnu uporabu, komercijalnu uporabu, izmjenu, distribuciju i AI asistenciju razlikovati od treniranja, fine-tuninga i izrade trening skupova. Osigurati precizno područje primjene, autorska prava, postojeće dozvole, obvezne zakonske iznimke, evidentirana posebna odobrenja, očuvanje obavijesti i nepromjenjive verzije. Nema automatskih optužbi, zabrana po imenu kompanije ili izmjena tuđih licenci.
 
 ## Ime i domene
-MITCRL je javni naziv licence i weba, CODEREIGN je tehnički naziv, slogan Your code. Your rights. Your rules. Radni vizualni identitet u branding/. Domena mitcrl.org je prvi kandidat; alternativno mitcrl.com ili mitcrl.dev. Dostupnost NIJE potvrđena. Kod kratkih .com/.org/.dev varijanti pronađeni su pokazatelji registracije; provjeriti RDAP i cijenu kod registrara. Ime i žigovi obvezno se provjeravaju prije predstavljanja. Ne kupovati bez odobrenja. 
+MITCRL je javni naziv licence i weba, CODEREIGN je tehnički naziv, slogan Your code. Your rights. Your rules. Radni vizualni identitet u branding/. Službena domena prema odluci vlasnika je mitcrl.com. MITCRL nije registrirani žig; vlasnik navodi da drugi ne posjeduju registraciju istog naziva. Neovisna provjera ranijih prava, registracije domene, DNS-a i aktivnog hostinga ostaje razvojni kriterij. Ne kupovati ni mijenjati DNS bez odobrenja.
 ## Kriteriji
 Univerzalni JSON Schema, deterministički validator, lokalni izvoz, prava i izvori izričito navedeni, nepoznati rezultati jasno označeni. CLI Windows/Linux/macOS. Scanner bez izmjena ili slanja sadržaja. GitHub CI s minimalnim pravima. Potpisivanje manifesta i provjera uz pouzdane ključeve. Registry dobrovoljan; Pulse prikazuje stvarne deduplicirane podatke. Web responzivan EN/HR bez nepotrebnih servisa, audit pristupačnosti, SEO tek nakon potvrđene domene. 
 ## Proces

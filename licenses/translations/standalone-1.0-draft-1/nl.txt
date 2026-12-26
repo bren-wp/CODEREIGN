@@ -1,0 +1,45 @@
+MIT + Creator Rights License (MITCRL) — Zelfstandige NoAI-licentie
+Version 1.0 — CONSULTATION DRAFT 1
+Voorgestelde identificatie: LicenseRef-MITCRL-Standalone-NoAI-1.0-draft-1
+Project: MITCRL — https://mitcrl.com
+Aanduiding uitgever: Brendigo LTD (opgave van eigenaar; juridische status niet geverifieerd)
+
+BELANGRIJK: Dit is een niet van kracht zijnd consultatievoorstel, geen verlening van rechten. Vervang geen bestaande licentie door dit ontwerp. De volgende voorwaarden worden voorgesteld voor een definitieve versie na juridische toetsing en uitdrukkelijke aanvaarding door een bevoegde rechthebbende. Een beleidsbestand, software of externe dienst wordt niet voorgesteld als voorwaarde voor de zelfstandige rechtenverlening. Dit is een informatieve vertaling van het Engelse ontwerp zonder onafhankelijke taalkundige of juridische toetsing.
+
+Copyright (c) [year] [rights holder]
+Betrokken Werk: [project or precisely identified material]
+
+1. Reikwijdte
+Het Werk is het hierboven aangeduide materiaal waarop de bevoegde rechthebbende de definitieve licentie uitdrukkelijk toepast, met uitzondering van materiaal van derden, onafhankelijk vervaardigd materiaal en rechten waarover de rechthebbende niet beschikt. Een Ontvanger is een persoon of entiteit die het Werk ontvangt. De onderstaande rechtenverlening betreft uitsluitend rechten die de rechthebbende wettelijk mag licentiëren.
+
+2. Gewone rechten
+Onder de voorwaarden van deze licentie verleent de rechthebbende Ontvangers een wereldwijde, niet-exclusieve, royaltyvrije toestemming krachtens zijn auteursrecht om het Werk en bewerkingen voor gewone niet-AI-doeleinden te gebruiken, reproduceren, wijzigen, combineren, publiceren, distribueren en kopieën te verkopen. De toestemming omvat geen AI-activiteit als omschreven in artikel 3. Geen octrooi-, merk- of ander niet-gerelateerd recht wordt impliciet verleend.
+
+3. Uitdrukkelijke uitsluiting van AI-activiteiten
+De Ontvanger MAG rechten op het Werk uit hoofde van deze licentie NIET uitoefenen voor enige AI-activiteit. Een AI-activiteit is gebruik van het Werk in verband met een systeem van kunstmatige intelligentie of machinaal leren voor een van de volgende doeleinden:
+(a) inferentie, opname van prompts of context, AI-assistentie of generatie;
+(b) training of fine-tuning, met inbegrip van modelaanpassing;
+(c) samenstellen, voorbereiden of verrijken van trainings- of evaluatiedatasets;
+(d) vectorrepresentaties, indexering of opvraging voor AI, inclusief generatie aangevuld met opgehaalde informatie;
+(e) testen, evalueren of vergelijken van prestaties van AI-systemen;
+(f) modeldistillatie of andere overdracht van aangeleerde vaardigheden;
+(g) verzamelen, geautomatiseerd extraheren, kopiëren, voorbewerken, tokeniseren, opslaan, bewaren, openbaar maken of overdragen van het Werk voor een dergelijk doel.
+
+De uitsluiting geldt voor lokaal, op afstand, direct, indirect, zelf gehost, commercieel en niet-commercieel AI-gebruik, ongeacht de identiteit van modelaanbieder, exploitant of tussenpersoon. De Ontvanger mag het Werk niet aan een andere partij verstrekken voor een uitgesloten AI-doel of de voorwaarde opzettelijk omzeilen door een activiteit anders te benoemen of op te splitsen. Gewone compilatie, uitvoering, opmaak en zoekactiviteiten zonder AI zijn niet uitgesloten enkel omdat ze geautomatiseerd zijn.
+
+Alle rechten waarover de rechthebbende beschikt voor uitgesloten AI-activiteiten zijn uitdrukkelijk voorbehouden, met inbegrip van tekst- en datamining voor zover het toepasselijke recht voorbehoud toestaat. Publieke beschikbaarheid, stilzwijgen, toegang tot een repository, een robotrichtlijn, technische mogelijkheid of een machineleesbare verklaring alleen verleent geen toestemming voor een uitgesloten activiteit. Afzonderlijke uitdrukkelijke toestemming van een bevoegde rechthebbende of een toepasselijke wettelijke uitzondering kan onafhankelijk een anders voorbehouden handeling toestaan.
+
+4. Kennisgevingen en distributie
+Ontvangers die het Werk, wezenlijke delen of bewerkingen distribueren, moeten de toepasselijke auteursrechtvermelding, de volledige definitieve licentietekst en versie behouden en wijzigingen aanduiden wanneer dit nodig is om volgende ontvangers niet te misleiden. Zij mogen geen ruimere rechten op beschermd materiaal verlenen dan zij hebben ontvangen. Onafhankelijke werken en onderdelen van derden behouden hun eigen voorwaarden; openbaarmaking van niet-gerelateerde private broncode is niet vereist. Een optionele machineleesbare kennisgeving kan de licentie weerspiegelen maar haar voorwaarden niet verzwakken.
+
+5. Bestaande rechten en recht
+Niets in de licentie beperkt gedragingen die dwingend recht toestaat of sluit een uitzondering uit waarvan geen afstand kan worden gedaan, inclusief toepasselijke uitzonderingen voor wetenschappelijk onderzoek. Eerder geldig verleende en onafhankelijke rechten blijven onaangetast. Publicatie van een nieuwe licentie wijzigt geen eerdere overeenkomsten, door bijdragers verleende rechten of licenties van derden. Rechthebbenden moeten waarborgen dat zij beschikken over de rechten die zij willen licentiëren.
+
+6. Schending en herstel
+Een wezenlijke schending van de voorwaarden valt buiten de voorgestelde toestemming voor zover bepaald door het toepasselijke recht. De rechthebbende behoort een specifieke kennisgeving te geven en een redelijke mogelijkheid te bieden een herstelbare schending te onderzoeken en te herstellen. De toepasselijke bepalingen over kennisgeving, herstel, beëindiging en herinvoering vereisen definitieve juridische toetsing. Geautomatiseerde bevindingen of beschuldigingen alleen stellen geen inbreuk vast. Dwingende rechtsmiddelen en rechtmatig verkregen rechten blijven onaangetast.
+
+7. Garantie en aansprakelijkheid
+Behoudens dwingend recht wordt het Werk aangeboden zonder toezeggingen over geschiktheid, nauwkeurigheid, beschikbaarheid of afwezigheid van inbreuk. De definitieve beperking van aansprakelijkheid, toepasselijk recht, bevoegd forum en bepalingen over deelbaarheid vereisen juridische toetsing vóór aanvaarding. Geen verbondenheid, goedkeuring of certificering wordt geïmpliceerd.
+
+8. Versie en interpretatie
+Deze zelfstandige consultatieversie blijft na publicatie ongewijzigd. Herzieningen vereisen een nieuwe versie en afzonderlijke aanvaarding door de rechthebbende. Informatieve vertalingen hebben geen voorrang boven een definitieve oorspronkelijke tekst. Een optionele handtekening of manifest kan technisch bewijs leveren, maar stelt geen juridische bevoegdheid of geldigheid van een rechtenverlening vast.

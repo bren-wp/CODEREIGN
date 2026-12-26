@@ -40,3 +40,36 @@ Initial draft foundation and detailed strategy: policy schema, validator, inspec
 - Cross-platform signed fixtures and negative regression tests.
 - Added full informational German and Spanish license translations, alongside Croatian.
 - Pinned CI actions to resolved upstream commit SHAs; disabled persisted checkout credentials in the read-only matrix and bounded execution time.
+
+## 0.2.6-dev — website origin and deployment candidate
+- Owner-designated official domain mitcrl.com, canonical metadata, sitemap, CNAME and exact draft policy mirror. No claim of independently verified DNS/control or trademark clearance.
+- Reproducible, non-overwriting static website release archive and cross-platform deployment checks.
+- Added full informational French and Italian translations alongside Croatian, German and Spanish.
+- Added original license-first reference portal with exact full-text reader, archived drafts, clause guide, compatibility comparison, adoption checklist, FAQ, verification guide, project evidence and site information pages.
+- Added local personalized project review notice export and SHA-256 regression tests; never modifies canonical draft bytes.
+
+## 0.2.7-dev — universal license-first candidate
+- One browser-generated project review ZIP; default NoAI, optional advanced settings, exact canonical bytes and SHA-256-bound notice.
+- Portable release assets: universal license ZIP (26 language guides, available full translations, schemas), full static website ZIP, plain-text draft and checksums. No OS-specific executable archives; existing releases unchanged.
+- Windows, Linux and macOS remain CI verification targets for optional CLI and portable packages, not licensing restrictions.
+- Strict feature freeze active; legal, domain, browser/device and stable-release gates remain open.
+
+## 0.2.8-dev — authenticated rights and compatibility hardening
+- Native signed revocation snapshot evaluation with exact manifest and consent binding, fixed validity limit, bounded unique entries and explicit latest-snapshot limitation.
+- Three curated SPDX WITH exception pairs supported conservatively with per-branch manual review and references.
+- Portuguese full informational translation (six full translations total, 26 guides); no legal approval claim.
+- CLI version aligned; superseded new workflow runs cancel by ref; universal release layout unchanged. Previous queued prerelease is not claimed published.
+
+## 0.2.9-dev — license-first validation
+- Plain-text draft download is the primary website action; ZIP and optional browser evidence verifier are supplementary.
+- Single universal content-validation job, no OS matrix and no executable build or platform archive. Same-repository PR #3 exact head gates the development prerelease; no duplicate push CI on the development branch.
+- Local browser Ed25519 manifest signature, exact work/policy/issuer checks, duplicate-key rejection and size bounds. No consent/revocation or legal authority claim from browser.
+- 26-language exact-byte translation ledger and independent review framework; six full informational translations, 19 remaining, no false approvals.
+- Separate original single-file standalone NoAI consultation proposal with explicit AI exclusions, no mandatory policy or runtime; immutable configurable draft 4 remains unchanged.
+- Standalone English proposal is now the primary public text; previous configurable draft and its translations are archival.
+
+## 0.2.10-dev — standalone multilingual license and cleanup
+- Nine full informational standalone translations plus English original, with 26-language status ledger, local direct downloads and multilingual single-text generator.
+- Exact source/translation byte checks, eight clauses and seven AI subclauses, safe placeholder substitution and control/bidirectional character rejection.
+- Removed obsolete legacy browser generator, duplicate policy mirror and associated tests; historical releases untouched. Public ZIP remains text-only with no executable or JSON requirement.
+- Documentation, legal review gates, adoption, roadmap and deployment updated. Independent review, 14 remaining translations and live deployment remain open.

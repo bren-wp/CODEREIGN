@@ -11,3 +11,5 @@ Autorisé ne vaut que pour la finalité indiquée; interdit ne confère aucun dr
 Avant adoption, vérifier les droits, les licences existantes et les exceptions légales; lier la politique exacte à la version de licence. Les droits antérieurs sont préservés. La licence ne bloque pas techniquement l’accès.
 
 [MITCRL draft 4 — English source](../../versions/MITCRL-1.0-draft-4/LICENSE) · [MITCRL-POLICY.json](../../MITCRL-POLICY.json) · [Languages](README.md)
+
+[Traduction intégrale informative](fr-full-draft.md).

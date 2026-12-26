@@ -1,0 +1,45 @@
+MIT + Creator Rights License (MITCRL) — Eigenständige NoAI-Lizenz
+Version 1.0 — CONSULTATION DRAFT 1
+Vorgeschlagene Kennung: LicenseRef-MITCRL-Standalone-NoAI-1.0-draft-1
+Projekt: MITCRL — https://mitcrl.com
+Herausgeberbezeichnung: Brendigo LTD (Angabe des Eigentümers; Rechtsstatus nicht bestätigt)
+
+WICHTIG: Dies ist ein nicht wirksamer Konsultationsentwurf und keine Rechtseinräumung. Ersetzen Sie keine bestehende LICENSE-Datei durch diesen Entwurf. Die folgenden Bedingungen werden für eine nach juristischer Prüfung und ausdrücklicher Übernahme durch einen berechtigten Rechteinhaber fertiggestellte Fassung vorgeschlagen. Eine zusätzliche Richtliniendatei, Software oder ein externer Dienst soll keine Voraussetzung der eigenständigen Rechtseinräumung sein. Dies ist eine informative, nicht unabhängig sprachlich und rechtlich geprüfte Übersetzung des englischen Entwurfs.
+
+Copyright (c) [year] [rights holder]
+Erfasstes Werk: [project or precisely identified material]
+
+1. Geltungsbereich
+Das Werk ist das oben bezeichnete Material, auf das der berechtigte Rechteinhaber die endgültige Lizenz ausdrücklich anwendet, ausgenommen Material Dritter, unabhängig geschaffenes Material und Rechte, über die der Inhaber nicht verfügt. Empfänger ist eine Person oder Einrichtung, die das Werk erhält. Die nachstehende Einräumung betrifft nur Rechte, die der Inhaber rechtmäßig lizenzieren darf.
+
+2. Übliche Rechte
+Unter den Bedingungen dieser Lizenz räumt der Inhaber den Empfängern ein weltweites, nicht ausschließliches, vergütungsfreies Nutzungsrecht im Rahmen seines Urheberrechts ein, das Werk und Bearbeitungen für übliche Zwecke ohne KI zu nutzen, zu vervielfältigen, zu verändern, zu verbinden, zu veröffentlichen, zu verbreiten und Kopien zu verkaufen. Die Einräumung gestattet keine KI-Tätigkeit im Sinne von Abschnitt 3. Patent-, Marken- oder sonstige nicht damit zusammenhängende Rechte werden nicht stillschweigend eingeräumt.
+
+3. Ausdrücklicher Ausschluss von KI-Tätigkeiten
+Der Empfänger DARF Rechte am Werk nach dieser Lizenz NICHT für eine KI-Tätigkeit ausüben. Eine KI-Tätigkeit ist die Verwendung des Werks im Zusammenhang mit einem System künstlicher Intelligenz oder maschinellen Lernens für einen der folgenden Zwecke:
+(a) Inferenz, Aufnahme von Eingaben oder Kontext, KI-Assistenz oder Generierung;
+(b) Training oder Feinabstimmung einschließlich Modellanpassung;
+(c) Zusammenstellung, Vorbereitung oder Anreicherung von Trainings- oder Bewertungsdatensätzen;
+(d) Einbettungen, Indexierung oder Abruf für KI, einschließlich abrufgestützter Generierung;
+(e) Prüfung, Bewertung oder Leistungsvergleich von KI-Systemen;
+(f) Modelldestillation oder sonstige Übertragung erlernter Fähigkeiten;
+(g) Sammlung, automatisierte Extraktion, Kopieren, Vorverarbeitung, Tokenisierung, Speicherung, Aufbewahrung, Offenlegung oder Übertragung des Werks für einen solchen Zweck.
+
+Der Ausschluss gilt für lokale, entfernte, direkte, indirekte, selbst gehostete, gewerbliche und nicht gewerbliche KI-Nutzung, unabhängig von der Identität des Modellanbieters, Betreibers oder Vermittlers. Der Empfänger darf das Werk nicht Dritten für einen ausgeschlossenen KI-Zweck überlassen oder die Bedingung bewusst durch Umbenennung oder Aufteilung einer Tätigkeit umgehen. Gewöhnliches Kompilieren, Ausführen, Formatieren und Suchen ohne KI ist nicht allein wegen seiner Automatisierung ausgeschlossen.
+
+Alle vom Inhaber kontrollierten Rechte für ausgeschlossene KI-Tätigkeiten bleiben ausdrücklich vorbehalten, einschließlich Text- und Data-Mining, soweit das anwendbare Recht einen Vorbehalt gestattet. Öffentliche Zugänglichkeit, Schweigen, Repository-Zugriff, eine Roboteranweisung, eine technische Fähigkeit oder eine maschinenlesbare Erklärung allein gestatten keine ausgeschlossene Tätigkeit. Eine gesonderte ausdrückliche Erlaubnis eines berechtigten Inhabers oder eine anwendbare gesetzliche Ausnahme kann eine ansonsten vorbehaltene Handlung unabhängig davon gestatten.
+
+4. Hinweise und Verbreitung
+Empfänger, die das Werk, wesentliche Teile oder Bearbeitungen verbreiten, müssen den geltenden Urheberrechtshinweis, den vollständigen endgültigen Lizenztext und dessen Version beibehalten sowie Änderungen kenntlich machen, soweit dies zur Vermeidung einer Irreführung nachfolgender Empfänger erforderlich ist. Empfänger dürfen keine weitergehenden Rechte an geschütztem Material einräumen, als sie erhalten haben. Unabhängige Werke und Bestandteile Dritter behalten ihre eigenen Bedingungen; nicht zusammenhängender privater Quellcode muss nicht offengelegt werden. Ein optionaler maschinenlesbarer Hinweis kann die Lizenz wiedergeben, jedoch ihre Bedingungen nicht abschwächen.
+
+5. Bestehende Rechte und Recht
+Nichts in der Lizenz beschränkt nach zwingendem Recht zulässiges Verhalten oder schließt einen unverzichtbaren Ausnahmetatbestand aus, einschließlich anwendbarer Ausnahmen für wissenschaftliche Forschung. Zuvor wirksam eingeräumte Rechte und unabhängige Rechte bleiben unberührt. Die Veröffentlichung einer neuen Lizenz ändert keine früheren Vereinbarungen, Rechtseinräumungen von Beitragenden oder Lizenzen Dritter. Rechteinhaber müssen sicherstellen, dass sie über die Rechte verfügen, die sie lizenzieren wollen.
+
+6. Verstoß und Abhilfe
+Ein wesentlicher Verstoß gegen die Bedingungen liegt außerhalb der vorgeschlagenen Rechtseinräumung, soweit dies nach anwendbarem Recht bestimmt wird. Der Inhaber sollte konkret benachrichtigen und eine angemessene Gelegenheit zur Untersuchung und Behebung eines behebbaren Verstoßes geben. Die anwendbaren Regelungen zu Mitteilung, Abhilfe, Beendigung und Wiederherstellung bedürfen der abschließenden rechtlichen Prüfung. Automatisierte Feststellungen oder Behauptungen allein begründen keine Rechtsverletzung. Zwingende Rechtsbehelfe und rechtmäßig erworbene Rechte bleiben unberührt.
+
+7. Gewährleistung und Haftung
+Vorbehaltlich zwingenden Rechts wird das Werk ohne Zusicherungen hinsichtlich Eignung, Richtigkeit, Verfügbarkeit oder Freiheit von Rechtsverletzungen bereitgestellt. Die endgültige Haftungsbeschränkung, das anwendbare Recht, der zuständige Gerichtsstand und die Teilbarkeitsbestimmungen bedürfen vor Übernahme einer rechtlichen Prüfung. Eine Zugehörigkeit, Billigung oder Zertifizierung wird nicht vorausgesetzt.
+
+8. Version und Auslegung
+Diese eigenständige Konsultationsversion bleibt nach Veröffentlichung unverändert. Änderungen erfordern eine neue Version und eine gesonderte Übernahme durch den Inhaber. Informative Übersetzungen gehen einem endgültigen Originaltext nicht vor. Eine optionale Signatur oder ein Manifest kann technische Nachweise erbringen, stellt jedoch weder eine rechtliche Berechtigung noch die Wirksamkeit einer Rechtseinräumung fest.

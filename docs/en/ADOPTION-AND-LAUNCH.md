@@ -1,9 +1,10 @@
-# Launch and adoption plan
-Phase 0: establish authoritative repo, project scope, recognizable brand, clear status, verified domain candidates and legal review. Do not publish draft license as approved.
-Phase 1: publish functional local generator and CLI, examples, tested CI, real screenshots. Explain what policies can and cannot do. Offer 26 localized explanatory guides and informational Croatian, German and Spanish full-text translations; require native-language and legal review before approved translation status.
-Phase 2: publish approved versioned license family only after counsel; preserve older valid grants. Write FAQ, compatibility guide, example migrations, and reviewer instructions. 
-Phase 3: scanner, CI integration, signed manifests; independent technical evaluation; accept external issues/PRs with contributor provenance.
-Phase 4: optional registry and Pulse; consent and ownership checks, duplicate suppression, measured real adoption, transparent counting method and opt-out.
-Phase 5: SDK/API and organizational tooling. Paid support or separately negotiated grants are optional; public local tooling remains free. No tracking, artificial star campaigns, fake endorsements, or defamatory claims.
- 
-GitHub README must lead with real installation and live capabilities, link to license status and documentation, not marketing promises. Community posts should be factual and describe only verified project capabilities. Domain purchase and trademark filing require explicit owner approval.
+# Adoption and launch
+
+Use the [standalone plain-text consultation proposal](../../licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-1.txt) and [legal review checklist](LEGAL-REVIEW-CHECKLIST.md). The public website downloads one text file. Earlier drafts and technical evidence are archived, not prerequisites.
+
+1. Complete translations and obtain independent legal/native-language review.
+2. Confirm holder authority, prior rights, trademark/domain clearance and live hosting.
+3. Approve an immutable final license version and verify actual adoption by an authorized holder without changing existing grants.
+4. Verify exact text, one-file generator, archive checksums and published website before stable release.
+
+No fabricated project adoption, certification, live deployment or legal approval. Development prereleases are not final licenses.

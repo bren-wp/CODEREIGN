@@ -1,5 +1,7 @@
 # Architecture and interfaces
 
+> Historical/internal reference for the earlier configurable draft and development tooling. The current public license is the separate standalone NoAI consultation text; no application, JSON declaration or CLI is needed for its proposed adoption. See the [current documentation](../README.md).
+
 MITCRL is the public license and website identity; CODEREIGN is its optional technical tooling. The canonical English draft and the JSON schema are separate: a policy expresses intended permissions, not an operative grant.
 
 ## Current layers
