@@ -27,3 +27,5 @@ The license text expresses the proposed reservations. Sitemap and robots metadat
 The browser acceptance test runs the extracted website ZIP in Chromium through the runner's installed ChromeDriver. It checks all 26 downloads offline and via a local HTTP server, right-to-left Arabic display, language switching, input handling, mobile layout and a disabled form if a required script fails. The test uses fictional sample inputs and checks exact bytes. This is not a test of mitcrl.com or of actual license adoption.
 
 Live acceptance requires the approved host and domain control, successful HTTPS and certificate checks, correct canonical redirects, matching release bytes for each text and static file, and verification of actual response headers and browser behavior. A ZIP or DNS record alone does not establish deployment.
+
+Owner decision: prepare and verify the website ZIP only for now. Do not activate hosting, change DNS or claim live deployment.

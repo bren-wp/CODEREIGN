@@ -116,12 +116,13 @@ def check_page(driver,site,url,download_dir,codes):
     assert driver.js("return document.querySelector('#preview').hidden && document.querySelector('#download-retry').hidden")
     assert driver.js("return document.querySelector('#status').textContent")=="Check the project, holder and year."
     assert not list(download_dir.iterdir())
-    # No external network request by the website, including during downloads.
+    # Browser-internal UI resources (chrome://) are not external network requests.
+    # Any HTTP(S) request beyond the loopback test server must fail.
     for entry in driver.logs("performance"):
         message=json.loads(entry["message"])["message"]
         if message.get("method")!="Network.requestWillBeSent":continue
         resource=message["params"]["request"]["url"]
-        assert resource.startswith(("file:","http://127.0.0.1:","blob:","data:","about:")),resource
+        assert resource.startswith(("file:","http://127.0.0.1:","blob:","data:","about:","chrome://","chrome-untrusted://")),resource
     print(f"PASS Chromium {url.split(':')[0]}: {len(codes)} exact personalized downloads, locale switch, RTL, invalid input and local-only requests",flush=True)
 
 def main():
