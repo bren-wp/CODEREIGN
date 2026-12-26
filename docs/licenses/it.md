@@ -11,3 +11,5 @@ Consentito vale soltanto per lo scopo indicato; vietato non conferisce diritti; 
 Prima dell’adozione verificare titolarità, licenze esistenti ed eccezioni legali; collegare la politica esatta e la versione della licenza. Restano salvi i diritti precedenti. La licenza non impedisce tecnicamente l’accesso.
 
 [MITCRL draft 4 — English source](../../versions/MITCRL-1.0-draft-4/LICENSE) · [MITCRL-POLICY.json](../../MITCRL-POLICY.json) · [Languages](README.md)
+
+[Traduzione integrale informativa](it-full-draft.md).

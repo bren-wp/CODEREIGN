@@ -22,7 +22,9 @@ jobs:
           cache: false
       - run: python tests/check_publication.py
       - run: python tests/check_documentation.py
+      - run: python tests/check_website.py
       - run: node --check website/app.js
+      - run: node tests/check_review.js
       - run: go vet ./...
       - run: go test -v ./...
       - run: go run ./cmd/codereign license
@@ -39,12 +41,12 @@ jobs:
       - run: go build -trimpath -o dist/ ./cmd/codereign
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
-          name: codereign-v0.2.5-dev-${{ matrix.os }}
+          name: codereign-v0.2.6-dev-${{ matrix.os }}
           path: dist/
           if-no-files-found: error
   prerelease:
     # Publish only this authorized development candidate, after the complete matrix.
-    if: github.event_name == 'push' && github.ref == 'refs/heads/development/mitcrl'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/development/mitcrl-v0.2.6'
     needs: test
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -54,7 +56,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with:
-          pattern: codereign-v0.2.5-dev-*
+          pattern: codereign-v0.2.6-dev-*
           path: candidate-artifacts
       - name: Package verified candidates
         shell: bash
@@ -66,7 +68,7 @@ jobs:
           import zipfile
           root = Path('candidate-artifacts')
           for osname in ('ubuntu-latest','windows-latest','macos-latest'):
-              name = 'codereign-v0.2.5-dev-' + osname
+              name = 'codereign-v0.2.6-dev-' + osname
               files = list((root/name).rglob('*'))
               binaries = [p for p in files if p.is_file()]
               expected = 'codereign.exe' if osname == 'windows-latest' else 'codereign'
@@ -76,6 +78,7 @@ jobs:
               with zipfile.ZipFile(Path('release-assets')/(name+'.zip'),'w',zipfile.ZIP_DEFLATED) as z:
                   z.write(binaries[0],expected)
           PY
+          python3 scripts/package_website.py release-assets/mitcrl-website-v0.2.6-dev.zip
           (cd release-assets && sha256sum *.zip > SHA256SUMS.txt)
       - name: Create immutable development prerelease
         env:
@@ -85,9 +88,9 @@ jobs:
         run: |
           set -euo pipefail
           # Never publish a superseded head or overwrite an existing version/tag.
-          head="$(gh api "repos/$GH_REPO/git/ref/heads/development/mitcrl" --jq .object.sha)"
+          head="$(gh api "repos/$GH_REPO/git/ref/heads/development/mitcrl-v0.2.6" --jq .object.sha)"
           if [ "$head" != "$GITHUB_SHA" ]; then echo "Superseded candidate: no release."; exit 0; fi
-          existing="$(git ls-remote --tags origin refs/tags/v0.2.5-dev)"
+          existing="$(git ls-remote --tags origin refs/tags/v0.2.6-dev)"
           if [ -n "$existing" ]; then echo "Development version already tagged; not overwritten."; exit 0; fi
           printf 'Development prerelease from validated matrix, commit %s. Draft policies and asserted consent findings are not legal grants. No stable license, trademark clearance or domain acquisition is claimed.\n' "$GITHUB_SHA" > release-notes.txt
-          gh release create v0.2.5-dev release-assets/* --target "$GITHUB_SHA" --prerelease --title "CODEREIGN v0.2.5-dev" --notes-file release-notes.txt
+          gh release create v0.2.6-dev release-assets/* --target "$GITHUB_SHA" --prerelease --title "CODEREIGN v0.2.6-dev" --notes-file release-notes.txt

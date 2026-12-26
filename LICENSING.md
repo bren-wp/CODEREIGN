@@ -21,3 +21,5 @@ For now the root draft is available for review—not a replacement for the exist
 
 ## Languages
 [26 localized license guides](docs/licenses/README.md) are informational summaries. No translated guide amends the exact English draft or constitutes a legally approved translation.
+
+Official owner-selected project domain: [mitcrl.com](https://mitcrl.com). MITCRL is not a registered trademark of the project; the owner reports no other identical registered mark. No independent trademark clearance, DNS control or live deployment evidence is asserted.

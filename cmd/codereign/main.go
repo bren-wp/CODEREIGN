@@ -14,7 +14,7 @@ import(
  "os"
  "time"
 )
-const version="0.2.5-dev"
+const version="0.2.6-dev"
 func openRegular(path string)(*os.File,error){
  info,e:=os.Lstat(path);if e!=nil{return nil,e};if !info.Mode().IsRegular(){return nil,fmt.Errorf("regular file required")}
  f,e:=os.Open(path);if e!=nil{return nil,e};actual,e:=f.Stat();if e!=nil||!actual.Mode().IsRegular()||!os.SameFile(info,actual){f.Close();return nil,fmt.Errorf("file changed while opening")};return f,nil

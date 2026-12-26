@@ -34,4 +34,4 @@ Za vlastiti projekt otvorite `website/index.html`, unesite projekt i nositelja p
 
 [Upute](docs/hr/upute.md) · [Prava i pristanak](docs/hr/PRAVA-0.2.0.md) · [Glavna specifikacija](docs/hr/GLAVNA-SPECIFIKACIJA.md) · [Engleski README](README.md) · [CLI](docs/en/CLI-REFERENCE.md) · [Plan razvoja](ROADMAP.md) · [30 poglavlja i 12 modula](docs/ACCEPTANCE.md).
 
-Izdavački naziv: **Brendigo LTD** · [brendigo.com](https://brendigo.com) · info@brendigo.com. Domena, žig, pravna potvrda, puna sigurnosna i produkcijska verifikacija ostaju obvezni.
+Izdavački naziv: **Brendigo LTD** · [brendigo.com](https://brendigo.com) · info@brendigo.com. Službena domena: [mitcrl.com](https://mitcrl.com). MITCRL nije registrirani žig; vlasnik navodi da isti naziv nije registriran kod drugih. Neovisna provjera ranijih prava, DNS-a, hostinga, pravna potvrda i puna sigurnosna verifikacija ostaju obvezni.

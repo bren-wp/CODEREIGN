@@ -11,3 +11,7 @@ MITCRL candidate: legacy schema 9/9, current schema valid examples and 21 invali
 Current documentation candidate: 26 localized explanatory guides and offline pages; automated link, language catalog and SVG checks. Latest-head Go and platform CI, native-language/legal translation review and full browser acceptance remain independent gates.
 
 2026-12-25: push CI #19 at 0eaa31c completed successfully on Linux, Windows and macOS; prerelease log confirmed https://github.com/bren-wp/CODEREIGN/releases/tag/v0.2.4-dev. PR CI #20 macOS hosted-runner waiting at time checked, not a code error. New 0.2.5 candidate requires its own CI. Local checks verified schema 0.3.0, four digest bindings and detached fixture signatures with an independent Python implementation.
+
+2026-12-25: CI #21 (push) and #22 (PR) completed all three platform tests for d090f58; #21 release log confirmed https://github.com/bren-wp/CODEREIGN/releases/tag/v0.2.5-dev. v0.2.6 candidate must pass its own latest-head CI. Domain mitcrl.com is owner-designated; web/RDAP lookup inaccessible in the research tool, so DNS and hosting remain unverified. Local static website metadata, sitemap, mirror and reproducible archive tests passed.
+
+2026-12-26: previous PR #2 was merged by the owner at 4831e47. No other open PR was found; continuation uses one new development branch and PR. v0.2.6 local checks now cover 44 canonical HTML pages, 26 language alternates, 917 local links, exact archive/reader, and review notice SHA-256. Live website publication and legal clearance remain unverified.

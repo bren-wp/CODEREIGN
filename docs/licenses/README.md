@@ -36,3 +36,7 @@ Hrvatski: [cjeloviti informativni prijevod nacrta 4](hr-full-draft.md), nije pra
 Deutsch: [Vollständige informative Übersetzung](de-full-draft.md) — informational full-text translation, not legally reviewed.
 
 Español: [Traducción informativa completa](es-full-draft.md) — informational full-text translation, not legally reviewed.
+
+Français: [Traduction intégrale informative](fr-full-draft.md) — informational full-text translation, not legally reviewed.
+
+Italiano: [Traduzione integrale informativa](it-full-draft.md) — informational full-text translation, not legally reviewed.

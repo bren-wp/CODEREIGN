@@ -6,3 +6,5 @@ Current controls: strict UTF-8 JSON up to 64 KiB, duplicate/unknown fields rejec
 Manifest v0.3.0 now binds the exact embedded draft license, policy, work and independently pinned issuer public key using domain-separated Ed25519 signatures. Consent and manifest must share the same pinned issuer. Signature verification does not establish legal identity or revocation status. Bounded AND/OR compatibility analysis prevents unbounded alternative expansion.
 
 CI actions are pinned to resolved upstream commit SHAs (checkout v4, setup-go v5, upload/download-artifact v4); the matrix does not persist checkout credentials. Prerelease retains narrowly scoped contents-write permission only after a successful matrix. Pinning does not replace independent source and vulnerability review.
+
+Static website release packaging rejects source symlinks and hidden paths, uses exclusive archive creation and deterministic metadata, and verifies exact draft and policy mirrors. Do not deploy until the owner confirms the actual mitcrl.com DNS and host control.

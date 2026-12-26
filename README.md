@@ -6,13 +6,13 @@
 <p align="center"><strong>Build freely. Choose how your work is used.</strong></p>
 <p align="center">
   <a href="LICENSE-MITCRL">📜 License draft</a> ·
-  <a href="website/index.html">🌐 Website source</a> ·
+  <a href="https://mitcrl.com">🌐 Official website domain</a> · <a href="website/index.html">Website source</a> ·
   <a href="docs/licenses/README.md">🌍 26 languages</a> ·
   <a href="docs/en/MITCRL-GUIDE.md">⚙️ Adoption guide</a> ·
   <a href="https://github.com/bren-wp/CODEREIGN/releases">📦 Development releases</a>
 </p>
 
-> **Development and consultation status:** MITCRL 1.0 draft 4 is a non-operative, source-available license proposal. No legal approval, OSI approval, registered trademark, acquired domain or stable release is claimed. Existing CODEREIGN tooling remains under its operative MIT grant. The publisher designation **Brendigo LTD** is owner-selected; legal entity status remains pending verification. [Licensing and attribution](LICENSING.md).
+> **Development and consultation status:** MITCRL 1.0 draft 4 is a non-operative, source-available license proposal. No legal approval, OSI approval, registered trademark or stable release is claimed. Existing CODEREIGN tooling remains under its operative MIT grant. The publisher designation **Brendigo LTD** is owner-selected; legal entity status remains pending verification. [Licensing and attribution](LICENSING.md).
 
 ## ✨ A license built around creator choice
 
@@ -55,7 +55,7 @@ go run ./cmd/codereign verify-manifest examples/noai-manifest-0.2.0.json example
 go test ./...
 ```
 
-For a policy allowing any AI purpose or requiring consent, use `LicenseRef-MITCRL-Configurable-1.0-draft-4`. Go 1.22 is the declared minimum for the current tool module. Do not copy a draft over existing licenses. See [step-by-step project adoption](docs/en/MITCRL-GUIDE.md) and [CLI reference](docs/en/CLI-REFERENCE.md).
+For a policy allowing any AI purpose or requiring consent, use `LicenseRef-MITCRL-Configurable-1.0-draft-4`. The browser also exports a separate project review notice, binding the exact policy SHA-256 without rewriting the canonical draft. Go 1.22 is the declared minimum for the current tool module. Do not copy a draft over existing licenses. See [step-by-step project adoption](docs/en/MITCRL-GUIDE.md) and [CLI reference](docs/en/CLI-REFERENCE.md).
 
 <img src="branding/readme/rights-flow.svg" alt="Four stages: choose policy, bind bytes, verify evidence, review adoption" width="100%">
 
@@ -63,7 +63,7 @@ For a policy allowing any AI purpose or requiring consent, use `LicenseRef-MITCR
 
 [English](docs/licenses/en.md) · [Hrvatski](docs/licenses/hr.md) · [Deutsch](docs/licenses/de.md) · [Français](docs/licenses/fr.md) · [Español](docs/licenses/es.md) · [Italiano](docs/licenses/it.md) · [Português](docs/licenses/pt.md) · [Nederlands](docs/licenses/nl.md) · [Polski](docs/licenses/pl.md) · [Čeština](docs/licenses/cs.md) · [Slovenčina](docs/licenses/sk.md) · [Slovenščina](docs/licenses/sl.md) · [Magyar](docs/licenses/hu.md) · [Română](docs/licenses/ro.md) · [Български](docs/licenses/bg.md) · [Ελληνικά](docs/licenses/el.md) · [Svenska](docs/licenses/sv.md) · [Dansk](docs/licenses/da.md) · [Suomi](docs/licenses/fi.md) · [Українська](docs/licenses/uk.md) · [Türkçe](docs/licenses/tr.md) · [العربية](docs/licenses/ar.md) · [日本語](docs/licenses/ja.md) · [한국어](docs/licenses/ko.md) · [简体中文](docs/licenses/zh-Hans.md) · [हिन्दी](docs/licenses/hi.md).
 
-[Browse all language guides on the website](website/languages/index.html). These are localized explanatory summaries, not full legally reviewed translations or operative license versions. Full informational translations in [Croatian](docs/licenses/hr-full-draft.md), [German](docs/licenses/de-full-draft.md) and [Spanish](docs/licenses/es-full-draft.md) are also available, pending legal and native-language review. The existing generator UI is English/Croatian.
+[Browse all language guides on the website](website/languages/index.html). These are localized explanatory summaries, not full legally reviewed translations or operative license versions. Full informational translations in [Croatian](docs/licenses/hr-full-draft.md), [German](docs/licenses/de-full-draft.md), [Spanish](docs/licenses/es-full-draft.md), [French](docs/licenses/fr-full-draft.md) and [Italian](docs/licenses/it-full-draft.md) are also available, pending legal and native-language review. The existing generator UI is English/Croatian.
 
 ## 📚 Documentation
 
@@ -73,7 +73,7 @@ For a policy allowing any AI purpose or requiring consent, use `LicenseRef-MITCR
 | Technical reference | [CLI](docs/en/CLI-REFERENCE.md) · [Architecture](docs/en/architecture.md) · [Rights engine](docs/en/RIGHTS-ENGINE-0.2.0.md) · [Authenticated manifest](docs/en/AUTHENTICATED-MANIFEST.md) |
 | Legal and security | [Legal design](docs/en/legal.md) · [Security](SECURITY.md) · [Governance](GOVERNANCE.md) |
 | Delivery | [Roadmap](ROADMAP.md) · [30 chapters / 12 modules](docs/ACCEPTANCE.md) · [Changelog](CHANGELOG.md) · [Verification](VERIFICATION.txt) |
-| Brand and website | [Brand guidelines](branding/GUIDELINES.md) · [Domain strategy](branding/DOMAIN-STRATEGY.md) · [Website](website/index.html) |
+| Brand and website | [Brand guidelines](branding/GUIDELINES.md) · [Domain strategy](branding/DOMAIN-STRATEGY.md) · [Website](website/index.html) · [Deployment guide](docs/en/WEBSITE-DEPLOYMENT.md) · [License portal](website/license.html) · [Clause guide](website/guide.html) · [Project checklist](website/adoption.html) |
 | Croatian documentation | [README.hr.md](README.hr.md) · [Upute](docs/hr/upute.md) · [Prava](docs/hr/PRAVA-0.2.0.md) |
 | All documentation | [Documentation directory](docs/README.md) |
 
@@ -83,6 +83,6 @@ All 30 development chapters and 12 modules remain mandatory. Some modules are pa
 
 ## 🏢 Publisher and contact
 
-Owner-selected designation: **Brendigo LTD** · [brendigo.com](https://brendigo.com) · [info@brendigo.com](mailto:info@brendigo.com). The publisher's legal entity status, name/trademark clearance and domain ownership remain release gates. The proposed public domain is mitcrl.org, not an asserted active or owned site.
+Owner-selected designation: **Brendigo LTD** · [brendigo.com](https://brendigo.com) · [info@brendigo.com](mailto:info@brendigo.com). The official domain selected by the owner is [mitcrl.com](https://mitcrl.com). MITCRL is not represented as a registered trademark. The owner states that no other party has registered the identical mark; independent clearance, DNS/hosting verification and legal entity review remain release gates.
 
 <p align="center"><strong>MITCRL · Original creator-rights project · CODEREIGN tooling</strong></p>

@@ -14,3 +14,5 @@
 /examples/noai-manifest-0.2.0.json -text
 /examples/noai-manifest-0.3.0.json -text
 /examples/noai-consent-0.3.0.json -text
+/website/MITCRL-POLICY.json -text
+/website/versions/*.txt -text

@@ -40,3 +40,10 @@ Initial draft foundation and detailed strategy: policy schema, validator, inspec
 - Cross-platform signed fixtures and negative regression tests.
 - Added full informational German and Spanish license translations, alongside Croatian.
 - Pinned CI actions to resolved upstream commit SHAs; disabled persisted checkout credentials in the read-only matrix and bounded execution time.
+
+## 0.2.6-dev — website origin and deployment candidate
+- Owner-designated official domain mitcrl.com, canonical metadata, sitemap, CNAME and exact draft policy mirror. No claim of independently verified DNS/control or trademark clearance.
+- Reproducible, non-overwriting static website release archive and cross-platform deployment checks.
+- Added full informational French and Italian translations alongside Croatian, German and Spanish.
+- Added original license-first reference portal with exact full-text reader, archived drafts, clause guide, compatibility comparison, adoption checklist, FAQ, verification guide, project evidence and site information pages.
+- Added local personalized project review notice export and SHA-256 regression tests; never modifies canonical draft bytes.

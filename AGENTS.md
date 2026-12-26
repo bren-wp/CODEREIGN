@@ -14,3 +14,5 @@
 - Keep branding/DOMAIN-STRATEGY.md and docs/en/MASTER-SPECIFICATION.md as permanent product criteria. Domain selection, ownership, trademark checks and actual acquisition are distinct; never advertise unowned domains.
 - Use independently measurable product capabilities rather than claiming legal superiority. Never present draft MITCRL as enforceable.
 - Permanent identity: MITCRL is the public license acronym and official website identity; CODEREIGN is the repository/tooling name. Preserve legacy CRL profile IDs and immutable issued materials. Keep original terms, purpose-based consent and the root MIT tooling grant intact.
+
+- Official public domain: mitcrl.com only. MITCRL is not represented as a registered trademark; owner reports no other identical registered mark. Do not claim independent trademark clearance, DNS control or deployment without evidence.

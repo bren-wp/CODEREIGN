@@ -4,7 +4,7 @@ Current scope: all 30 chapters and 12 modules, no substitutions. This matrix rec
 
 | # | Chapter | Current status / required acceptance |
 |---:|---|---|
-| 1 | Original branding | Draft assets and 26 language guides; verify trademark and domain ownership. |
+| 1 | Original branding | Draft assets and 26 language guides; mitcrl.com selected; verify DNS/hosting and prior rights. |
 | 2 | Native license framework | Five draft profiles; obtain final legal review and lawful adoption. |
 | 3 | Rights definitions | Draft 4 explicit seven AI purposes plus linked activity; verify legal scope. |
 | 4 | Schemas | 0.1.0 / 0.2.0 strict validation; schema/Go consistency and malformed fixtures. |
@@ -25,14 +25,14 @@ Current scope: all 30 chapters and 12 modules, no substitutions. This matrix rec
 | 19 | Pulse | Pending; only factual deduplicated analytics, no fabricated activity. |
 | 20 | Commercial permissions | Draft profile; executed agreement lifecycle and authority review pending. |
 | 21 | SDK / API | Pending; versioned interoperability and access-control tests. |
-| 22 | Web and languages | Static bilingual generator; 26 explanatory guides; reviewed full translations and publication pending. |
+| 22 | Web and languages | Static bilingual generator and review notice; full license reader, nine-clause guide, comparison, adoption checklist and reference pages; 26 explanatory guides, five full informational translations and reproducible static deployment ZIP; reviewed full translations and live publication pending. |
 | 23 | Documentation | CLI, guides, README, matrix and localized pages; independent accuracy and localization review pending. |
-| 24 | SEO | Semantic source; canonical domain, indexing and structured-data acceptance pending. |
+| 24 | SEO | Semantic source; mitcrl.com canonical metadata and sitemap implemented; verify live indexing and domain control. |
 | 25 | Accessibility | Semantic HTML, focus and RTL guides; independently test WCAG-related requirements. |
 | 26 | Privacy and offline | Local core tools, static pages; verify network isolation and privacy review. |
 | 27 | Security | Bounded JSON, keys, hashes, strict profiles; independent threat review, dependency and supply-chain gates pending. |
 | 28 | Performance | Streaming work digest; measure CPU, RAM, disk and latency. |
-| 29 | Regression | Schema, hash, language/link, Go tests; verify actual CI results. |
+| 29 | Regression | Schema, hash, language/link, canonical URL, reproducible web package and Go tests; verify actual CI results. |
 | 30 | Production acceptance | Pending: complete legal, technical, security, accessibility and platform gates, verified stable release. |
 
 ## Twelve modules
