@@ -1,13 +1,13 @@
 "use strict";
 (function(root){
  function prepare(template,project,holder,year){
-  function name(v){if(typeof v!=="string")throw new Error("Missing field");v=v.trim();if(!v||Array.from(v).length>200||/[\x00-\x1f\x7f-\x9f\u2028\u2029\u202a-\u202e\u2066-\u2069]/.test(v))throw new Error("Invalid name");return v;}
+  function name(v){if(typeof v!=="string")throw new Error("Missing field");v=v.trim();if(!v||/\[year\]|\[rights holder\]|\[project or precisely identified material\]/.test(v)||Array.from(v).length>200||/[\x00-\x1f\x7f-\x9f\u061c\u200e\u200f\u2028\u2029\u202a-\u202e\u2066-\u2069]/.test(v))throw new Error("Invalid name");return v;}
   project=name(project);holder=name(holder);year=String(year).trim();
   if(!/^[0-9]{4}$/.test(year)||Number(year)<1900)throw new Error("Invalid year");
   const values={"[year]":year,"[rights holder]":holder,"[project or precisely identified material]":project};
   const counts=Object.fromEntries(Object.keys(values).map(k=>[k,0]));
   const output=template.replace(/\[year\]|\[rights holder\]|\[project or precisely identified material\]/g,key=>{counts[key]++;return values[key];});
-  if(Object.values(counts).some(n=>n!==1)||!template.includes("Version 1.0 — CONSULTATION DRAFT 1")||!template.includes("LicenseRef-MITCRL-Standalone-NoAI-1.0-draft-1"))throw new Error("Unexpected license template");
+  if(Object.values(counts).some(n=>n!==1)||!template.split("\n").slice(0,3).some(line=>line.includes("1.0")&&line.includes("CONSULTATION DRAFT 1"))||!template.includes("LicenseRef-MITCRL-Standalone-NoAI-1.0-draft-1"))throw new Error("Unexpected license template");
   return output;
  }
  if(typeof module!=="undefined"&&module.exports){module.exports={prepare};return;}
@@ -23,7 +23,7 @@
   try{
    const selected=form.elements.licenseLanguage.value;
    const text=prepare(root.MITCRL_TRANSLATIONS[selected],form.elements.project.value,form.elements.holder.value,form.elements.year.value);
-   preview.textContent=text;preview.hidden=false;
+   preview.dir=selected==="ar"?"rtl":"ltr";preview.lang=selected;preview.textContent=text;preview.hidden=false;
    const url=URL.createObjectURL(new Blob([text],{type:"text/plain;charset=utf-8"}));
    const link=document.createElement("a");link.href=url;link.download="MITCRL-LICENSE-DRAFT-"+selected+".txt";document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);
    status.textContent=translations[language].done;

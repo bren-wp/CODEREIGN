@@ -29,8 +29,17 @@ def outputs():
     catalog,data=collect()
     sha=lambda s:hashlib.sha256(s.encode("utf-8")).hexdigest()
     paths={}
-    js='"use strict";\n// Standalone consultation text; translations are not approved.\nglobalThis.MITCRL_STANDALONE='+json.dumps(data["en"][1],ensure_ascii=False)+';\nglobalThis.MITCRL_TRANSLATIONS=Object.freeze('+json.dumps({k:v[1] for k,v in data.items()},ensure_ascii=False,separators=(",",":"))+');\n'
-    paths[SITE/"standalone-data.js"]=js.encode()
+    # Keep offline support without one oversized generated source file.
+    groups=[list(data)[i:i+5] for i in range(0,len(data),5)]
+    for i,group in enumerate(groups):
+        filename="standalone-data.js" if i==0 else f"standalone-data-{i}.js"
+        obj=json.dumps({k:data[k][1] for k in group},ensure_ascii=False,separators=(",",":"))
+        js='"use strict";\n// Generated informational consultation text; not legally approved.\n'
+        if i==0:
+            js+='globalThis.MITCRL_STANDALONE='+json.dumps(data["en"][1],ensure_ascii=False)+';\nglobalThis.MITCRL_TRANSLATIONS=Object.create(null);\n'
+        js+='Object.assign(globalThis.MITCRL_TRANSLATIONS,'+obj+');\n'
+        if i==len(groups)-1:js+='Object.freeze(globalThis.MITCRL_TRANSLATIONS);\n'
+        paths[SITE/filename]=js.encode()
     rows=["# Standalone NoAI — translation review status","","Reference: "+ID,"","Source SHA-256: "+sha(data["en"][1]),"","All translations are informational, complete by structural check only. Native-language and independent legal review remain pending. The 26-language target includes the English original.","","| Language | Coverage | Exact SHA-256 | Native/legal review |","|---|---|---|---|"]
     links=[]
     for item in catalog:
@@ -51,6 +60,9 @@ def outputs():
     options=''.join(f'<option value="{r["code"]}">{escape(r["name"])}</option>' for r in catalog if r["code"] in data)
     text,n=re.subn(r'<select name="licenseLanguage">.*?</select>','<select name="licenseLanguage">'+options+'</select>',index.read_text(encoding="utf-8"),count=1)
     assert n==1
+    tags=''.join('<script defer src="'+("standalone-data.js" if i==0 else f"standalone-data-{i}.js")+'"></script>' for i in range(len(groups)))
+    text,n=re.subn(r'(?:<script defer src="standalone-data(?:-[0-9]+)?\.js"></script>)+',tags,text,count=1)
+    assert n==1, "Missing generated script tags"
     paths[index]=text.encode()
     return paths
 if __name__=="__main__":

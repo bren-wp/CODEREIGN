@@ -10,7 +10,7 @@ Reference: Standalone NoAI 1.0 consultation draft 1. This checklist is a review 
 | Exceptions and AI reservations | Review mandatory exceptions and national implementation of Article 3 and Article 4 of EU Directive 2019/790 where applicable; assess appropriate reservation signals | Pending |
 | Remedies | Finalize legally reviewed notice, cure, termination, reinstatement and remedies | Pending |
 | Liability and interpretation | Finalize governing law, competent forum, liability and severability terms | Pending |
-| Translations | Verify each complete translation against the exact English source, by native-language and legal reviewers | Pending |
+| Translations | All 26 draft text versions exist; verify the 25 translations against the exact English source, by native-language and legal reviewers | Pending |
 | Trademark and domain | Document independent exact/similarity clearance and registrar/hosting control | Pending |
 | Real adoption | After final approval, verify an authorized rights holder has expressly adopted the exact final text for a specified work without disturbing valid pre-existing grants | Pending |
 | Stable release | Verify exact final text, translations, site, archive checksums, legal approvals and owner authorization | Pending |

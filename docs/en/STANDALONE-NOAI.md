@@ -1,6 +1,6 @@
 # MITCRL — standalone NoAI consultation proposal
 
-The [standalone NoAI text](../../licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-1.txt) is a separate, original review candidate for users wanting one plain-text license. It is not operative and does not replace the existing immutable MITCRL 1.0 draft 4 or its configurable profiles. The optional draft-4 manifest and policy verifier do not authenticate this new candidate. The [standalone translation ledger](../licenses/STANDALONE-TRANSLATIONS.md) records current translations; the earlier draft-4 translations remain separately archived.
+The [standalone NoAI text](../../licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-1.txt) is a separate, original review candidate for users wanting one plain-text license. It is not operative and does not replace the existing immutable MITCRL 1.0 draft 4 or its configurable profiles. The optional draft-4 manifest and policy verifier do not authenticate this new candidate. The [standalone translation ledger](../licenses/STANDALONE-TRANSLATIONS.md) records all 25 informative translations and English (26/26 text versions; independent review pending); the earlier draft-4 translations remain separately archived.
 
 ## Intended final adoption after legal approval
 

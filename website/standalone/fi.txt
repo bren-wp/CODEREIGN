@@ -1,0 +1,45 @@
+MIT + Creator Rights License (MITCRL) — itsenäinen NoAI
+Versio 1.0 — CONSULTATION DRAFT 1 (kuulemisluonnos)
+Ehdotettu tunniste: LicenseRef-MITCRL-Standalone-NoAI-1.0-draft-1
+Hanke: MITCRL — https://mitcrl.com
+Julkaisijan nimitys: Brendigo LTD (omistajan ilmoittama; oikeudellista asemaa ei ole tarkistettu)
+
+TÄRKEÄÄ: Tämä on oikeusvaikutuksettoman kuulemisehdotuksen informatiivinen käännös, ei oikeuksien myöntäminen. Älä korvaa nykyistä LICENSE-tiedostoa tällä luonnoksella. Ehtoja ehdotetaan lopulliseen versioon oikeudellisen arvioinnin ja toimivaltaisen oikeudenhaltijan nimenomaisen hyväksymisen jälkeen. Itsenäisen luvan edellytykseksi ei ehdoteta käytäntötiedostoa, ohjelmistoa tai ulkoista palvelua.
+
+Copyright (c) [year] [rights holder]
+Lisenssin kattama teos: [project or precisely identified material]
+
+1. Soveltamisala
+Teos on yllä yksilöity aineisto, johon toimivaltainen oikeudenhaltija nimenomaisesti soveltaa lopullista lisenssiä, pois lukien kolmansien aineisto, itsenäisesti luotu aineisto ja oikeudet, joita haltija ei hallitse. Vastaanottaja on Teoksen vastaanottava henkilö tai yhteisö. Alla myönnettävä lupa koskee vain oikeuksia, jotka haltija voi laillisesti lisensoida.
+
+2. Tavanomaiset oikeudet
+Lisenssin ehtojen mukaisesti haltija myöntää Vastaanottajille tekijänoikeutensa nojalla maailmanlaajuisen, ei-yksinomaisen, rojaltivapaan luvan käyttää, jäljentää, muokata, yhdistää, julkaista, levittää ja myydä Teoksen ja muunnelmien kappaleita tavanomaisiin tekoälyttömiin tarkoituksiin. Lupa ei oikeuta kohdassa 3 määriteltyyn tekoälytoimintaan. Patentti-, tavaramerkki- tai muita asiaan liittymättömiä oikeuksia ei myönnetä hiljaisesti.
+
+3. Tekoälytoiminnan nimenomainen poissulkeminen
+Vastaanottaja EI SAA käyttää Teokseen kohdistuvia oikeuksia tämän lisenssin nojalla mihinkään tekoälytoimintaan. Tekoälytoiminta tarkoittaa Teoksen käyttöä tekoäly- tai koneoppimisjärjestelmän yhteydessä mihin tahansa seuraavista tarkoituksista:
+(a) päättely, kehotteen tai kontekstin syöttäminen, tekoälyavustus tai generointi;
+(b) kouluttaminen tai hienosäätö, mukaan lukien mallin mukauttaminen;
+(c) koulutus- tai arviointiaineistojen kokoaminen, valmistelu tai rikastaminen;
+(d) upottaminen, indeksointi tai haku tekoälyä varten, mukaan lukien haulla täydennetty generointi;
+(e) tekoälyjärjestelmien testaus, arviointi tai suorituskyvyn vertailu;
+(f) mallin tislaus tai muu opittujen kykyjen siirtäminen;
+(g) Teoksen kerääminen, automatisoitu poiminta, kopiointi, esikäsittely, tokenisointi, tallentaminen, säilyttäminen, luovuttaminen tai siirtäminen tällaiseen tarkoitukseen.
+
+Poissulkeminen koskee paikallista, etäkäyttöä, suoraa, epäsuoraa, itse ylläpidettyä, kaupallista ja ei-kaupallista tekoälyn käyttöä mallin tarjoajasta, operaattorista tai välittäjästä riippumatta. Vastaanottaja ei saa toimittaa Teosta toiselle poissuljettuun tekoälytarkoitukseen tai tarkoituksellisesti kiertää ehtoa nimeämällä toiminnan uudelleen tai jakamalla sen osiin. Tavanomainen tekoälytön kääntäminen, suorittaminen, muotoilu ja haku eivät ole poissuljettuja pelkän automaation vuoksi.
+
+Kaikki haltijan hallitsemat poissuljettuun tekoälytoimintaan liittyvät oikeudet pidätetään nimenomaisesti, mukaan lukien tekstin- ja tiedonlouhinta, kun sovellettava laki sallii pidättämisen. Julkinen saatavuus, vaikeneminen, pääsy tietovarastoon, robottiohje, tekninen mahdollisuus tai koneluettava ilmoitus ei yksinään anna lupaa. Toimivaltaisen haltijan erillinen nimenomainen lupa tai sovellettava lakisääteinen poikkeus voi itsenäisesti sallia muutoin pidätetyn toiminnan.
+
+4. Ilmoitukset ja levittäminen
+Teosta, olennaisia osia tai muunnelmia levittävien Vastaanottajien on säilytettävä sovellettava tekijänoikeusilmoitus, koko lopullinen lisenssiteksti ja sen versio sekä ilmoitettava muutokset tarvittaessa, jottei seuraavia vastaanottajia johdeta harhaan. He eivät saa myöntää suojattuun aineistoon saamiaan laajempia oikeuksia. Itsenäiset teokset ja kolmansien komponentit säilyttävät omat ehtonsa; asiaan liittymätöntä yksityistä lähdekoodia ei tarvitse paljastaa. Valinnainen koneluettava ilmoitus voi kuvastaa lisenssiä, mutta ei heikentää sen ehtoja.
+
+5. Olemassa olevat oikeudet ja laki
+Lisenssi ei rajoita pakottavan lain sallimaa toimintaa eikä sulje pois poikkeusta, josta ei voida poiketa, mukaan lukien sovellettavat tieteellisen tutkimuksen poikkeukset. Aiemmat pätevät luvat ja itsenäiset oikeudet säilyvät. Uuden lisenssin julkaisu ei muuta aiempia sopimuksia, osallistujien myöntämiä lupia tai kolmansien lisenssejä. Haltijoiden on varmistettava, että he hallitsevat lisensoitavaksi ehdottamiaan oikeuksia.
+
+6. Rikkominen ja oikeussuojakeinot
+Olennainen ehtojen rikkominen jää ehdotetun luvan ulkopuolelle sovellettavan lain määräämässä laajuudessa. Haltijan tulisi antaa yksilöity ilmoitus ja kohtuullinen mahdollisuus tutkia ja korjata korjattavissa oleva rikkomus. Ilmoitusta, korjaamista, päättymistä ja palauttamista koskevat ehdot edellyttävät lopullista oikeudellista arviointia. Automaattiset havainnot tai väitteet yksinään eivät osoita oikeudenloukkausta. Pakottavat oikeussuojakeinot ja laillisesti saavutetut oikeudet säilyvät.
+
+7. Takuut ja vastuu
+Pakottavan lain rajoissa Teos toimitetaan ilman vakuutuksia soveltuvuudesta, tarkkuudesta, saatavuudesta tai loukkaamattomuudesta. Lopulliset vastuunrajoitus-, lainvalinta-, toimivaltaista foorumia ja ehtojen erotettavuutta koskevat määräykset edellyttävät oikeudellista arviointia ennen hyväksymistä. Yhteyttä, tukea tai sertifiointia ei oleteta.
+
+8. Versio ja tulkinta
+Tämä itsenäinen kuulemisversio säilyy muuttumattomana julkaisemisen jälkeen. Muutokset vaativat uuden version ja haltijan erillisen hyväksymisen. Informatiiviset käännökset eivät syrjäytä lopullista alkuperäistekstiä. Valinnainen allekirjoitus tai manifesti voi osoittaa teknistä näyttöä, mutta ei oikeudellista toimivaltaa tai luvan pätevyyttä.

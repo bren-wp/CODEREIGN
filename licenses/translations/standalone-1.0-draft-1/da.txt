@@ -1,0 +1,45 @@
+MIT + Creator Rights License (MITCRL) — selvstændig NoAI
+Version 1.0 — CONSULTATION DRAFT 1 (høringsudkast)
+Foreslået identifikator: LicenseRef-MITCRL-Standalone-NoAI-1.0-draft-1
+Projekt: MITCRL — https://mitcrl.com
+Udgiverbetegnelse: Brendigo LTD (oplyst af ejeren; retlig status ikke verificeret)
+
+VIGTIGT: Dette er en informativ oversættelse af et høringsforslag uden retsvirkning, ikke en rettighedstildeling. Erstat ikke en eksisterende LICENSE med dette udkast. Vilkårene foreslås til en endelig version efter juridisk gennemgang og udtrykkelig vedtagelse af en berettiget rettighedshaver. Ingen politikfil, software eller ekstern tjeneste foreslås som forudsætning for den selvstændige tilladelse.
+
+Copyright (c) [year] [rights holder]
+Omfattet værk: [project or precisely identified material]
+
+1. Omfang
+Værket er materialet identificeret ovenfor, som den berettigede rettighedshaver udtrykkeligt underlægger den endelige licens, bortset fra tredjepartsmateriale, selvstændigt skabt materiale og rettigheder, som indehaveren ikke kontrollerer. En Modtager er en fysisk eller juridisk person, der modtager Værket. Tilladelsen nedenfor vedrører alene rettigheder, som indehaveren lovligt kan licensere.
+
+2. Almindelige rettigheder
+Under licensens vilkår giver indehaveren Modtagerne verdensomspændende, ikke-eksklusiv, royaltyfri tilladelse under sin ophavsret til at bruge, reproducere, ændre, kombinere, offentliggøre, distribuere og sælge kopier af Værket og bearbejdelser til almindelige formål uden AI. Tilladelsen omfatter ikke AI-aktivitet som defineret i afsnit 3. Ingen patent-, varemærke- eller uvedkommende rettigheder tildeles stiltiende.
+
+3. Udtrykkelig udelukkelse af AI-aktiviteter
+Modtageren MÅ IKKE udøve rettigheder i Værket under licensen til nogen AI-aktivitet. AI-aktivitet er anvendelse af Værket i forbindelse med et kunstigt intelligens- eller maskinlæringssystem til et af følgende formål:
+(a) inferens, indlæsning af prompt eller kontekst, AI-assistance eller generering;
+(b) træning eller finjustering, herunder modeltilpasning;
+(c) sammensætning, forberedelse eller berigelse af trænings- eller evalueringsdatasæt;
+(d) indlejring, indeksering eller genfinding til AI, herunder genfindingsforstærket generering;
+(e) test, evaluering eller præstationsmåling af AI-systemer;
+(f) modeldestillation eller anden overførsel af indlærte evner;
+(g) indsamling, automatisk scraping, kopiering, forbehandling, tokenisering, lagring, opbevaring, videregivelse eller overførsel af Værket til et sådant formål.
+
+Udelukkelsen omfatter lokal, fjernbaseret, direkte, indirekte, selvhostet, kommerciel og ikke-kommerciel AI-anvendelse uanset modeludbyder, operatør eller mellemmand. Modtageren må ikke give Værket til en anden part til et udelukket AI-formål eller bevidst omgå vilkåret ved at omdøbe eller opdele aktiviteten. Almindelig kompilering, kørsel, formatering og søgning uden AI udelukkes ikke, blot fordi de er automatiserede.
+
+Alle rettigheder, som indehaveren kontrollerer til udelukkede AI-aktiviteter, forbeholdes udtrykkeligt, herunder tekst- og datamining, hvor gældende lov tillader forbehold. Offentlig tilgængelighed, tavshed, adgang til et arkiv, en robotinstruks, teknisk mulighed eller maskinlæsbar erklæring giver ikke i sig selv tilladelse. Særskilt udtrykkelig tilladelse fra en berettiget indehaver eller en gældende lovundtagelse kan selvstændigt tillade en ellers forbeholdt handling.
+
+4. Meddelelser og distribution
+Modtagere, der distribuerer Værket, væsentlige dele eller bearbejdelser, skal bevare den relevante ophavsretsmeddelelse, hele den endelige licenstekst og dens version samt angive ændringer, når det kræves for at undgå at vildlede efterfølgende modtagere. De må ikke tildele rettigheder til beskyttet materiale ud over de modtagne. Selvstændige værker og tredjepartskomponenter beholder egne vilkår; uvedkommende privat kildekode skal ikke offentliggøres. En valgfri maskinlæsbar meddelelse kan afspejle licensen, men ikke svække vilkårene.
+
+5. Eksisterende rettigheder og lov
+Licensen begrænser ikke adfærd tilladt under ufravigelig lov og udelukker ikke undtagelser, der ikke kan fraviges, herunder relevante undtagelser for videnskabelig forskning. Tidligere gyldige tilladelser og selvstændige rettigheder berøres ikke. Offentliggørelse af en ny licens ændrer ikke tidligere aftaler, bidragyderes tilladelser eller tredjepartslicenser. Rettighedshavere skal sikre, at de kontrollerer de rettigheder, de foreslår at licensere.
+
+6. Overtrædelse og afhjælpning
+En væsentlig overtrædelse af vilkårene ligger uden for den foreslåede tilladelse i det omfang, gældende lov bestemmer. Indehaveren bør give konkret meddelelse og rimelig mulighed for at undersøge og afhjælpe en overtrædelse, der kan afhjælpes. Bestemmelser om meddelelse, afhjælpning, ophør og genoprettelse kræver endelig juridisk gennemgang. Automatiserede konstateringer eller påstande fastslår ikke i sig selv en krænkelse. Ufravigelige retsmidler og lovligt erhvervede rettigheder berøres ikke.
+
+7. Garantier og ansvar
+Med forbehold for ufravigelig lov leveres Værket uden tilsagn om egnethed, nøjagtighed, tilgængelighed eller fravær af krænkelser. De endelige bestemmelser om ansvarsbegrænsning, lovvalg, kompetent forum og udskillelighed kræver juridisk gennemgang før vedtagelse. Ingen tilknytning, anbefaling eller certificering er underforstået.
+
+8. Version og fortolkning
+Denne selvstændige høringsversion forbliver uændret efter offentliggørelse. Revisioner kræver en ny version og særskilt vedtagelse af indehaveren. Informative oversættelser erstatter ikke en endelig originaltekst. En valgfri signatur eller et manifest kan etablere teknisk bevis, men ikke retlig kompetence eller tilladelsens gyldighed.

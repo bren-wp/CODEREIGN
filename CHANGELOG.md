@@ -73,3 +73,8 @@ Initial draft foundation and detailed strategy: policy schema, validator, inspec
 - Exact source/translation byte checks, eight clauses and seven AI subclauses, safe placeholder substitution and control/bidirectional character rejection.
 - Removed obsolete legacy browser generator, duplicate policy mirror and associated tests; historical releases untouched. Public ZIP remains text-only with no executable or JSON requirement.
 - Documentation, legal review gates, adoption, roadmap and deployment updated. Independent review, 14 remaining translations and live deployment remain open.
+
+## v0.2.11-dev
+- Added the 14 remaining standalone informational translations; all 26 language texts now available for review.
+- Hardened localized template handling and placeholder substitution; grouped offline data scripts, Arabic preview direction.
+- Updated documentation and acceptance records. Independent native-language and legal review, domain/mark clearance, deployment, actual adoption and stable release remain pending.

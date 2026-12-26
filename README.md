@@ -39,7 +39,7 @@ The proposed rights apply only to the material and rights the holder controls. E
 
 ## Languages and versions
 
-[26 languages](docs/licenses/README.md) refer to the earlier configurable draft 4 consultation archive, including six full informational translations. The standalone NoAI candidate now has the English original and eleven full informational translations; 14 languages remain pending. [Current translation status](docs/licenses/STANDALONE-TRANSLATIONS.md). Independent native-language and legal review is pending. [Earlier configurable text](LICENSE-MITCRL) and archived versions remain unchanged. The existing repository's operative tooling license remains [MIT](LICENSE).
+The [archival language guides](docs/licenses/README.md) refer to the earlier configurable draft 4 consultation archive, including six full informational translations. The standalone NoAI candidate now has the English original and 25 full informational translations (26/26 text versions). [Current translation status](docs/licenses/STANDALONE-TRANSLATIONS.md). Independent native-language and legal review is pending. [Earlier configurable text](LICENSE-MITCRL) and archived versions remain unchanged. The existing repository's operative tooling license remains [MIT](LICENSE).
 
 ## Distribution
 

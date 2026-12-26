@@ -16,3 +16,6 @@ Decision: 2026-12-25. The project owner selected **mitcrl.com** as the sole offi
 5. The canonical website source includes the language pages, sitemap, standalone license text, available translations and local plain-text generator. The source does not establish legal or trademark status through metadata alone.
 
 See [website deployment](../docs/en/WEBSITE-DEPLOYMENT.md).
+
+## 2026-12-26 evidence refresh
+The public site and registry RDAP endpoints were not accessible through the available web lookup; no ownership, availability or deployment conclusion follows. EUIPO guidance confirms its search tools and similarity reports are not exhaustive: https://www.euipo.europa.eu/en/help-centre/tm/faq-search-availability. Independent exact/similarity search results, rights review and verified domain/hosting control remain required.

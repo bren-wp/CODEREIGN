@@ -6,4 +6,4 @@ The universal release contains the draft text, a review ZIP and website ZIP. Ear
 
 [Detailed legal review gates](STANDALONE-NOAI.md) · [Website deployment](WEBSITE-DEPLOYMENT.md).
 
-Choose from the [current standalone language texts](../licenses/STANDALONE-TRANSLATIONS.md); the English reference and eleven full informational translations are available. Fourteen languages and independent native/legal review remain pending.
+Choose from the [current standalone language texts](../licenses/STANDALONE-TRANSLATIONS.md); the English reference and 25 full informational translations are available. Independent native-language and legal review remain pending.

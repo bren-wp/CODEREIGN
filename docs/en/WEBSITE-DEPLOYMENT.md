@@ -4,7 +4,7 @@ The official domain selected by the owner is **https://mitcrl.com**. The domain 
 
 ## Package
 
-The universal website ZIP includes a static license reader, one-file text generator, original standalone proposal, standalone translations and separately archival configurable drafts and language guides, original visual identity and SEO metadata. No extra policy documents, executables, account, database or backend are necessary. Extract the archive and open index.html or upload the extracted files to the approved document root.
+The universal website ZIP includes a static license reader, one-file text generator, original standalone proposal, 25 standalone informational translations (26 texts including English) and separately archival configurable drafts and language guides, original visual identity and SEO metadata. No extra policy documents, executables, account, database or backend are necessary. Extract the archive and open index.html or upload the extracted files to the approved document root.
 
 ## Shared hosting
 1. Verify the SHA-256 checksum of the website ZIP against the matching release list.
