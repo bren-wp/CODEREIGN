@@ -1,20 +1,15 @@
-# MITCRL — standalone NoAI consultation proposal
+# Using MITCRL
 
-The [standalone NoAI text](../../licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-1.txt) is a separate, original review candidate for users wanting one plain-text license. It is not operative and does not replace the existing immutable MITCRL 1.0 draft 4 or its configurable profiles. The optional draft-4 manifest and policy verifier do not authenticate this new candidate. The [standalone translation ledger](../licenses/STANDALONE-TRANSLATIONS.md) records all 25 informative translations and English (26/26 text versions; independent review pending); the earlier draft-4 translations remain separately archived.
+The [English reference](../../licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-1.txt) is a consultation draft. It grants no rights. The [translation record](../licenses/STANDALONE-TRANSLATIONS.md) lists all 26 language texts; translations are informational until independently reviewed.
 
-## Intended final adoption after legal approval
+Once the final text has been approved and adopted by an authorized rights holder:
 
-1. Confirm ownership and examine prior grants, contributor rights, third-party notices and dependencies; do not silently relicense an existing project.
-2. Select the finalized standalone NoAI text, fill the copyright year, authorized rights holder and exact covered material, and place the approved text in the root LICENSE file. A separate policy file, app, server, registration or CLI would not be required for the proposed standalone terms.
-3. Preserve the applicable license and copyright notices in downstream copies, package documentation and distributions.
-4. For publicly accessible material, consider appropriate machine-readable reservation signals as a supplement; the license cannot technically prevent access or prove a model complied.
+1. Identify the work and confirm authority over the rights being licensed. Check earlier grants, contributors and third-party material.
+2. Fill in the year, rights holder and exact covered material in the approved text.
+3. Put the complete text in the root LICENSE file and include required notices in distributions. No application or policy file is a prerequisite under the proposed terms.
 
-The standalone proposal excludes AI inference, assistance, training, fine-tuning, AI datasets, embedding/retrieval, evaluation, distillation and collection/storage/transfer for those purposes directly in the text. Ordinary non-AI development is distinguished, and only rights the authorized holder controls can be granted or reserved.
+The proposed restrictions cover AI training, fine-tuning, inference, assistance, datasets, embedding and retrieval, evaluation, distillation and collection or transfer for these purposes. They apply regardless of the model provider. A license cannot make every external service comply.
 
-## Legal review gates
+For material publicly accessible online, appropriate machine-readable reservation signals may supplement the legal notice. EU Directive 2019/790 Article 4(3) addresses express reservation of text and data mining rights; Article 4(4) preserves Article 3. See the [official directive](https://eur-lex.europa.eu/eli/dir/2019/790/oj). National law, mandatory exceptions, existing grants and actual facts matter. Access controls may limit access but are not a guarantee of compliance.
 
-The draft must be reviewed for scope, enforceability, notice, remedies, liability, governing law and mandatory exceptions before being presented as operative. No guarantee that every AI model or service will comply. EU Directive 2019/790, Article 4(3), recognizes appropriate express reservation of text/data-mining rights, including machine-readable means for online content; Article 4(4) preserves the separate Article 3 framework. National implementation and the facts matter. See the [official directive](https://eur-lex.europa.eu/eli/dir/2019/790/oj). GitHub repository publication and license notices have separate effects; see [GitHub licensing guidance](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository).
-
-No public claim of operative license, certified compatibility, trademark clearance or verified adoption is made for this development candidate.
-
-[Independent legal review checklist](LEGAL-REVIEW-CHECKLIST.md).
+See the [independent legal review checklist](LEGAL-REVIEW-CHECKLIST.md).

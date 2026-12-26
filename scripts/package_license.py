@@ -1,32 +1,36 @@
-"""Package universal license review material; no executable or installation required."""
+"""Package the review text and translations; never overwrite existing files."""
 from pathlib import Path
 import argparse
 import zipfile
-
-ROOT = Path(__file__).resolve().parents[1]
+ROOT=Path(__file__).resolve().parents[1]
+def read(path):
+    if any(x.is_symlink() for x in (path,*path.parents) if x.is_relative_to(ROOT)) or not path.is_file() or not path.resolve().is_relative_to(ROOT):
+        raise ValueError(f"Unexpected source: {path}")
+    if path.stat().st_size>128*1024:
+        raise ValueError(f"Oversized source: {path}")
+    return path.read_bytes()
 def entries():
-    fixed = {"MITCRL-LICENSE-DRAFT.txt":"licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-1.txt",
-             "README.md":"docs/en/STANDALONE-NOAI.md",
-             "archive/earlier-configurable-draft.txt":"LICENSE-MITCRL"}
-    result = {name:(ROOT/file).read_bytes() for name,file in fixed.items()}
-    result["README.md"]=result["README.md"].decode("utf-8").replace("../../licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-1.txt","MITCRL-LICENSE-DRAFT.txt").replace("../licenses/STANDALONE-TRANSLATIONS.md","TRANSLATION-STATUS.md").encode("utf-8")
-    result["LEGAL-REVIEW-CHECKLIST.md"]=(ROOT/"docs/en/LEGAL-REVIEW-CHECKLIST.md").read_bytes()
-    for path in sorted((ROOT/"docs/licenses").glob("*.md")):
-        if path.name!="STANDALONE-TRANSLATIONS.md":
-            result["archive/languages/"+path.name]=path.read_bytes()
-    for path in sorted((ROOT/"licenses/translations/standalone-1.0-draft-1").glob("*.txt")):
-        result["translations/"+path.name]=path.read_bytes()
-    result["TRANSLATION-STATUS.md"]=(ROOT/"docs/licenses/STANDALONE-TRANSLATIONS.md").read_bytes()
+    fixed={"MITCRL-LICENSE-DRAFT.txt":"licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-1.txt",
+           "README.md":"docs/en/STANDALONE-NOAI.md",
+           "LEGAL-REVIEW-CHECKLIST.md":"docs/en/LEGAL-REVIEW-CHECKLIST.md",
+           "TRANSLATION-STATUS.md":"docs/licenses/STANDALONE-TRANSLATIONS.md"}
+    result={name:read(ROOT/file) for name,file in fixed.items()}
+    result["README.md"]=result["README.md"].decode("utf-8").replace("../../licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-1.txt","MITCRL-LICENSE-DRAFT.txt").replace("../licenses/STANDALONE-TRANSLATIONS.md","TRANSLATION-STATUS.md").encode()
+    catalog=(ROOT/"docs/licenses/languages.tsv").read_text(encoding="utf-8").splitlines()
+    codes=[line.split("\t")[0] for line in catalog if not line.startswith("en\t")]
+    import re
+    if len(codes)!=25 or len(set(codes))!=25 or not all(re.fullmatch(r"[a-z]{2}(?:-[A-Za-z]{4})?",c) for c in codes):
+        raise ValueError("Invalid language catalog")
+    for code in codes:result["translations/"+code+".txt"]=read(ROOT/"licenses/translations/standalone-1.0-draft-1"/(code+".txt"))
     return result
-
 def package(destination):
+    data=entries()
     with zipfile.ZipFile(destination,"x",compression=zipfile.ZIP_DEFLATED) as z:
-        for name,data in sorted(entries().items()):
+        for name,value in sorted(data.items()):
             info=zipfile.ZipInfo(name,date_time=(1980,1,1,0,0,0))
             info.compress_type=zipfile.ZIP_DEFLATED
             info.external_attr=0o100644<<16
-            z.writestr(info,data)
-
+            z.writestr(info,value)
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("destination",type=Path)

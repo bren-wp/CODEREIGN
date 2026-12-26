@@ -22,3 +22,10 @@ assert.throws(()=>generator.prepare(template,"bad\u202ename","Owner",2026));
 assert.throws(()=>generator.prepare(template,"bad\u200fname","Owner",2026));
 assert.throws(()=>generator.prepare(template,"[year]","Owner",2026));
 console.log("PASS direct one-file generator, exact terms, safe substitutions and invalid input rejection");
+for(const invalid of ["x".repeat(201),"x\u0000y","x\u2028y","x\ud800y","[rights holder]","x\u2066y"]){
+ assert.throws(()=>generator.prepare(template,invalid,"Holder",2026));
+ assert.throws(()=>generator.prepare(template,"Work",invalid,2026));
+}
+const literal="<script>alert(1)</script>";
+assert.ok(generator.prepare(template,literal,"Holder",2026).includes(literal));
+assert.equal(generator.prepare(template,"देवनागरी","صاحب الحقوق",2026).includes("صاحب الحقوق"),true);

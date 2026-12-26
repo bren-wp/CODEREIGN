@@ -1,18 +1,20 @@
-# MITCRL — licenca autora
+# MITCRL — licenca za zaštitu autorskih djela
 
-MITCRL je prijedlog tekstualne licence, ne program. Predloženi samostalni NoAI oblik zadržava redovno ne-AI korištenje, izmjene i distribuciju, a izričito isključuje AI aktivnosti u samom tekstu.
+MITCRL je prijedlog licence za autore koji žele drugima dopustiti redovnu uporabu, umnožavanje, izmjene i distribuciju svojih djela, ali ne i njihovo korištenje u sustavima umjetne inteligencije.
 
-**Nacrt za raspravu:** nije pravno važeća dozvola i ne zamjenjuje postojeću licencu.
+**Trenutačni tekst je nacrt za javnu raspravu i ne dodjeljuje prava.** Prije primjene potrebna je neovisna pravna provjera konačnog teksta i njegovo izričito usvajanje od ovlaštenog nositelja prava.
 
-- [Pročitaj samostalni nacrt](licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-1.txt).
-- [Otvori web generator](website/index.html), odaberi dostupan jezik, unesi projekt, nositelja autorskih prava i godinu te preuzmi jednu tekstualnu datoteku.
-- Nakon pravne potvrde konačnog teksta, predviđena je primjena jedne datoteke LICENSE u korijenu projekta. Nema instalacije, računa, dodatnih deklaracija ili programa.
-- [Detaljne upute za pregled i primjenu](docs/en/STANDALONE-NOAI.md).
+- [Engleski izvornik](licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-1.txt)
+- [Hrvatski prijevod](licenses/translations/standalone-1.0-draft-1/hr.txt)
+- [Svih 26 jezičnih verzija](docs/licenses/STANDALONE-TRANSLATIONS.md)
+- [Generator jedne datoteke](website/index.html)
+- [Upute za korištenje](docs/hr/upute.md)
+- [Razvojna izdanja](https://github.com/bren-wp/CODEREIGN/releases)
 
-[26 jezičnih vodiča](docs/licenses/README.md) i šest punih informativnih prijevoda pripadaju ranijem prilagodljivom nacrtu 4. Samostalni NoAI nacrt sada ima engleski izvornik i 25 punih informativnih prijevoda (26/26 jezičnih verzija). [Status prijevoda](docs/licenses/STANDALONE-TRANSLATIONS.md). Neovisna pravna i jezična provjera svih verzija ostaje obvezna. Ranija izdanja i postojeća MIT licenca alata su očuvani.
+Predložena zabrana obuhvaća treniranje i prilagodbu modela, zaključivanje, pomoć pri pisanju ili izradi sadržaja, skupove podataka, dohvat podataka, vrednovanje, destilaciju modela te prikupljanje i prijenos djela radi tih svrha. Odnosi se i na lokalne i na udaljene sustave te na komercijalnu i nekomercijalnu uporabu.
 
-[Izdanja](https://github.com/bren-wp/CODEREIGN/releases) trebaju sadržavati obični tekst, univerzalni ZIP licence i web ZIP, bez izvršnih datoteka. Jedna automatizirana provjera sadržaja i web stranice, ne zasebne provjere operacijskih sustava.
+Za primjenu konačne licence predviđena je jedna datoteka LICENSE. Licenca sama po sebi ne može zajamčiti da će je svi vanjski sustavi poštovati. Ranije dodijeljena prava, prava trećih osoba i obvezne zakonske iznimke ostaju na snazi.
 
-[30 poglavlja i 12 modula](docs/ACCEPTANCE.md) · [Engleski README](README.md) · [Izmjene](CHANGELOG.md).
+[Izvještaj o razvoju](docs/ACCEPTANCE.md) · [Sigurnost](SECURITY.md) · [Promjene](CHANGELOG.md)
 
-Izdavački naziv: **Brendigo LTD** · [brendigo.com](https://brendigo.com) · info@brendigo.com. Službena odabrana domena: [mitcrl.com](https://mitcrl.com). Pravna potvrda nositelja, neovisna provjera žiga i javne objave još nisu potvrđene.
+Službena domena prema odluci vlasnika: [mitcrl.com](https://mitcrl.com). Naziv izdavača: Brendigo LTD (pravni status nije potvrđen). [brendigo.com](https://brendigo.com).

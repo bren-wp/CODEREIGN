@@ -78,3 +78,10 @@ Initial draft foundation and detailed strategy: policy schema, validator, inspec
 - Added the 14 remaining standalone informational translations; all 26 language texts now available for review.
 - Hardened localized template handling and placeholder substitution; grouped offline data scripts, Arabic preview direction.
 - Updated documentation and acceptance records. Independent native-language and legal review, domain/mark clearance, deployment, actual adoption and stable release remain pending.
+
+## v0.2.12-dev
+
+- Removed superseded application code, policy files, examples, old guides and obsolete public pages. Historical releases and immutable license texts remain preserved.
+- Retained 26 complete informational language texts and the single-file generator. Simplified documentation, privacy and adoption guidance.
+- Hardened form initialization, local resource policy, package allowlists, malicious input tests and release permissions.
+- Independent legal, linguistic, hosting, trademark and security review remains pending.

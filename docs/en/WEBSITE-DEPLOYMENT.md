@@ -4,7 +4,7 @@ The official domain selected by the owner is **https://mitcrl.com**. The domain 
 
 ## Package
 
-The universal website ZIP includes a static license reader, one-file text generator, original standalone proposal, 25 standalone informational translations (26 texts including English) and separately archival configurable drafts and language guides, original visual identity and SEO metadata. No extra policy documents, executables, account, database or backend are necessary. Extract the archive and open index.html or upload the extracted files to the approved document root.
+The universal website ZIP includes a static license reader, one-file text generator, original standalone proposal, 25 standalone informational translations (26 texts including English), original visual identity and SEO metadata. No extra policy documents, executables, account, database or backend are necessary. Extract the archive and open index.html or upload the extracted files to the approved document root.
 
 ## Shared hosting
 1. Verify the SHA-256 checksum of the website ZIP against the matching release list.
@@ -12,7 +12,7 @@ The universal website ZIP includes a static license reader, one-file text genera
 3. Preview `index.html`, language links and downloads. Confirm the single-text multilingual generator works locally and downloaded draft bytes match the source.
 4. Configure the provider's domain mapping for mitcrl.com. Verify the DNS records supplied by the actual hosting provider; do not copy guessed IP addresses.
 5. Provision and verify HTTPS; configure HTTP and www redirects to https://mitcrl.com after DNS/control verification.
-6. Publish only after staging acceptance. Confirm sitemap URLs, HTML content, accessibility, certificate and expected redirects.
+6. Publish only after staging acceptance. Confirm sitemap URLs, HTML content, accessibility, certificate and expected redirects. Configure host-level Content-Security-Policy with frame-ancestors 'none', X-Content-Type-Options: nosniff, Referrer-Policy: no-referrer and appropriate HTTPS/HSTS after confirming domain control. Check actual response headers; HTML meta CSP is not proof of those server headers.
 7. Roll back by restoring the backed-up document root if acceptance fails.
 
 ## GitHub Pages alternative

@@ -1,14 +1,22 @@
 # Security
-Report suspected vulnerabilities privately to the repository maintainer; do not publish secrets or exploitable details in public issues. No telemetry or network access in the initial CLI. Treat input as untrusted. Do not claim zero vulnerabilities or stable production readiness without evidence.
 
-Current controls: strict UTF-8 JSON up to 64 KiB, duplicate/unknown fields rejected, exact work/policy digest, strict NoAI profile checks and detached consent signature verification. Trust keys must be independently sourced. NoAI is a declared restriction, not a network firewall. Independent review, verified current dependencies, signed releases and all remaining security gates are pending.
+Report suspected vulnerabilities privately to the maintainer. Never post credentials or confidential project files.
 
-Manifest v0.3.0 now binds the exact embedded draft license, policy, work and independently pinned issuer public key using domain-separated Ed25519 signatures. Consent and manifest must share the same pinned issuer. Signature verification does not establish legal identity or revocation status. Bounded AND/OR/WITH compatibility analysis prevents unbounded alternative expansion.
+## Source and cleanup review
 
-CI actions are pinned to resolved upstream commit SHAs (checkout v4, setup-go v5, previous release artifact actions); the matrix does not persist checkout credentials. Prerelease retains narrowly scoped contents-write permission only after a successful matrix. Pinning does not replace independent source and vulnerability review.
+The current license is plain text. The website has no application backend, third-party scripts, accounts, cookies or runtime package dependencies. The release includes the English draft, translations and static website.
 
-Static website release packaging rejects source symlinks and hidden paths, uses exclusive archive creation and deterministic metadata, and verifies exact draft and policy mirrors. Do not deploy until the owner confirms the actual mitcrl.com DNS and host control.
+| Finding | Remediation |
+|---|---|
+| Legacy CLI, JSON policies, signatures, schemas and old guides were no longer needed for a standalone license. | Removed from the current tree. Original license versions and historical commits remain available. |
+| A form could otherwise submit locally entered names if JavaScript failed to load. | Disabled until the generator is ready; CSP blocks form submission and network connections. |
+| Untrusted input could contain control, bidirectional or malformed characters. | Bounded inputs, explicit placeholder substitution, safe text output and negative regression tests. |
+| The web archive accepted unexpected files and could accidentally publish source artifacts. | Exact allowlist, size bounds, symlink rejection, deterministic archive and exclusive write. |
+| Privileged release job previously executed repository packaging scripts. | Packaging and tests run with read-only permissions; release job consumes only named, hashed artifacts and verifies the current approved PR head. |
+| Historical feature claims and obsolete navigation were confusing. | Removed stale public pages and documents; retained a single acceptance matrix. |
 
-Signed issuer revocation snapshots now bind the exact authenticated manifest and consent digests, reject duplicate entries and expired/future/overlong validity intervals, and cannot override a prohibition. The offline verifier cannot establish snapshot latestness, signer authority or global revocation; those remain production gates.
+Technical source checks cover current files, links, license bytes, browser script input, archive contents, local resource policy and CI constraints. These checks are not a guarantee of zero vulnerabilities. The independent security audit, hosting headers, TLS, browser/device acceptance and supply-chain review remain open; no stable release is authorized.
 
-Current standalone website generator operates locally, uses bounded names/year, rejects control and bidirectional override characters, inserts three placeholders only, and never modifies terms. Translated and downloaded bytes are compared with source; legacy duplicate browser generator removed. No JSON or executable files in public packages. Historical source-tool security sections above do not describe requirements for public license adoption. Full independent review remains pending.
+No license can compel every external AI service to comply. Access controls and lawful enforcement are separate.
+
+Local checks also screen for a limited set of recognizable credential patterns; this is not a full secret-history scan. A browser executable was unavailable in the local environment, so actual browser execution and deployed security headers are not verified.

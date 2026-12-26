@@ -1,26 +1,6 @@
-# Byte-addressed fixtures must never undergo platform line-ending conversion.
-# These exact committed bytes are part of the test protocol.
-/examples/community-0.2.0.json -text
-/examples/manifest-0.2.0.json -text
-/examples/consent-0.2.0.json -text
-/examples/example-work.txt -text
-/versions/MITCRL-1.0-draft-2/LICENSE -text
-/website/mitcrl-license-draft.txt -text
-/LICENSE-MITCRL -text
-/versions/MITCRL-1.0-draft-3/LICENSE -text
-/versions/MITCRL-1.0-draft-4/LICENSE -text
-/MITCRL-POLICY.json -text
-/examples/noai-0.2.0.json -text
-/examples/noai-manifest-0.2.0.json -text
-/examples/noai-manifest-0.3.0.json -text
-/examples/noai-consent-0.3.0.json -text
-/website/versions/*.txt -text
-
-# Translations are hashed against exact source bytes.
-/docs/licenses/*-full-draft.md -text
-
-/licenses/drafts/MITCRL-NoAI-STANDALONE-1.0-draft-1.txt -text
-/website/mitcrl-noai-standalone-draft.txt -text
-
+# Released legal texts and translations are compared byte-for-byte.
+/versions/*/LICENSE -text
+/licenses/drafts/*.txt -text
 /licenses/translations/standalone-1.0-draft-1/*.txt -text
+/website/mitcrl-noai-standalone-draft.txt -text
 /website/standalone/*.txt -text

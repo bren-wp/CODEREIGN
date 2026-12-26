@@ -1,6 +1,5 @@
-# Contributing
-Read AGENTS.md, create a focused change with tests and English/Croatian documentation where applicable. Do not submit confidential code or third-party material without authorization. Maintain license provenance. No automated merges. Proposed license changes require explicit review and a new immutable version.
+# Contributions
 
-For documentation changes, maintain relative links, UTF-8, the English original, localized summary disclaimers and the language catalog. Run `python3 tests/check_documentation.py`. Do not change archived license bytes.
+Keep changes focused on the standalone license, translations, website, documentation and tests. Do not modify the bytes of a published license version. Changes to legal terms require a new version and independent review. Do not submit confidential material or code without authorization.
 
-Current scope: standalone license text, translations, documentation and static website only. Internal tooling remains for historical verification; do not extend it under feature freeze. Run the standalone translation and universal packaging tests before requesting review.
+Run the checks in the CI workflow before requesting review. Maintain one open PR and do not merge automatically.
